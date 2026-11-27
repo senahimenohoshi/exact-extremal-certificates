@@ -1,0 +1,12 @@
+﻿=== bell-rank-dichotomy/finite-rank5-d13-d15/verify_v15.py ===
+PASS D_13: g_n(v)>3/5 over [0,12/13] using 14 rational intervals, max depth 10; L=1837
+PASS D_14: g_n(v)>3/4 over [0,13/14] using 60 rational intervals, max depth 14; L=2315
+WROTE H:\anty\exact-extremal-certificates\bell-rank-dichotomy\finite-rank5-d13-d15\V15_RATIONAL_CERTIFICATES.json
+=== bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15.py ===
+PASS D15: high-variance tail + 1707 exact rational rectangles
+PASS 3412 deterministic interval tests; all positive lower deficits
+PASS Q_15(SN<=3) <= 0.5*(14 sqrt(30)-919/1000)^2 < 2870 = L_15
+WROTE: H:\anty\exact-extremal-certificates\bell-rank-dichotomy\finite-rank5-d13-d15\V15_D15_RECTANGLE_CERTIFICATE.json
+=== bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15_independent.py ===
+PASS independent D15: all 1707 rectangles, all 61 rational x-slabs, no gaps or overlaps
+

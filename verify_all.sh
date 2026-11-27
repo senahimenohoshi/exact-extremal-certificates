@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Verify all 4 Lean 4 certificates (against a Mathlib v4.19.0 checkout)
-# and all 14 pure-Python exact integer/rational verification scripts.
+# and all 17 pure-Python exact integer/rational verification scripts.
 set -euo pipefail
 
 repo=$(cd "$(dirname "$0")" && pwd)
@@ -21,13 +21,16 @@ echo "=== Lean 4 Verification (4 files) ==="
   done
 )
 
-echo "=== Python Exact Verification (14 scripts) ==="
+echo "=== Python Exact Verification (17 scripts) ==="
 python3 "$repo/bell-rank-dichotomy/scripts/verify_v8.py"
 python3 "$repo/bell-rank-dichotomy/scripts/verify_analytic_bounds.py"
 python3 "$repo/bell-rank-dichotomy/scripts/verify_rank6.py"
 python3 "$repo/bell-rank-dichotomy/scripts/verify_fixed_dim.py"
 python3 "$repo/bell-rank-dichotomy/scripts/verify_infinite_d8.py"
 python3 "$repo/bell-rank-dichotomy/scripts/verify_gaussian_projection.py"
+python3 "$repo/bell-rank-dichotomy/finite-rank5-d13-d15/verify_v15.py"
+python3 "$repo/bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15.py"
+python3 "$repo/bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15_independent.py"
 
 python3 "$repo/bell-root-systems/scripts/check_bell.py"
 python3 "$repo/bell-root-systems/scripts/verify_dn.py"
@@ -39,4 +42,4 @@ python3 "$repo/bell-root-systems/scripts/verify_typeB10.py"
 python3 "$repo/alkane-trees-sigma/scripts/check.py"
 python3 "$repo/alkane-trees-sigma/scripts/isomers.py"
 
-echo "All 4 Lean 4 files and 14 Python exact scripts passed."
+echo "All 4 Lean 4 files and 17 Python exact scripts passed."

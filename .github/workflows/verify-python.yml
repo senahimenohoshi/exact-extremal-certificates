@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Paper I — Real-vector rank dichotomy (D_n)
+      - name: Paper I — Real-vector rank dichotomy & D13-D15 SN<=3 certificates
         run: |
           python3 bell-rank-dichotomy/scripts/verify_v8.py
           python3 bell-rank-dichotomy/scripts/verify_analytic_bounds.py
@@ -21,6 +21,9 @@ jobs:
           python3 bell-rank-dichotomy/scripts/verify_fixed_dim.py
           python3 bell-rank-dichotomy/scripts/verify_infinite_d8.py
           python3 bell-rank-dichotomy/scripts/verify_gaussian_projection.py
+          python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_v15.py
+          python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15.py
+          python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15_independent.py
       - name: Paper II — Root-system one-bit Bell bounds (D_n, A_{n-1}, B_n, E_7)
         run: |
           python3 bell-root-systems/scripts/check_bell.py

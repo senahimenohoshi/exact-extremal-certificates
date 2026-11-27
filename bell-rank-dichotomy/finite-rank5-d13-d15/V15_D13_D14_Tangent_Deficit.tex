@@ -1,0 +1,82 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\V}{\mathcal V}
+\title{A sharp tangent-remainder bound for five-dimensional root Gram Bell correlations\\\large New finite certificates for $D_{13}$ and $D_{14}$}
+\author{Bell A --- V15 research addendum}
+\date{28 November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We strengthen the finite-dimensional vector bound in V14 by replacing a uniform second-derivative estimate for the square-root function with its \emph{exact tangent remainder}. The new inequality is valid for all lengths and all five-dimensional real directions, without an equal-norm assumption. Combined with explicit rational interval certificates and independently checked one-bit classical optima, it establishes that the $D_{13}$ and $D_{14}$ positive-root Gram Bell functionals cannot exceed their one-bit classical bound on any bipartite state of Schmidt number at most three. These results extend a previously established consecutive run from $D_{10}$--$D_{12}$ to $D_{10}$--$D_{14}$. This is a candidate mathematical research result and is not a verified novelty claim.
+\end{abstract}
+
+\section{Sharper deficit for arbitrary weighted configurations}
+Let $n\ge6$ and $b_1,\dots,b_n\in\mathbb R^5$, not all zero. Put $H=\sum_i\|b_i\|^2$, $p_i=\|b_i\|^2/H$, $v=\sum_i(p_i-1/n)^2$ and
+\[
+ S=\sum_{i<j}\bigl(\|b_i+b_j\|+\|b_i-b_j\|\bigr),\qquad
+ \mu=\frac2n,\quad A(v)=\frac2n+\sqrt{\frac{2(n-2)}n v}.
+\]
+Clearly $0\le v\le(n-1)/n$. Define
+\[
+ G_n(v)=\frac{(n-2)v}{\sqrt\mu(\sqrt{A(v)}+\sqrt\mu)^2}
+ +\frac{\bigl(\frac15-\frac1n-v\bigr)_+}{2A(v)^{3/2}},\qquad x_+=\max(x,0).
+\]
+\begin{lemma}[Exact tangent-deficit bound]\label{lem:bound}
+Every such configuration satisfies
+\begin{equation}\label{eq:bound}
+ \frac{S}{\sqrt H}\le(n-1)\sqrt{2n}-G_n(v).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $u_i=b_i/\|b_i\|$ when $b_i\ne0$ and choose an arbitrary unit $u_i$ otherwise. For each pair put $a_{ij}=p_i+p_j$, $t_{ij}=\sqrt{p_ip_j}\,u_i\cdot u_j$. Then $|2t_{ij}|\le a_{ij}$ and the elementary concavity estimate (also valid at zero by continuity) is
+\[
+ \sqrt{a_{ij}+2t_{ij}}+\sqrt{a_{ij}-2t_{ij}}
+ \le2\sqrt{a_{ij}}-\frac{t_{ij}^2}{a_{ij}^{3/2}}.
+\]
+If $a_{ij}=0$ the second term is set to zero. Write $d_i=p_i-1/n$ so $\sum_i d_i=0$ and $\sum_i d_i^2=v$. Projection of a two-coordinate indicator onto the zero-sum subspace gives
+\[
+ a_{ij}\le A(v),\qquad
+ \sum_{i<j}(a_{ij}-\mu)^2=(n-2)v,\qquad
+ \sum_{i<j}(a_{ij}-\mu)=0.
+\]
+Instead of a global curvature estimate, use the \emph{identity}
+\[
+ \sqrt\mu+\frac{a-\mu}{2\sqrt\mu}-\sqrt a
+ =\frac{(a-\mu)^2}{2\sqrt\mu(\sqrt a+\sqrt\mu)^2}.
+\]
+Summing and bounding $a_{ij}\le A(v)$ gives
+\[
+ 2\sum_{i<j}\sqrt{a_{ij}}\le(n-1)\sqrt{2n}
+ -\frac{(n-2)v}{\sqrt\mu(\sqrt{A(v)}+\sqrt\mu)^2}.
+\]
+Finally, the real rank-five weighted frame-potential (Welch) inequality gives
+\[
+ \sum_{i<j}t_{ij}^2\ge\frac12\left(\frac15-\sum_i p_i^2\right)_+
+ =\frac12\left(\frac15-\frac1n-v\right)_+.
+\]
+Use $a_{ij}\le A(v)$ in each angular deficit and combine. The result holds for arbitrary unequal lengths and signs.
+\end{proof}
+
+\section{Rational certificates for two more root families}
+For the $D_n$ normalized positive-root Gram matrix $M_n$, the established reduction (V7--V13) says
+\[
+ Q_n(\operatorname{SN}\le3)\le\V_5(M_n)
+ =\sup_{b\ne0}\frac{S^2}{2H}.
+\]
+\begin{theorem}[Two additional Schmidt-number witnesses]
+For $n=13,14$,
+\begin{align}
+ Q_{13}(\operatorname{SN}\le3)&\le\frac12\left(12\sqrt{26}-\frac35\right)^2<1837=L_{1\mathrm{bit}}(M_{13})<1872=Q_{13},\\
+ Q_{14}(\operatorname{SN}\le3)&\le\frac12\left(13\sqrt{28}-\frac34\right)^2<2315=L_{1\mathrm{bit}}(M_{14})<2366=Q_{14}.
+\end{align}
+Therefore a Bell score greater than the respective one-bit classical optimum certifies Schmidt number at least four in the standard no-communication quantum scenario.
+\end{theorem}
+\begin{proof}
+The standalone verifier \texttt{verify\_v15.py}, using only exact \texttt{Fraction} arithmetic and integer square roots, establishes $G_{13}(v)>3/5$ on $[0,12/13]$ using 14 rational bisection intervals and $G_{14}(v)>3/4$ on $[0,13/14]$ using 60 intervals. For an interval $[\ell,r]$, one uses the \emph{lower} numerator $\ell$ for the tangent term, the \emph{lower} angular numerator $(1/5-1/n-r)_+$, and \emph{upper} rational square-root estimates at $r$ for every denominator. The verifier independently checks the resulting strict rational inequalities and each interval's coverage. It also checks the two classical values via explicit signed-permutation witnesses and matching lattice upper certificates. Finally, the comparisons of the displayed radical upper bounds with 1837 and 2315 are certified by integer squaring, not floating-point arithmetic. The unrestricted $Q_n=n(n-1)^2$ follows from the root tight-frame identity.
+\end{proof}
+
+\section{Scope, literature, and the remaining boundary}
+The proof uses established tools: Tsirelson's correlation-vector representation, PSD-specific Schmidt-rank comparison, the weighted Welch bound, and the original root Bell constructions. The \emph{new candidate contribution} is the exact-tangent finite-size estimate and its rational certificates for these two specific games. The result does not settle the rank-five obstruction for $D_{15}$--$D_{19}$ or the local Hilbert-dimension-four optimum, and no priority claim is made. We have also tested a weighted Jensen third-moment refinement: it improves the scalar deficit but does not by itself close $D_{15}$. For the original Bell family and classical heuristic benchmarks see M\'arton et al., \emph{npj Quantum Information} \textbf{10}, 79 (2024), doi:10.1038/s41534-024-00874-1. For rank-constrained PSD Grothendieck analysis see Bri\"et et al., \emph{Theory of Computing} \textbf{10}, 77--105 (2014), doi:10.4086/toc.2014.v010a004.
+\end{document}

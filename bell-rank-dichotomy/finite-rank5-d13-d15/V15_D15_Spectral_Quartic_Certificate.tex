@@ -1,0 +1,115 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\SN}{\mathrm{SN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\tr}{\mathrm{tr}}
+\title{Spectral and fourth-order angular certificates for the $D_{15}$ root Gram Bell expression\\\large A new Schmidt-number-four witness with 210 settings per party}
+\author{Bell A --- V15 supplementary research note}
+\date{28 November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We extend the finite-dimensional upper-bound programme of V13--V14 to the $D_{15}$ positive-root Gram Bell functional. Three coupled improvements make the proof work: an exact weighted Jensen lower bound on the square-root tangent deficit, a frame-operator spectral bound on the \emph{weighted} pairwise angular energy, and a nonnegative fourth-order angular remainder. A two-variable rational certificate with 1,707 accepted rectangles verifies the resulting inequality globally, including unequal vector lengths. Combined with the certified one-bit classical optimum $2870$, it shows that a $D_{15}$ Bell score greater than $2870$ witnesses Schmidt number at least four. All numerical certification is based on exact integers and rational square-root enclosures. The contribution's bibliographic novelty remains to be audited independently.
+\end{abstract}
+\section{The problem and a sharp deficit}
+Let $b_1,\ldots,b_n\in\mathbb R^5$ with $H=\sum_i\|b_i\|^2>0$, put $p_i=\|b_i\|^2/H$ and let $u_i$ be their unit directions (arbitrary when $p_i=0$). Write
+\[
+ v=\sum_i(p_i-1/n)^2,\quad p_2=\sum_i p_i^2=1/n+v,
+ \quad \mu=2/n,\quad m=\binom n2,\quad
+ \mathsf S=\sum_i p_i u_i u_i^{\mathsf T},\quad z=\tr(\mathsf S^2).
+\]
+Here $\mathsf S\succeq0$, $\tr\mathsf S=1$, $\operatorname{rank}\mathsf S\le5$ and $z\ge1/5$. For each pair set $a_{ij}=p_i+p_j$ and $t_{ij}=\sqrt{p_ip_j}\,u_i\cdot u_j$, so the distance objective is
+\[
+ \frac{\mathcal S}{\sqrt H}=\sum_{i<j}\left(\sqrt{a_{ij}+2t_{ij}}+\sqrt{a_{ij}-2t_{ij}}\right).
+\]
+Define
+\[
+ A(v)=\mu+\sqrt{\frac{2(n-2)}n v},\quad
+ B(v)=\mu+\frac{n-4}{n-2}\sqrt{\frac{n-1}{n}v},
+ \quad J(v)=\frac{(n-2)v}{\sqrt\mu(\sqrt{B(v)}+\sqrt\mu)^2},
+\]
+\[
+ T=\frac{z-p_2}{2},\quad
+ \Lambda=\frac15+\sqrt{\frac45\left(z-\frac15\right)},\quad
+ C=\Lambda p_2-p_2^2,
+ \quad X=\max\left\{\frac{T}{A(v)^{3/2}},\frac{T^{5/2}}{C^{3/2}}\right\}.
+\]
+The latter expression is used when $T,C>0$; in degenerate cases the weaker nonnegative angular bound suffices.
+
+\begin{lemma}[Joint weighted-angular deficit]\label{lem:joint}
+For every configuration as above with $T,C>0$ and $n\ge6$,
+\begin{equation}\label{eq:joint}
+ \boxed{\quad\frac{\mathcal S}{\sqrt H}\le(n-1)\sqrt{2n}
+ -J(v)-X-\frac{5X^2}{4m\sqrt\mu}.\quad}
+\end{equation}
+\end{lemma}
+\begin{proof}
+As in the previous notes, $\sum_{i<j}(a_{ij}-\mu)=0$ and $\sum_{i<j}(a_{ij}-\mu)^2=(n-2)v$, while each $a_{ij}\le A(v)$. The exact tangent-remainder identity
+\[
+ \sqrt\mu+\frac{a-\mu}{2\sqrt\mu}-\sqrt a
+ =\frac{(a-\mu)^2}{2\sqrt\mu(\sqrt a+\sqrt\mu)^2}
+\]
+can be strengthened by weighted Jensen. Indeed $h(a)=(\sqrt a+\sqrt\mu)^{-2}$ is convex and decreasing, and direct expansion gives
+\[
+ \sum_{i<j}(a_{ij}-\mu)^3=(n-4)\sum_i(p_i-1/n)^3.
+\]
+The zero-sum deviation bound $\max_i(p_i-1/n)\le\sqrt{(n-1)v/n}$ implies that the average of $a_{ij}$ with weights $(a_{ij}-\mu)^2$ is at most $B(v)$. By the convexity and monotonicity of $h$, the total tangent deficit of $2\sum\sqrt{a_{ij}}$ is at least $J(v)$.
+
+For the angular term, the binomial series with nonnegative even-order deficits implies, whenever $|2t|\le a$,
+\[
+ \sqrt{a+2t}+\sqrt{a-2t}
+ \le2\sqrt a-\frac{t^2}{a^{3/2}}-\frac{5t^4}{4a^{7/2}}.
+\]
+Set $Y=\sum_{i<j}t_{ij}^2/a_{ij}^{3/2}$, with zero terms interpreted continuously. Since $a_{ij}\le A(v)$, we have $Y\ge T/A(v)^{3/2}$. Also
+\[
+ T=\sum_{i<j}t_{ij}^2=\frac{z-p_2}{2},\qquad
+ \sum_{i<j}t_{ij}^2 a_{ij}
+ =\sum_i p_i^2\langle u_i,\mathsf S u_i\rangle-\sum_i p_i^3.
+\]
+The trace-one, rank-five spectral inequality gives
+\[
+ \lambda_{\max}(\mathsf S)\le\frac15+\sqrt{\frac45(z-1/5)}=\Lambda,
+\]
+and $\sum_i p_i^3\ge(\sum_i p_i^2)^2=p_2^2$. Therefore $\sum_{i<j}t_{ij}^2 a_{ij}\le C$. Jensen for $a\mapsto a^{-3/2}$ with weights $t_{ij}^2/T$ yields $Y\ge T^{5/2}/C^{3/2}$, hence $Y\ge X$.
+Finally Cauchy--Schwarz and Jensen give
+\[
+ \sum_{i<j}\frac{t_{ij}^4}{a_{ij}^{7/2}}
+ \ge \frac{\bigl(\sum_{i<j}t_{ij}^2/a_{ij}^{3/2}\bigr)^2}{\sum_{i<j}\sqrt{a_{ij}}}
+ \ge\frac{Y^2}{m\sqrt\mu}\ge\frac{X^2}{m\sqrt\mu}.
+\]
+Combining the tangent and angular deficits proves~\eqref{eq:joint}.
+\end{proof}
+
+\section{An exact certificate for $D_{15}$}
+\begin{theorem}[Strict $D_{15}$ qutrit/Schmidt-three obstruction]\label{thm:15}
+For the normalized $D_{15}$ positive-root Gram Bell expression $M_{15}$,
+\[
+ \boxed{\quad Q_{15}(\SN\le3)
+ \le\frac12\left(14\sqrt{30}-\frac{919}{1000}\right)^2
+ <2870=L_{1\mathrm{bit}}(M_{15})<2940=Q_{15}.\quad}
+\]
+In particular, a score exceeding 2870 within the no-communication quantum model certifies Schmidt number at least four. There are $15\cdot14=210$ binary settings per party.
+\end{theorem}
+\begin{proof}
+For any configuration, $0\le v\le14/15$. The analytic quantity $J(v)$ is nondecreasing in $v$, since for $B(v)=\mu+c\sqrt v$ with $c>0$,
+\[
+ \frac{v}{(\sqrt{B(v)}+\sqrt\mu)^2}
+ =\frac{(\sqrt{B(v)}-\sqrt\mu)^2}{c^2}.
+\]
+The exact verifier first establishes $J(1/50)>919/1000$. Thus $v\ge1/50$ is settled without involving $z$.
+
+For $0\le v\le1/50$, $p_2\le13/150<1/5\le z\le1$, so $T,C>0$. The script \texttt{verify\_d15.py} builds a finite partition of the rectangle $[0,1/50]\times[1/5,1]$ into 1,707 rational rectangles. For each rectangle it substitutes interval-endpoint rational \emph{lower} bounds for $v,T$ and \emph{upper} rational square-root bounds for $A,B,C$ in~\eqref{eq:joint}, then checks
+\[
+ \boxed{\quad J(v)+X+\frac{5X^2}{4m\sqrt\mu}>\frac{919}{1000}.\quad}
+\]
+There are 3,412 exact node tests; all leaves pass. The stored list is then independently audited by \texttt{verify\_d15\_independent.py}, which checks 61 horizontal slabs for full coverage without gaps or overlaps, and re-evaluates every rational lower bound. No floating-point comparison is used.
+
+The PSD rank-$2d-1$ comparison established in V13 yields $Q_{15}(\SN\le3)\le\V_5(M_{15})=\sup_b\mathcal S^2/(2H)$. The certified classic signed-permutation witness and the $(a,b)=(5,7)$ grid upper bound both equal 2870. The displayed radical bound is strictly below 2870 by exact rational squaring, and the unrestricted optimum $2940=15\cdot14^2$ is the original tight-frame value.
+\end{proof}
+\section{Scope and immediate next problem}
+Together with V13--V14 and the other V15 note, the method now certifies Schmidt number at least four for every $D_n$ with $10\le n\le15$, and for all $n\ge20$. The finite gap $16\le n\le19$ is not closed. The claim concerns the original Gram-root Bell family and does not assert that local Hilbert dimension four suffices to violate it. The underlying frame bounds, convexity identities, and PSD correlation tools have substantial prior art; only the \emph{specific combination and certified finite-family consequences} are candidate research contributions pending bibliographic and independent mathematical scrutiny.
+
+\noindent\textbf{Key prior art:} I.~M\'arton et al., \emph{npj Quantum Information} \textbf{10}, 79 (2024), doi:10.1038/s41534-024-00874-1; J.~Bri\"et et al., \emph{Theory of Computing} \textbf{10}, 77--105 (2014), doi:10.4086/toc.2014.v010a004.
+\end{document}

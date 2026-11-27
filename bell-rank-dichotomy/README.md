@@ -15,6 +15,7 @@ $$\mathcal{Q}_{n,k} = \max_{\substack{b_0,\dots,b_{n-1}\in\mathbb{R}^k \\ H(B) >
 - **Rank-6 Sufficiency ($n \ge 20$):** Uniform sampling on $S^5$ ($e_6 = \frac{4096}{945\pi}$) proves existence analytically for $n \ge 54$; eight explicit integer matrices ($n=20\text{--}27$) plus a single $28\times 6$ integer seed certified by **28 strictly positive integer quartics** $P_s(1+u)$ prove
   $$\mathcal{Q}_{n,6} > L_n \qquad \forall\, n \ge 20.$$
 - **Sharp Dichotomy:** For every $n \ge 190$, the minimum real-vector rank beating one bit of communication for $D_n$ is **precisely $k_{\min} = 6$** (Clifford local Hilbert dimension $d=8$).
+- **Finite Small-$n$ Rank-5 / Schmidt-Number-$\le 3$ Obstructions ($D_{13}, D_{14}, D_{15}$):** See [`finite-rank5-d13-d15/`](./finite-rank5-d13-d15/), which certifies $\mathcal{Q}_{n,5} < L_n$ (and hence $Q_n(\mathrm{SN}\le 3) < L_n$, witnessing Schmidt number $\ge 4$ whenever $L_n$ is exceeded) for $D_{13}$ (14 rational intervals), $D_{14}$ (60 rational intervals), and $D_{15}$ (1,707 exact rational rectangles audited across 61 $x$-slabs).
 
 ### 2. Fixed Local Dimension $d = 8$ for All $n \ge 13$ with Uniform Visibility Tolerance (Theorem 2)
 At rank $k=7$ (still Clifford local dimension $d=8$):
