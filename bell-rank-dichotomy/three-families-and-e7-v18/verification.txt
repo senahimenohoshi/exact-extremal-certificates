@@ -1,0 +1,28 @@
+﻿=== bell-rank-dichotomy/three-families-and-e7-v18/verify_v18.py ===
+PASS A: 328 integer witnesses, n=17..344; minimum certified gap: 17 0.3950596205560413
+PASS A: all n>=345 via exact rational polynomial + derivative certificate
+PASS B: 156 Q(sqrt2) witnesses, n=10..165; minimum gap: (10, 0.0388905412731404)
+PASS B: all n>=166 via exact rational polynomial + derivative certificate
+PROVED conditional on documented analytic lemmas: V_5(A)<L_1bit(A) n>=17; V_5(B)<L_1bit(B) n>=10
+=== bell-rank-dichotomy/three-families-and-e7-v18/verify_crossroot_tail.py ===
+PASS: sqrt(2) Pell lower bound, exact coefficients and positivity derivatives.
+TYPE A: for every integer n>=345, L_1bit(A_{n-1})>V_5(A_{n-1})>=Q(SN<=3).
+TYPE B: for every integer n>=166, L_1bit(B_n unit roots)>V_5(B_n)>=Q(SN<=3).
+Guaranteed G_A(345)/345 > 0.1638746534389886
+Guaranteed G_B(166) > 57.17032700328009
+=== bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_4design.py ===
+PASS: E7 4th-moment tensor identity (all 210 quartic coefficients), exact integer arithmetic.
+PASS: two-case eigenvalue bound, uniform 1/8 distance deficit.
+PASS: V_5(E7) <= (sqrt(567)-1/8)^2 < 563.
+PASS: original E7 one-bit lower 563 and previously derived V1 modular-exclusion arithmetic.
+PASS: all 80 exact rational eigenvalue intervals certify S deficit >= 1/5; minimum local slack: 0.0006670880455947429
+STRONGER E7: V_5(E7) <= (sqrt(567)-1/5)^2 < 563; no float decisions.
+PASS E7: 100 exact spectral intervals give V_6 <= (sqrt567-19/200)^2 < 563; rank 7 is necessary and sufficient for separation.
+THEOREM: E7 / 63 inputs per party: Q(Schmidt number <=3) <= (sqrt567-1/5)^2 < L_1bit=563 < Q=567.
+=== bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_statistics.py ===
+E7/63 one-bit threshold= 563.000000000000 visibility= 99.294532628% Hoeffding-N= 429529
+E7/63 SN<=3 threshold= 557.515295280167 visibility= 98.327212571% Hoeffding-N= 76395
+D10/90 one-bit threshold= 805.000000000000 visibility= 99.382716049% Hoeffding-N= 561017
+D10/90 SN<=3 threshold= 804.976659550625 visibility= 99.379834512% Hoeffding-N= 555816
+PASS E7 Gram: total nonzero ordered positions 2079 / 3969 total coefficient L1 1071 squared sum 567
+

@@ -20,6 +20,7 @@ Continuous relaxations and $n \to \infty$ asymptotics routinely bring an extrema
   - **Rank $= 6$ Sufficiency ($n \ge 20$):** Uniform-$S^5$ sampling proves violation analytically for $n \ge 54$; eight exact integer witnesses ($20\le n\le 27$) plus a single $28\times 6$ integer seed certified by **28 strictly positive integer quartics** prove $\mathcal{Q}_{n,6} > L_n$ for **all $n \ge 20$**.
   - **Dichotomy:** For every $n \ge 190$, the minimum real-vector rank beating one bit of communication for $D_n$ is **precisely $k_{\min} = 6$** (Clifford local dimension $d = 8$).
   - **Finite Rank-5 / Schmidt-Number-$\le 3$ Certificates ($D_{13}, D_{14}, D_{15}$):** [`bell-rank-dichotomy/finite-rank5-d13-d15/`](./bell-rank-dichotomy/finite-rank5-d13-d15/) certifies $\mathcal{Q}_{n,5} < L_n$ (and hence $Q_n(\mathrm{SN}\le 3) < L_n$) for $D_{13}$ (14 rational intervals), $D_{14}$ (60 rational intervals), and $D_{15}$ (1,707 exact rational rectangles audited across 61 $x$-slabs via weighted Jensen + rank-5 spectral + fourth-order angular deficits).
+  - **Gap-Free $A_{n-1}$ ($n\ge 17$), $B_n$ ($n\ge 10$), and 63-Setting $E_7$ 4-Design Witnesses (V18):** [`bell-rank-dichotomy/three-families-and-e7-v18/`](./bell-rank-dichotomy/three-families-and-e7-v18/) extends $Q_{\mathrm{SN}\le 3} < L_{1\mathrm{bit}} < Q$ to all $A_{n-1}$ ($n\ge 17$, 328 static permutations + $n\ge 345$ Pell tail) and all normalized $B_n$ ($n\ge 10$, 156 $\mathbb{Q}(\sqrt{2})$ signed permutations + $n\ge 166$ Pell tail), and proves via the $E_7$ spherical 4-design identity (210 quartic terms) that $\mathcal{V}_5(E_7)\le(\sqrt{567}-\frac{1}{5})^2\approx 557.515 < 563$ and $\mathcal{V}_6(E_7)\le(\sqrt{567}-\frac{19}{200})^2\approx 562.48 < 563$ (establishing rank 7 as necessary and sufficient for $E_7$, with $\mathrm{SN}\ge 4$ visibility threshold $\approx 98.33\%$).
 - **Fixed Local Dimension $d=8$ Coverage & Noise Tolerance:** At rank $k=7$ (still $d=8$), eight finite integer witnesses ($13 \le n \le 20$) and a single $20\times 7$ seed certified by **20 strictly positive integer quartics** prove $\mathcal{Q}_{n,7} > L_n$ for all $n \ge 13$ and $\frac{399}{400}\mathcal{B}_n^{(8)} > L_n$ (99.75% uniform visibility) for **all $n \ge 20$**.
 - **General-State Variational Outlook:** Derives the exact state-weighted Schatten-1 duality $Q_n(d)$ for arbitrary bipartite Schmidt states of local Hilbert dimension $d$, cleanly separating real-vector rank $k=5$ from the open noncommutative optimization problem $Q_n(d=4)$.
 
@@ -52,7 +53,7 @@ Every Lean 4 file was verified with **Lean 4.19.0** and **Mathlib v4.19.0** (`c4
 
 | Module | Lean 4.19.0 Verified | Python Exact Verified (stdlib only) | Proved in Prose (`paper.tex`) |
 |---|---|---|---|
-| **[`bell-rank-dichotomy/`](./bell-rank-dichotomy/)** | — | 9 scripts + 19 JSONs: $n\ge 190$ rank-5 threshold, $D_{13}\text{--}D_{15}$ finite rank-5/$\mathrm{SN}\le 3$ certificates (14 / 60 intervals & 1,707 rectangles), $n\ge 54$ analytic $S^5$, 8 finite + 28 quartics (rank 6, $n\ge 20$), 8 finite + 20 quartics ($d=8$, $n\ge 13$, $\eta=399/400$ for $n\ge 20$), Gaussian $n\ge 197$ | PSD Gram duality, 5D radial-stability distance-energy lemma, exact tangent/spectral-quartic deficits, state-weighted Schatten-1 duality |
+| **[`bell-rank-dichotomy/`](./bell-rank-dichotomy/)** | — | 13 scripts + 21 JSONs: $n\ge 190$ rank-5 threshold, $D_{13}\text{--}D_{15}$ finite $\mathrm{SN}\le 3$ certificates (14 / 60 intervals & 1,707 rectangles), gap-free $A_{n-1}$ ($n\ge 17$, 328 perms) & $B_n$ ($n\ge 10$, 156 $\mathbb{Q}(\sqrt{2})$ perms) + Pell tails, $E_7$ 210-term 4-design + 80/100 intervals (SymPy), rank-6 ($n\ge 20$) & $d=8$ ($n\ge 13$) quartics | PSD Gram duality, 5D radial-stability & finite-atom projection discrepancy, 4-design tangent remainder, state-weighted Schatten-1 duality |
 | **[`bell-root-systems/`](./bell-root-systems/)** | `E7Certificate.lean`: $E_7$ defect identity, mod-20 gap ($248$), $L\le 563$, 63-root witness | 6 scripts: $E_7$ reflections/mod-8, 26 exact $D_n$ ($4\le n\le 27, 31, 32$), open $D_{28}\text{--}D_{30}$, $A_2\text{--}A_{17}$ (with $9!$ check), $B_1\text{--}B_{10}$ in $\mathbb{Z}[\sqrt{2}]$ | Weyl-chamber gallery transitivity, hypermatching pruning, spherical-rank moments, spectral SOS rigidity |
 | **[`alkane-trees-sigma/`](./alkane-trees-sigma/)** | `Carbon.lean` (diagonalization + Voronoi), `Cells.lean` (13 boxes), `EightVertices.lean` (**complete end-to-end 8-vertex counterexample**) | 2 scripts: 13 rational boxes (`check.py`), exhaustive isomer check through $n=13$ (`isomers.py`) | Real-series enclosures, Prüfer realizability, growth operator, decane GF, $c_n \uparrow 4/\log 3$ |
 
@@ -65,9 +66,9 @@ Every Lean 4 file was verified with **Lean 4.19.0** and **Mathlib v4.19.0** (`c4
 
 ## Quick Reproduction
 
-### Python (17 exact stdlib-only scripts, automated on every push via GitHub Actions)
+### Python (21 exact scripts, automated on every push via GitHub Actions; stdlib-only except `verify_E7_4design.py` which uses `sympy`)
 ```bash
-# Paper I: Sharp real-vector rank dichotomy (D_n) + finite D_13..D_15 SN<=3 certificates
+# Paper I: Sharp real-vector rank dichotomy (D_n), D_13..D_15, A/B gap-free & E_7 4-design
 python3 bell-rank-dichotomy/scripts/verify_v8.py
 python3 bell-rank-dichotomy/scripts/verify_analytic_bounds.py
 python3 bell-rank-dichotomy/scripts/verify_rank6.py
@@ -77,6 +78,10 @@ python3 bell-rank-dichotomy/scripts/verify_gaussian_projection.py
 python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_v15.py
 python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15.py
 python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15_independent.py
+python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_v18.py
+python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_crossroot_tail.py
+python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_4design.py
+python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_statistics.py
 
 # Paper II: Three root families (D_n, A_{n-1}, B_n) & E_7
 python3 bell-root-systems/scripts/check_bell.py

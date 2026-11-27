@@ -13,7 +13,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Paper I — Real-vector rank dichotomy & D13-D15 SN<=3 certificates
+      - name: Install sympy (for E7 210-term 4-design symbolic identity)
+        run: pip install sympy
+      - name: Paper I — Real-vector rank dichotomy, D13-D15, A/B gap-free & E7 4-design
         run: |
           python3 bell-rank-dichotomy/scripts/verify_v8.py
           python3 bell-rank-dichotomy/scripts/verify_analytic_bounds.py
@@ -24,6 +26,10 @@ jobs:
           python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_v15.py
           python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15.py
           python3 bell-rank-dichotomy/finite-rank5-d13-d15/verify_d15_independent.py
+          python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_v18.py
+          python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_crossroot_tail.py
+          python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_4design.py
+          python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_statistics.py
       - name: Paper II — Root-system one-bit Bell bounds (D_n, A_{n-1}, B_n, E_7)
         run: |
           python3 bell-root-systems/scripts/check_bell.py
