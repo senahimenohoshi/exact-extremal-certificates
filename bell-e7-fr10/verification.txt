@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib4 tag v4.19.0 (commit c44e0c8ee63ca166450922a373c7409c5d26b00b)
+
+Checking E7Certificate.lean:
+'E7Bell.score_le_563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E7Bell.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Running python3 scripts/check_bell.py:
+E7: 63 signed responses, eight times the attained score = 4504; modular gaps = [248, 248], total at score 564 = 336.
+FR10: 90 signed responses, attained score = 805; modular gap = 40, total at score 806 = 20.

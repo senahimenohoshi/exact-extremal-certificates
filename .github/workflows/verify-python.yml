@@ -1,0 +1,21 @@
+name: Python Exact Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify E7 (563) and FR10 (805) Bell certificates
+        run: python3 bell-e7-fr10/scripts/check_bell.py
+      - name: Verify 13-box rational interval certificate for alkane skeletons
+        run: python3 alkane-trees-sigma/scripts/check.py
+      - name: Verify exhaustive alkane isomer enumeration through n = 13
+        run: python3 alkane-trees-sigma/scripts/isomers.py

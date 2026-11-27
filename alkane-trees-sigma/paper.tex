@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=1in,vmargin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{remark}{Remark}
+\title{A Ten-Carbon Recurrence for Extremal Alkane Skeletons and the Sharp Finite-Size Threshold for Modified Total $\sigma$-Irregularity}
+\author{}
+\date{Research preprint, 27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We establish two exact finite-size extremal results for the modified total $\sigma$-irregularity $F_p(G)=\sum_{\{v,w\}\subset V(G)}|d(v)-d(w)|^p$ on chemical graphs. First, for a hydrogen-suppressed alkane skeleton (chemical tree) on $n\ge2$ vertices at $p=1/n$, we prove that the maximizing degree multiplicity vector $(x_1,x_2,x_3,x_4)$ is unique for every $n\ge2$ and obeys an exact ten-carbon periodicity: increasing $n$ by ten adds $(4,3,2,1)$, so every maximizer has $\lfloor n/10\rfloor$ quaternary carbons. The proof diagonalizes $F_{1/n}$ on the plane prescribed by the handshaking identity, reduces the problem to finding the nearest point of a two-dimensional parity lattice, and certifies all orders $n\ge2$ (including the infinite tail) via thirteen rational interval boxes verified by kernel reduction in Lean~4.19.0. We also give an explicit ten-carbon growth operation and a generating-function enumeration showing that $17$ of the $75$ decane skeletons are extremal. Second, for unrestricted connected chemical graphs of order $n=4k\ge8$ at $p=c/n$, we determine the exact finite-size threshold $c_n=nt_n$ below which balanced multiplicities $(k,k,k,k)$ maximize $F_{c/n}$, prove that $c_n$ increases strictly to $4/\log 3$, and identify the sharp uniform endpoint $c_8\approx 3.0548 < 4/\log 3$, correcting the uniform range stated in Theorem~2.2 of Dimitrov et al.~(2026). An explicit eight-vertex counterexample at $c=16/5$ is formally verified end-to-end in Lean~4.19.0.
+\end{abstract}
+
+\section{Introduction and Scope}
+Write $x_i$ for the number of vertices of degree $i$ in a chemical graph (a connected simple graph of maximum degree at most four). A hydrogen-suppressed alkane skeleton is a chemical tree; conversely, every tree of maximum degree at most four is an alkane carbon skeleton. We study an extremal problem purely for unlabelled graph connectivity: distinct constitutional isomers with the same degree multiplicity vector $(x_1,x_2,x_3,x_4)$ attain the same objective value, and no chemical energy or abundance model enters the definition.
+
+Knor, \v Skrekovski, Filipovski, and Dimitrov \cite{original} introduced the modified total $\sigma$-irregularity
+\[
+ F_p(G)=\sum_{\{v,w\}\subset V(G)}|d(v)-d(w)|^p,\qquad p>0.
+\]
+Their Conjecture~10 concerns unrestricted connected chemical graphs at $p=1/n$, predicting nearly balanced degree multiplicities for all $n\ge7$. In a follow-up study, Dimitrov et al.\ \cite{follow} analyzed $p=c/n$ for orders $n=4k\ge8$ (confirming the $4\mid n$ case of Conjecture~10 at $c=1$ and proposing the uniform threshold $c < 4/\log 3$ in their Theorem~2.2). For unrestricted chemical graphs at $c=1$, a complete proof and Lean formalization of Conjecture~10 covering all four residue classes modulo~$4$ ($n\ge7$) was recently released by Aurantium-47 \cite{aurantium2026}.
+
+This paper resolves two complementary problems not addressed by \cite{aurantium2026} or \cite{edge} (the latter studies the edge-based $\sigma$-index on chemical trees rather than the all-pairs total index $F_{1/n}$):
+\begin{enumerate}
+  \item \textbf{Chemical trees (alkane skeletons) at $p=1/n$.} Imposing acyclicity fixes the degree sum at $2n-2$, changing both the ambient integer lattice and the limiting proportions from $(1/4,1/4,1/4,1/4)$ to $(0.4,0.3,0.2,0.1)$ with an exact ten-carbon recurrence for all $n\ge2$ (Theorem~\ref{th:tree}).
+  \item \textbf{Sharp finite-size threshold for unrestricted chemical graphs ($n=4k\ge8$, $p=c/n$).} Tracking the exact integer rounding boundary in Theorem~2.1 of \cite{follow} reveals a strictly increasing finite-size threshold $c_n = nt_n \uparrow 4/\log 3$ whose infimum is $c_8 \approx 3.0548$ (Theorem~\ref{th:threshold}), accompanied by a completely machine-checked eight-vertex counterexample to the uniform bound $4/\log 3$ in Theorem~2.2 of \cite{follow}.
+\end{enumerate}
+
+\begin{theorem}\label{th:tree}
+Let $n=10q+r\ge2$, $0\le r<10$, and set
+\[
+ (k_0,\ldots,k_9)=(1,1,2,2,2,3,3,3,4,4).
+\]
+Among chemical trees of order $n$, precisely the trees with the following degree multiplicities maximize $F_{1/n}$:
+\[
+ (x_1,x_2,x_3,x_4)=(4q+k_r,\ 3q+r+2-2k_r,\ 2q+k_r-2,\ q).
+\]
+\end{theorem}
+For example, $n=10,20,30$ give $(5,3,1,1)$, $(9,6,3,2)$, and $(13,9,5,3)$. For $n=10$ one realization is 2,2,4-trimethylheptane: carbons~2 and~4 on the heptane chain are quaternary and tertiary, respectively. The limiting fractions are $(0.4,0.3,0.2,0.1)$, which alone do not determine the residue corrections or the first appearance of a quaternary carbon at $n=10$.
+
+\section{A Two-Dimensional Parity Lattice}
+Write $(a,b,c,d)=(x_1,x_2,x_3,x_4)$, $u=2^p-1$, and $v=3^p-1$. Grouping unordered vertex pairs by degree difference gives
+\[
+ F_p=ab+bc+cd+(1+u)(ac+bd)+(1+v)ad.
+\]
+For any tree of order $n\ge2$, $a+b+c+d=n$ and $a+2b+3c+4d=2n-2$. Separate the symmetric and antisymmetric coordinates $s=a+d$ and $z=a-d$. The two linear constraints imply $b+c=n-s$ and $b-c=M-3z$ with $M=n+4$. Therefore an integer pair $(s,z)$ yields integer counts $(a,b,c,d)$ exactly when $s\equiv z\pmod 2$. Nonnegativity imposes $s\ge |z|$ and $n-s\ge |M-3z|$.
+
+Set $A=2+2u-v$ and $B=10-6u+v$. Direct expansion (formally verified as \texttt{Carbon.diagonal} in \texttt{lean/Carbon.lean}) gives
+\[
+ 4F_p=n^2-M^2+2n(1+u)s-As^2+(6-2u)Mz-Bz^2.
+\]
+At $p=1/n$ both quadratic coefficients $A$ and $B$ are strictly positive (as certified below). Setting the continuous center to $S=n(1+u)/A$ and $H=M(3-u)/B$, maximizing $F_p$ over the parity lattice is equivalent to minimizing $A(s-S)^2+B(z-H)^2$.
+
+\begin{lemma}\label{lem:cell}
+For a proposed lattice point $(s_0,z_0)$ with $s_0\equiv z_0\pmod 2$, put $X=A(S-s_0)$ and $Y=B(H-z_0)$. Then $(s_0,z_0)$ is the unique closest point of the parity lattice if
+\[
+ |X|<A,\qquad |Y|<B,\qquad 2(|X|+|Y|)<A+B.
+\]
+\end{lemma}
+\begin{proof}
+A nonzero lattice displacement $(i,j)$ with $i\equiv j\pmod 2$ changes the weighted squared distance by $Ai^2-2Xi+Bj^2-2Yj$. If one component vanishes, the other has magnitude at least~$2$, and $|X|<A$ (respectively $|Y|<B$) makes the change strictly positive. If both $i$ and $j$ are nonzero, then $Ai^2-2Xi\ge A-2|X|$ because $(|i|-1)(A(|i|+1)-2|X|)\ge0$; applying the analogous bound to $j$ and adding yields $A+B-2(|X|+|Y|)>0$. This lemma is formally verified as \texttt{Carbon.parity\_voronoi} in \texttt{lean/Carbon.lean}.
+\end{proof}
+
+\section{A Uniform Thirteen-Box Rational Certificate}
+Choose $(s_0,z_0)=(5q+k_r,\,3q+k_r)$. Put $t=1/n$, $U=(2^t-1)/t$, and $V=(3^t-1)/t$, extended continuously at $t=0$. Substituting $n=10q+r$ eliminates all terms of order $n$ and expresses the exact tests of Lemma~\ref{lem:cell} solely in terms of $(r,k_r,t)$:
+\begin{align*}
+ X &= \frac{V}{2} + \Bigl(\frac{r}{2}-k_r\Bigr)A,\\
+ Y &= 12 - 4u + \frac{4}{5}U - \frac{3}{10}V + \Bigl(\frac{3r}{10}-k_r\Bigr)B.
+\end{align*}
+The accompanying \texttt{scripts/check.py} bounds all three strict slacks in Lemma~\ref{lem:cell} from below by $1/50$. For each residue class $r\in\{0,\dots,9\}$, a single interval $0\le t\le 1/m_r$ certifies every $n\ge m_r$ simultaneously, leaving only the three individual orders $n=2,4,11$. Table~\ref{tab:slacks} records lower bounds (rounded down to thousandths) for the minimum of the three slacks.
+
+\begin{table}[h]
+\centering
+\small
+\[
+\begin{array}{c|rrrrrrrrrr}
+r & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\ \hline
+m_r & 10 & 21 & 12 & 3 & 14 & 5 & 6 & 7 & 8 & 9 \\
+1000\times\text{lower bound} & 289 & 26 & 334 & 846 & 1346 & 1154 & 1196 & 131 & 1263 & 205
+\end{array}
+\]
+\caption{Uniform slack lower bounds for the ten infinite residue intervals ($0\le t\le 1/m_r$). Singletons $n\in\{2,4,11\}$ also satisfy $\text{slack} > 1/50$.}
+\label{tab:slacks}
+\end{table}
+
+\paragraph{Enclosure of $\log b$ and $(b^t-1)/t$.}
+For $b\in\{2,3\}$, set $w=(b-1)/(b+1)$, sum the first twelve terms of $2\sum_{j\ge0} w^{2j+1}/(2j+1)$, and bound the positive remainder by $2w^{25}/(25(1-w^2))$. This certifies the rational intervals $[l,h]=[0.6931,0.6932]$ for $\log 2$ and $[1.0986,1.0987]$ for $\log 3$. On any interval $[t_0,t_1]$ with $0\le t_0\le t_1$ and $t_1 h < 3$, the series
+\[
+ \frac{b^t-1}{t} = L + \frac{t L^2}{2!} + \frac{t^2 L^3}{3!} + \cdots \qquad (L=\log b)
+\]
+has all positive terms and consecutive term ratios at most $tL/3$ after the second term, so $(b^t-1)/t$ lies in the closed rational interval
+\[
+ \Bigl[\, l + \frac{l^2 t_0}{2},\; h + \frac{h^2 t_1}{2(1-t_1 h/3)} \,\Bigr].
+\]
+Substituting these intervals into $A,B,X,Y$ using exact rational interval arithmetic certifies all thirteen boxes. Lean~4.19.0 with Mathlib~v4.19.0 verifies \texttt{Carbon.diagonal}, \texttt{Carbon.parity\_voronoi}, and all thirteen rational box comparisons (\texttt{CarbonCells.thirteen\_boxes} in \texttt{lean/Cells.lean}) by kernel reduction; the real-series enclosures and Pr\"ufer realizability are proved in prose here.
+
+\paragraph{Graphical realizability.}
+The lattice point $(s_0,z_0)=(5q+k_r,3q+k_r)$ yields the exact counts $(x_1,x_2,x_3,x_4)$ of Theorem~\ref{th:tree}. They are nonnegative integers (for $r\in\{0,1\}$ we have $q\ge1$ since $n\ge2$), sum to $n$, and satisfy $\sum_{i=1}^4 i x_i = 2n-2$. Placing each label of prescribed degree $i$ exactly $i-1$ times in a Pr\"ufer word produces a word of length $\sum_{i=1}^4 (i-1)x_i = n-2$ (empty for ethane, $n=2$), which bijectively constructs a tree with those exact degrees. By Lemma~\ref{lem:cell}, no other degree multiplicity vector achieves as large a value of $F_{1/n}$, proving Theorem~\ref{th:tree}.
+
+\section{Growth Operator and Constitutional Isomers}
+The ten-carbon recurrence admits a direct graph-theoretic realization. Choose any leaf of an extremal skeleton and attach to it one endpoint $A$ of a five-carbon path $A$--$B$--$C$--$D$--$E$; attach one extra leaf to $C$, one extra leaf to $D$, and three extra leaves to $E$. The ten new vertices have degrees adding $(5,2,2,1)$, while the original leaf becomes degree~$2$, for a net change of $(4,3,2,1)$. Thus the operation maps every extremal skeleton of order $n$ to an extremal skeleton of order $n+10$.
+
+For decane ($n=10$), the unique extremal degree vector is $(5,3,1,1)$. Suppressing the three degree-$2$ vertices leaves a unique homeomorphic core consisting of a degree-$3$ vertex adjacent to a degree-$4$ vertex, carrying two indistinguishable leaf branches and three indistinguishable leaf branches, respectively. Subdividing the central edge and the two groups of indistinguishable leaf branches a total of three times gives the exact count of maximizing constitutional isomers via the generating function
+\[
+ [z^3]\frac{1}{(1-z)^3(1-z^2)^2(1-z^3)} = 17.
+\]
+As an independent check, \texttt{scripts/isomers.py} enumerates all unlabelled alkane skeletons through order~$13$ by leaf addition with canonical tree codes and compares $F_{1/n}$ directly using exact integer $n$th-root brackets. At orders $9,10,11,12,13$, the counts (maximizing / total alkane skeletons) are $9/35$, $17/75$, $33/159$, $73/355$, and $174/802$.
+
+\section{Sharp Finite-Size Threshold for Unrestricted Chemical Graphs}
+Dimitrov et al.\ \cite{follow} study connected chemical graphs of order $n=4k\ge8$ at exponent $p=c/n$ ($0<p\le 1$). Their Theorem~2.1 rounds the stationary point of the concave quadratic objective in degree-multiplicity space, and their Theorem~2.2 uses the $n\to\infty$ limit of that rounding boundary to state that balanced multiplicities $(k,k,k,k)$ are optimal for all $0\le c < 4/\log 3$ and all $n=4k\ge8$. We determine the exact finite-size threshold $c_n$ and show that the uniform threshold valid for all $n=4k\ge8$ is strictly smaller than $4/\log 3$.
+
+\begin{theorem}\label{th:threshold}
+For $0<p\le 1$, define $h(t)=(3/2)^t-(1/2)^t$. For every integer $n=4k\ge8$, there is a unique $t_n\in(0,1)$ satisfying $h(t_n)=4/(n+2)$. In multiplicity space for connected chemical graphs of order $n=4k$, balanced multiplicities $(k,k,k,k)$ uniquely maximize $F_{c/n}$ when $0 < c < c_n := nt_n$, tie with $(k+1,k-1,k-1,k+1)$ at $c=c_n$, and are strictly beaten when $c > c_n$. Moreover, the sequence $(c_n)_{n=4k\ge8}$ is strictly increasing with $\lim_{n\to\infty} c_n = 4/\log 3$. Consequently, the sharp upper endpoint of the uniform open interval $(0,c_*)$ valid for all $n=4k\ge8$ is
+\[
+ c_* = c_8 = 8t_8 \approx 3.05477642, \qquad h(t_8) = \frac{2}{5}.
+\]
+\end{theorem}
+
+\begin{proof}
+By Theorem~2.1 of \cite{follow}, the stationary displacement from the balanced vector $(k,k,k,k)$ toward $(k+1,k-1,k-1,k+1)$ is
+\[
+ \delta(n,p) = \frac{k(3^p-1)}{1+2\cdot 2^p - 3^p}.
+\]
+The denominator is strictly positive on $(0,1]$ by strict concavity of $x\mapsto x^p$ (and equals $2$ at $p=1$). Writing $n=4k$, the first integer rounding transition occurs at $\delta(n,p)=1/2$, which rearranges to
+\[
+ \frac{n}{2}(3^p-1) = 1 + 2\cdot 2^p - 3^p
+ \iff \frac{n+2}{2}(3^p-1) = 2\cdot 2^p
+ \iff (n+2)h(p) = 4,
+\]
+since $h(t) = (3/2)^t - (1/2)^t = (3^t-1)/2^t$. Indeed, $h$ is strictly increasing on $[0,1]$ with $h(0)=0$ and $h(1)=1$, and $4/(n+2)\in(0,2/5]$ for $n\ge8$, establishing existence, uniqueness, and the transition at $c_n = nt_n$.
+
+To prove monotonicity of $c_n$, put $a=\log(3/2)$, $b=\log 2$, and
+\[
+ I(t) = \int_{-b}^{a} e^{tx}\,dx = \frac{e^{at}-e^{-bt}}{t} = \frac{h(t)}{t}.
+\]
+Then $h(t)=tI(t)$ and $n+2 = 4/(t_n I(t_n))$, so $c_n = n t_n = C(t_n)$ where $C(t) := 4/I(t) - 2t$. For $0\le t\le 1$, since $e^{tx}\ge 1$ on $[0,a]$ and $e^{tx}\ge e^{-b}=1/2$ on $[-b,0]$, we have $I(t) \ge a + b/2 > b$ (as $a=\log(3/2) > \frac{1}{2}\log 2 = \log\sqrt{2}$). Moreover, $I''(t) = \int_{-b}^a x^2 e^{tx}\,dx > 0$, so $I$ is convex and $I'(t) \ge I'(0) = (a^2-b^2)/2 > -b^2/2$. Therefore, on $[0,1]$,
+\[
+ C'(t) = -\frac{4 I'(t)}{I(t)^2} - 2 < -\frac{4(-b^2/2)}{b^2} - 2 = 0.
+\]
+As $n$ increases, $t_n = h^{-1}(4/(n+2))$ decreases strictly to $0$, hence $c_n = C(t_n)$ increases strictly to $C(0) = 4/I(0) = 4/(a+b) = 4/\log 3$. In particular, the infimum over $n=4k\ge8$ is $c_8 = 8t_8$ where $h(t_8)=2/5$.
+\end{proof}
+
+\paragraph{Machine-checked eight-vertex counterexample.}
+At the minimal admissible order $n=8$ ($k=2$), take $c=16/5 = 3.2 < 4/\log 3 \approx 3.6410$, so $p=c/n=2/5$.
+\begin{itemize}
+  \item $G_{\mathrm{bal}}$: a $6$-cycle $0$--$1$--$2$--$3$--$4$--$5$--$0$ with chords $(0,2),(1,3)$ and leaves $(0,6),(1,7)$, giving degree sequence $(4,4,3,3,2,2,1,1)$ and degree-difference counts $(12,8,4)$ for differences $(1,2,3)$.
+  \item $G_{\mathrm{comp}}$: a $5$-cycle $0$--$1$--$2$--$3$--$4$--$0$ with chords $(0,2),(1,3)$ and leaves $(0,5),(1,6),(2,7)$, giving degree sequence $(4,4,4,3,2,1,1,1)$ and degree-difference counts $(7,6,9)$.
+\end{itemize}
+Both graphs are connected simple chemical graphs, and using $(31/20)^5 < 9$ and $(4/3)^5 > 4$,
+\[
+ F_{2/5}(G_{\mathrm{comp}}) - F_{2/5}(G_{\mathrm{bal}})
+ = 5\cdot 3^{2/5} - 2\cdot 2^{2/5} - 5
+ > 5\cdot\frac{31}{20} - 2\cdot\frac{4}{3} - 5
+ = \frac{1}{12} > 0.
+\]
+The entire counterexample—graph simplicity, $\Delta\le 4$, path connectivity, parameter validity $0 < 16/5 < 4/\log 3$, and the strict inequality $F_{2/5}(G_{\mathrm{bal}}) + 1/12 < F_{2/5}(G_{\mathrm{comp}})$—is formally verified end-to-end without gaps in \texttt{lean/EightVertices.lean}.
+
+\begin{remark}[Relation to prior work on Conjecture~10]
+For unrestricted connected chemical graphs at $c=1$ ($p=1/n$), Conjecture~10 of \cite{original} for all $n\ge7$ (all four residue classes modulo~$4$) has been proved and formalized in Lean in \cite{aurantium2026}. Our Theorems~\ref{th:tree} and~\ref{th:threshold} address the tree-constrained (alkane) regime and the exact finite-size threshold $c_n$ for general $c=np$, neither of which is covered in \cite{aurantium2026}.
+\end{remark}
+
+\section{Machine Verification Summary}
+All Lean~4 files were checked with Lean~4.19.0 and Mathlib~v4.19.0 using zero \texttt{sorry}, no custom axioms, and no \texttt{native\_decide} (axioms: \texttt{[propext, Classical.choice, Quot.sound]}):
+\begin{itemize}
+  \item \texttt{lean/Carbon.lean}: algebraic diagonalization (\texttt{Carbon.diagonal}) and strict parity-lattice Voronoi criterion (\texttt{Carbon.parity\_voronoi}).
+  \item \texttt{lean/Cells.lean}: kernel-reduced verification of all thirteen rational interval boxes (\texttt{CarbonCells.thirteen\_boxes}).
+  \item \texttt{lean/EightVertices.lean}: complete end-to-end verification of the eight-vertex counterexample to Theorem~2.2 of \cite{follow} (\texttt{balanced\_is\_chemical}, \texttt{competitor\_is\_chemical}, \texttt{parameter\_valid}, \texttt{exact\_counterexample}).
+\end{itemize}
+The real exponential/logarithm Taylor enclosures, Pr\"ufer-word realizability, and the analytic proof of Theorem~\ref{th:threshold} are proved in prose above; \texttt{scripts/check.py} and \texttt{scripts/isomers.py} provide independent Python standard-library verification.
+
+\begin{thebibliography}{9}
+\bibitem{original} M.~Knor, R.~\v Skrekovski, S.~Filipovski, and D.~Dimitrov, \emph{Extremizing antiregular graphs by modifying total $\sigma$-irregularity}, Applied Mathematics and Computation 490 (2025), 129199. \href{https://arxiv.org/abs/2411.01530}{arXiv:2411.01530}.
+\bibitem{follow} D.~Dimitrov, S.~Filipovski, M.~Knor, and R.~\v Skrekovski, \emph{Modified total sigma-irregularity in chemical graphs}, Discrete Mathematics Letters 18 (2026), 1--7. \href{https://doi.org/10.47443/dml.2026.041}{doi:10.47443/dml.2026.041}.
+\bibitem{edge} \v Z.~Kovijani\'c Vuki\'cevi\'c, G.~Popivoda, S.~Vujo\v sevi\'c, R.~\v Skrekovski, and D.~Dimitrov, \emph{The $\sigma$-Irregularity of Chemical Trees}, MATCH Communications in Mathematical and in Computer Chemistry 91 (2024), 267--282. \href{https://doi.org/10.46793/match.91-1.267K}{doi:10.46793/match.91-1.267K}.
+\bibitem{aurantium2026} Aurantium-47, \emph{chemical-graph-sigma-extremizers}, GitHub repository (October 2026). \url{https://github.com/Aurantium-47/chemical-graph-sigma-extremizers}.
+\end{thebibliography}
+\end{document}

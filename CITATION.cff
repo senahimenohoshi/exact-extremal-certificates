@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Exact Extremal Certificates: E7/FR10 One-Bit Bell Bounds and Ten-Carbon Periodicity of Extremal Alkane Skeletons"
+message: "If you use these proofs, Lean 4 certificates, or verification scripts, please cite this repository."
+type: software
+authors:
+  - alias: senahimenohoshi
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/senahimenohoshi/exact-extremal-certificates"
+keywords:
+  - lean4
+  - formal-verification
+  - bell-inequalities
+  - quantum-information
+  - e7-root-system
+  - chemical-graph-theory
+  - extremal-graph-theory
+  - alkanes
