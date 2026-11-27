@@ -13,9 +13,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Verify E7 (563) and FR10 (805) Bell certificates
-        run: python3 bell-e7-fr10/scripts/check_bell.py
-      - name: Verify 13-box rational interval certificate for alkane skeletons
-        run: python3 alkane-trees-sigma/scripts/check.py
-      - name: Verify exhaustive alkane isomer enumeration through n = 13
-        run: python3 alkane-trees-sigma/scripts/isomers.py
+      - name: Paper I — Real-vector rank dichotomy (D_n)
+        run: |
+          python3 bell-rank-dichotomy/scripts/verify_v8.py
+          python3 bell-rank-dichotomy/scripts/verify_analytic_bounds.py
+          python3 bell-rank-dichotomy/scripts/verify_rank6.py
+          python3 bell-rank-dichotomy/scripts/verify_fixed_dim.py
+          python3 bell-rank-dichotomy/scripts/verify_infinite_d8.py
+          python3 bell-rank-dichotomy/scripts/verify_gaussian_projection.py
+      - name: Paper II — Root-system one-bit Bell bounds (D_n, A_{n-1}, B_n, E_7)
+        run: |
+          python3 bell-root-systems/scripts/check_bell.py
+          python3 bell-root-systems/scripts/verify_dn.py
+          python3 bell-root-systems/scripts/verify_dn_v4.py
+          python3 bell-root-systems/scripts/verify_dn_open.py
+          python3 bell-root-systems/scripts/verify_typeA.py
+          python3 bell-root-systems/scripts/verify_typeB10.py
+      - name: Paper III — Alkane 10-carbon periodicity & isomer enumeration
+        run: |
+          python3 alkane-trees-sigma/scripts/check.py
+          python3 alkane-trees-sigma/scripts/isomers.py

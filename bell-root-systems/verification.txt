@@ -1,0 +1,76 @@
+﻿Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib4 tag v4.19.0 (commit c44e0c8ee63ca166450922a373c7409c5d26b00b)
+
+Checking lean/E7Certificate.lean:
+'E7Bell.score_le_563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E7Bell.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== bell-root-systems/scripts/check_bell.py ===
+E7: 63 signed responses, eight times the attained score = 4504; modular gaps = [248, 248], total at score 564 = 336.
+FR10: 90 signed responses, attained score = 805; modular gap = 40, total at score 806 = 20.
+=== bell-root-systems/scripts/verify_dn.py ===
+n  a  b    N  defect  strict_upper  witness   quantum   Q-L
+ 4  2  3    14       2            39       39        36    -3
+ 5  2  3    30       2            84       84        80    -4
+ 6  2  3    55       3           155      155       150    -5
+ 7 12 17    91      91           256      256       252    -4
+ 8  5  7   140      15           395      395       392    -3
+ 9  5  7   204      16           576      576       576     0
+10  5  7   285      20           805      805       810     5
+11  5  7   385      20          1088     1088      1100    12
+12  5  7   506      24          1430     1430      1452    22
+13  5  7   650      25          1837     1837      1872    35
+14  5  7   819      26          2315     2315      2366    51
+15  5  7  1015      30          2870     2870      2940    70
+16  5  7  1240      30          3506     3506      3600    94
+17  5  7  1496      34          4230     4230      4352   122
+18 12 17  1785     201          5047     5047      5202   155
+PASS: all n=4..18 tight integer certificates, witnesses, and quantum threshold.
+=== bell-root-systems/scripts/verify_dn_v4.py ===
+D_19: exact one-bit classical value 5964; delta_12,17=237; quantum=6156; PASS
+D_20: exact one-bit classical value 6985; delta_12,17=238; quantum=7220; PASS
+D_21: exact one-bit classical value 8116; delta_12,17=254; quantum=8400; PASS
+D_22: exact one-bit classical value 9363; delta_12,17=263; quantum=9702; PASS
+D_23: exact one-bit classical value 10732; delta_12,17=267; quantum=11132; PASS
+D_24: exact one-bit classical value 12228; delta_12,17=292; quantum=12696; PASS
+D_25: exact one-bit classical value 13857; delta_12,17=292; quantum=14400; PASS
+D_26: exact one-bit classical value 15625; delta_12,17=317; quantum=16250; PASS
+D_27: exact one-bit classical value 17537; delta_12,17=321; quantum=18252; PASS
+D_31: exact one-bit classical value 26740; delta_12,17=383; quantum=27900; PASS
+D_32: exact one-bit classical value 29459; delta_12,17=384; quantum=30752; PASS
+All 11 V4 exact certificates passed using integer-only Python.
+=== bell-root-systems/scripts/verify_dn_open.py ===
+D_28: only VERIFIED INTERVAL [19598, 19599] (NOT an exact value)
+D_29: only VERIFIED INTERVAL [21815, 21816] (NOT an exact value)
+D_30: only VERIFIED INTERVAL [24194, 24195] (NOT an exact value)
+=== bell-root-systems/scripts/verify_typeA.py ===
+A_02: L=   5, 4Q=   18, certificate=grid (2,3), delta=8
+A_03: L=  14, 4Q=   48, certificate=grid (1,1), delta=4
+A_04: L=  28, 4Q=  100, certificate=grid (2,3), delta=8
+A_05: L=  49, 4Q=  180, certificate=grid (2,3), delta=6
+A_06: L=  78, 4Q=  294, certificate=grid (2,3), delta=16
+A_07: L= 118, 4Q=  448, certificate=grid (2,3), delta=8
+A_08: L= 168, 4Q=  648, certificate=full n! exhaustive enumeration
+A_09: L= 232, 4Q=  900, certificate=grid (5,7), delta=90
+A_10: L= 310, 4Q= 1210, certificate=grid (2,3), delta=24
+A_11: L= 403, 4Q= 1584, certificate=grid (5,7), delta=108
+A_12: L= 513, 4Q= 2028, certificate=grid (12,17), delta=728
+A_13: L= 642, 4Q= 2548, certificate=grid (5,7), delta=110
+A_14: L= 791, 4Q= 3150, certificate=grid (5,7), delta=120
+A_15: L= 960, 4Q= 3840, certificate=grid (5,7), delta=160
+A_16: L=1152, 4Q= 4624, certificate=grid (12,17), delta=864
+A_17: L=1369, 4Q= 5508, certificate=grid (5,7), delta=162
+PASS: A_{n-1} n=3..18, sharp quantum crossover n=17; n>=17 from Cauchy.
+=== bell-root-systems/scripts/verify_typeB10.py ===
+B_1 witness 2L = 2 + (0)*sqrt(2) = 2; signed permutation: (0,)
+B_2 witness 2L = 8 + (8)*sqrt(2) > 16; signed permutation: (-1, 0)
+B_3 witness 2L = 32 + (20)*sqrt(2) > 54; signed permutation: (1, -2, 0)
+B_4 witness 2L = 86 + (36)*sqrt(2) > 128; signed permutation: (-1, -3, 2, 0)
+B_5 witness 2L = 172 + (64)*sqrt(2) > 250; signed permutation: (4, -3, 0, 2, -1)
+B_6 witness 2L = 316 + (92)*sqrt(2) > 432; signed permutation: (5, -4, -1, 0, 3, -2)
+B_7 witness 2L = 520 + (128)*sqrt(2) > 686; signed permutation: (-5, 2, 6, -4, 1, -3, 0)
+B_8 witness 2L = 800 + (168)*sqrt(2) > 1024; signed permutation: (-7, 3, 6, -1, 5, -4, -2, 0)
+B_9 witness 2L = 1166 + (212)*sqrt(2) > 1458; signed permutation: (-8, -4, -7, -1, 2, 6, -5, 3, 0)
+B_10: Delta=1698-1200sqrt(2); L <= 780+(311/2)sqrt(2)<1000=Q.
+CONCLUSION: quantum exceeds one-bit classical optimum first at n=10 in normalized B_n (n>=11 by Cauchy).
+

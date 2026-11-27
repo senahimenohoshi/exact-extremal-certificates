@@ -1,0 +1,327 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,hyperref,microtype}
+\usepackage[T1]{fontenc}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Remark}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\F}{\mathrm F}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\sgn}{\operatorname{sgn}}
+
+\title{A Sharp Real-Vector Rank Dichotomy for Type-$D_n$ Root-System Bell Inequalities\\against One Bit of Classical Communication}
+\author{}
+\date{Consolidated preprint, 27 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study bipartite correlation Bell inequalities built from the Gram matrix $M = RR^{\mathsf T}$ of the $m = n(n-1)$ normalized positive roots of type $D_n$, benchmarked against classical strategies assisted by one bit of one-way communication. Using an exact Frobenius-duality reduction of rank-$k$ real unit-vector strategies to a sum-of-Euclidean-norms variational problem, we prove a sharp real-vector rank phase transition:
+\begin{enumerate}
+  \item \textbf{Rank-five obstruction ($n\ge 190$).} By proving a radial-stability refinement of the five-dimensional Euclidean distance-energy inequality on $\R^5$, $\mathbb E\|X-Y\| \le \frac{48}{35} - \frac{4}{35}(1-\mathbb E\|X\|)$ for $\mathbb E\|X\|^2 = 1$, we establish $\Q_{n,5} \le \frac{n}{2}(\frac{48n}{35}-1)^2$ for $n\ge 9$. Combined with an explicit spherical-rank classical lower bound, this proves $\Q_{n,k} < L_n$ for every $k\le 5$ and every integer $n\ge 190$.
+  \item \textbf{Rank-six sufficiency for all $n\ge 20$.} A uniform-$S^5$ probabilistic argument gives an analytic violation for $n\ge 54$; eight exact integer witnesses ($20\le n\le 27$) and a single $28\times 6$ integer seed certified by $28$ quartic polynomials with strictly positive integer coefficients establish $\Q_{n,6} > L_n$ for every $n\ge 20$.
+\end{enumerate}
+Consequently, for every $n\ge 190$, the minimum real-vector rank exceeding the one-bit classical bound for $D_n$ is precisely $k_{\min} = 6$ (realizable via Clifford algebras in local complex Hilbert dimension $d=8$). At rank $k=7$ (still local dimension $d=8$), eight finite integer witnesses ($13\le n\le 20$) and a single $20\times 7$ seed certified by $20$ strictly positive integer quartics extend the $d=8$ separation to all $n\ge 13$, with certified uniform visibility tolerance $\eta = 399/400 = 99.75\%$ for all $n\ge 20$. Finally, we derive an exact state-weighted Schatten-$1$ variational formulation for arbitrary bipartite states of local Hilbert dimension $d$, clarifying why the rank-$5$ Euclidean obstruction does not resolve the general $d=4$ quantum optimization and isolating $Q_n(d=4)$ as an open problem. All finite and infinite-family certificates are verified in pure-integer/rational Python standard-library arithmetic.
+\end{abstract}
+
+\section{Introduction and Main Results}
+
+Let $n\ge 4$ and let $\mathcal R_n = \{r_{ij}^{\pm} : 0\le i < j < n\}\subset \R^n$ be the $m = n(n-1)$ normalized positive roots of type $D_n$,
+\[
+  r_{ij}^{\pm} = \frac{e_i \pm e_j}{\sqrt 2}, \qquad 0\le i < j < n.
+\]
+Let $R\in\R^{m\times n}$ collect these unit vectors as rows and define the positive semidefinite correlation Bell matrix $M = RR^{\mathsf T}$. Since each unordered pair $\{i,j\}$ contributes two orthogonal roots, $R^{\mathsf T}R = (n-1)I_n$, so the unbounded quantum correlation maximum is $Q_n = n(n-1)^2$ (attained by $u_r = v_r = r \in S^{n-1}$, whose Clifford realization requires local complex dimension $2^{\lfloor n/2\rfloor}$).
+
+In the one-way one-bit classical communication model (Alice outputs $a(r)\in\{\pm 1\}$ and transmits a bit $m(r)\in\{0,1\}$ to Bob, who outputs $b(m,r')\in\{\pm 1\}$), shared randomness averages over deterministic strategies and does not raise the maximum. Denote the optimal one-bit classical score by $L_n := L_{1\mathrm{bit}}(D_n)$. For $n=10$ (the $90$-direction Fishburn--Reeds case $FR_{10}$ studied in \cite{marton2024}), $L_{10}=805 < 810 = Q_{10}$, and $n=10$ is the sharp crossover dimension where unbounded quantum strategies first beat one bit of communication (see the companion paper in \texttt{bell-root-systems/}).
+
+Here we investigate the \emph{dimension-restricted} resource question: what is the smallest real-vector correlation rank $k$ (and fixed local Hilbert dimension $d$) that can beat $L_n$ as $n$ grows? For an integer $k\ge 1$, define the \emph{rank-$k$ real vector value}
+\begin{equation}\label{eq:qk}
+  \Q_{n,k} := \max_{\substack{u_r, v_r \in S^{k-1}}} \sum_{r,r'\in\mathcal R_n} M_{rr'}\, (u_r \cdot v_{r'}).
+\end{equation}
+Via standard Clifford-algebra representations of anticommuting Hermitian involutions \cite{prakash2017}, every rank-$k$ real dot-product correlation is physically realized on a maximally entangled state of local complex dimension $d = 2^{\lfloor k/2\rfloor}$: in particular, $k=5$ embeds in $d=4$ (two ququarts), while $k=6$ and $k=7$ both embed in $d=8$. Our main results establish a sharp phase transition at $k=6$:
+
+\begin{theorem}[Sharp real-vector rank dichotomy for $D_n$]\label{thm:dichotomy}
+For the standard type-$D_n$ Gram correlation Bell matrix $M = RR^{\mathsf T}$:
+\begin{enumerate}
+  \item \textbf{Rank-five obstruction:} For every $n\ge 9$, $\Q_{n,5} \le \frac{n}{2}(\frac{48n}{35}-1)^2$. Consequently, for every integer $n\ge 190$ and every $1\le k\le 5$,
+  \[
+    \Q_{n,k} < L_n.
+  \]
+  \item \textbf{Rank-six sufficiency:} For every integer $n\ge 20$,
+  \[
+    \Q_{n,6} > L_n.
+  \]
+\end{enumerate}
+In particular, for every $n\ge 190$, the minimum real-vector rank permitting a violation of the one-bit classical bound $L_n$ is precisely $k_{\min} = 6$.
+\end{theorem}
+
+\begin{theorem}[Fixed local dimension $d=8$ for all $n\ge 13$ with uniform noise tolerance]\label{thm:d8}
+For every integer $n\ge 13$, there is an explicit rank-$7$ strategy (realizable on a maximally entangled state of local dimension $d=8$) satisfying $\Q_{n,7} > L_n$. Moreover, for every integer $n\ge 20$, a single fixed $20\times 7$ integer seed generates an $8\times 8$ strategy whose Bell score $\mathcal B_n^{(8)}$ satisfies
+\[
+  \frac{399}{400}\,\mathcal B_n^{(8)} > L_n.
+\]
+\end{theorem}
+
+Table~\ref{tab:overview} summarizes the resulting landscape across vector ranks and local dimensions.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lllll}
+\toprule
+Regime & Real rank $k$ & Clifford dim $d$ & Range of $n$ & Method / Certificate \\
+\midrule
+No-go (obstructed) & $k\le 5$ & $d\le 4$ (Clifford) & All $n\ge 190$ & 5D radial-stability energy lemma + \texttt{verify\_v8.py} \\
+Achievable (noiseless) & $k=6$ & $d=8$ & All $n\ge 20$ & 8 finite JSONs + 28 quartics (\texttt{verify\_rank6.py}) \\
+Achievable (analytic) & $k=6$ & $d=8$ & All $n\ge 54$ & Uniform $S^5$ distance constant $4096/(945\pi)$ \\
+Achievable (noiseless) & $k=7$ & $d=8$ & All $n\ge 13$ & 8 finite JSONs (\texttt{verify\_fixed\_dim.py}) \\
+Achievable ($\eta=399/400$) & $k=7$ & $d=8$ & All $n\ge 20$ & 20 quartics (\texttt{verify\_infinite\_d8.py}) \\
+General quantum state & — & Arbitrary $d$ & All $n\ge 4$ & Exact state-weighted Schatten-$1$ duality (Prop.~\ref{prop:state}) \\
+\bottomrule
+\end{tabular}
+\caption{Summary of proven obstructions, constructive certificates, and variational reductions for the type-$D_n$ Gram Bell family.}
+\label{tab:overview}
+\end{table}
+
+\section{Exact Rank Reduction and Two-Sided Classical Bounds}
+
+\begin{lemma}[Positive-semidefinite Gram rank reduction]\label{lem:dual}
+For any real $m\times n$ matrix $R$ with row vectors $r_1,\dots,r_m$ and $M = RR^{\mathsf T}$,
+\begin{equation}\label{eq:psd-dual}
+  \max_{u_r,v_r\in S^{k-1}} \sum_{r,r'} M_{rr'}\, u_r\cdot v_{r'}
+  = \max_{u_r\in S^{k-1}} \Bigl\|\sum_r r_r u_r^{\mathsf T}\Bigr\|_\F^2
+  = \max_{\substack{B\in\R^{n\times k}\\ \|B\|_\F = 1}} \Bigl(\sum_r \|B^{\mathsf T} r_r\|\Bigr)^2.
+\end{equation}
+For type $D_n$, writing $b_0,\dots,b_{n-1}\in\R^k$ for the rows of $B$,
+\begin{equation}\label{eq:Ddual}
+  \Q_{n,k} = \max_{\substack{b_0,\dots,b_{n-1}\in\R^k\\ H(B)>0}} \frac{S(B)^2}{2H(B)},
+  \qquad
+  H(B) = \sum_{i=0}^{n-1}\|b_i\|^2,
+  \quad
+  S(B) = \sum_{0\le i < j < n}\bigl(\|b_i+b_j\| + \|b_i-b_j\|\bigr).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Collecting $u_r, v_r$ as rows of $U, V\in\R^{m\times k}$, the objective is $\langle R^{\mathsf T}U, R^{\mathsf T}V\rangle_\F \le \frac12(\|R^{\mathsf T}U\|_\F^2 + \|R^{\mathsf T}V\|_\F^2)$, with equality when $U=V$. Dualizing the Frobenius norm gives $\|R^{\mathsf T}U\|_\F = \max_{\|B\|_\F=1} \langle B, R^{\mathsf T}U\rangle_\F = \max_{\|B\|_\F=1}\sum_r \langle B^{\mathsf T}r_r, u_r\rangle$. Exchanging the maxima over compact sets and choosing $u_r = B^{\mathsf T}r_r/\|B^{\mathsf T}r_r\|$ (for $B^{\mathsf T}r_r\ne 0$) yields \eqref{eq:psd-dual}. Substituting $r_{ij}^\pm = (e_i\pm e_j)/\sqrt2$ produces the factor $1/2$ in \eqref{eq:Ddual}.
+\end{proof}
+
+To compare $\Q_{n,k}$ against $L_n$ for all $n$, we recall the two-sided analytic bounds on $L_n$ (proved in full in the companion root-system paper and included concisely here for completeness). Let $\mathcal P_n$ be the set of signed permutations of $(0,1,\dots,n-1)$ and $N_n = \sum_{j=0}^{n-1} j^2 = \frac{1}{6}n(n-1)(2n-1)$. Because the $D_n$ root zonotope $Z_n = \sum_{r\in\mathcal R_n}[-r,r]$ has vertex set $\sqrt{2}\,\mathcal P_n$ (all of squared norm $2N_n$), lifting $2\max(|a|,|b|)=|a+b|+|a-b|$ yields
+\begin{equation}\label{eq:Lfour}
+  L_n = \max_{p,q,s,t\in\mathcal P_n} \bigl[p\cdot(s+t) + q\cdot(s-t)\bigr].
+\end{equation}
+
+\begin{lemma}[Two-sided analytic bounds on $L_n$]\label{lem:classical}
+For every integer $n\ge 4$,
+\begin{equation}\label{eq:classical}
+  n(n-1)\!\left[1 + \frac{2\sqrt 2}{3}(n-2)\right]
+  \le L_n
+  \le \frac{\sqrt 2}{3} n(n-1)(2n-1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For the upper bound, Cauchy--Schwarz and the parallelogram identity applied to \eqref{eq:Lfour} give $L_n \le \sqrt{N_n}(\|s+t\|+\|s-t\|) \le \sqrt{N_n}\sqrt{2(2\|s\|^2+2\|t\|^2)} = 2\sqrt{2}\,N_n = \frac{\sqrt{2}}{3}n(n-1)(2n-1)$.
+
+For the lower bound, sample $X_1,\dots,X_n$ i.i.d.\ uniformly on $S^2\subset\R^3$, and fix the four unit directions $d_s = e_1$, $d_t = e_2$, $d_p = (e_1+e_2)/\sqrt2$, $d_q = (e_1-e_2)/\sqrt2$. For any unit vector $d$, define the random signed permutation $R_d\in\mathcal P_n$ by $R_d(i) = \sgn(d\cdot X_i)\,\#\{j\ne i : |d\cdot X_j| < |d\cdot X_i|\}$ (ties occur with probability zero). For any two unit directions $d,e$ at angle $\theta\in[0,\pi]$, write $h_d(i,j) = \sgn(d\cdot X_i)\mathbf 1_{|d\cdot X_j| < |d\cdot X_i|} = \frac12[\sgn(d\cdot(X_i+X_j)) + \sgn(d\cdot(X_i-X_j))]$. Since $|d\cdot X_j|$ is uniform on $[0,1]$, $\mathbb E[h_d(i,j)\mid X_i] = d\cdot X_i$, so for distinct $j,k\ne i$, $\mathbb E[h_d(i,j)h_e(i,k)] = \mathbb E[(d\cdot X_i)(e\cdot X_i)] = \frac13\cos\theta$. For $j=k$, isotropy of $X_i\pm X_j$ and symmetry under $X_i\leftrightarrow X_j$ yield $\mathbb E[h_d(i,j)h_e(i,j)] = \frac12(1 - 2\theta/\pi)$. Summing over $j,k\ne i$ gives
+\[
+  \mathbb E[R_d(i)R_e(i)] = \frac{(n-1)(n-2)}{3}\cos\theta + \frac{n-1}{2}\Bigl(1-\frac{2\theta}{\pi}\Bigr).
+\]
+Setting $(p,q,s,t) = (R_{d_p}, R_{d_q}, R_{d_s}, R_{d_t})$ in \eqref{eq:Lfour}: the pairs $(p,s)$, $(p,t)$, $(q,s)$ have angle $\pi/4$ ($\cos\theta = 1/\sqrt2$, $1-2\theta/\pi = 1/2$), while $(q,t)$ has angle $3\pi/4$ ($\cos\theta = -1/\sqrt2$, $1-2\theta/\pi = -1/2$) and enters with a minus sign. Summing over all $n$ coordinates yields
+\[
+  \mathbb E\bigl[p\cdot(s+t) + q\cdot(s-t)\bigr]
+  = n\!\left[\frac{2\sqrt2}{3}(n-1)(n-2) + (n-1)\right],
+\]
+which lower-bounds the maximum $L_n$.
+\end{proof}
+
+\section{Five-Dimensional Radial Stability and the Rank-Five Obstruction}
+
+\begin{lemma}[Radial stability of five-dimensional Euclidean distance energy]\label{lem:stability}
+Let $X, Y$ be independent identically distributed random vectors in $\R^5$ with $\mathbb E\|X\|^2 = 1$. Then
+\begin{equation}\label{eq:stable}
+  \mathbb E\|X - Y\| \le \frac{48}{35} - \frac{4}{35}\bigl(1 - \mathbb E\|X\|\bigr),
+\end{equation}
+with equality attained by the uniform surface measure $\sigma$ on $S^4$.
+\end{lemma}
+
+\begin{proof}
+Let $\mu$ be the law of $X$ and let $\sigma$ be the normalized surface measure on $S^4\subset\R^5$. On $S^4$, the projection $t = \hat x\cdot y$ has density $\frac34(1-t^2)$ on $[-1,1]$. Direct elementary integration of $U(r) := \int_{S^4}\|x-y\|\,d\sigma(y)$ ($\|x\|=r$) via $s = \sqrt{1+r^2-2rt}$ gives
+\begin{equation}\label{eq:potential}
+  U(r) = \begin{cases}
+    1 + \frac{2}{5}r^2 - \frac{1}{35}r^4, & 0 \le r \le 1,\\[3pt]
+    r + \frac{2}{5r} - \frac{1}{35r^3}, & r \ge 1,
+  \end{cases}
+\end{equation}
+and in particular $e := \iint \|x-y\|\,d\sigma(x)\,d\sigma(y) = U(1) = 48/35$.
+
+Define the quadratic support polynomial $T(r) := (36 + 12r^2)/35$. Exact algebraic factorization shows:
+\begin{itemize}
+  \item For $0\le r\le 1$: $T(r) - U(r) = \frac{(1-r^2)^2}{35} = \frac{(1-r)^2}{35} + \frac{(1-r)^2 r(2+r)}{35} \ge \frac{(r-1)^2}{35}$.
+  \item For $r\ge 1$: $T(r) - U(r) = \frac{(r-1)^2(12r^3 - 11r^2 + 2r + 1)}{35r^3} = \frac{(r-1)^2}{35} + \frac{(r-1)^2[11r^2(r-1)+2r+1]}{35r^3} \ge \frac{(r-1)^2}{35}$.
+\end{itemize}
+Because the Euclidean distance kernel $(x,y)\mapsto \|x-y\|$ is conditionally negative definite (Schoenberg's theorem), applying $\iint \|x-y\|\,d\nu(x)\,d\nu(y) \le 0$ to the zero-mass signed measure $\nu = \mu - \sigma$ gives
+\[
+  \iint \|x-y\|\,d\mu(x)\,d\mu(y) \le 2\int U(\|x\|)\,d\mu(x) - e.
+\]
+Using $U(r) \le T(r) - \frac{1}{35}(r-1)^2$, together with $\int T(\|x\|)\,d\mu(x) = (36 + 12\mathbb E\|X\|^2)/35 = e$ and $\mathbb E(\|X\|-1)^2 = \mathbb E\|X\|^2 - 2\mathbb E\|X\| + 1 = 2(1-\mathbb E\|X\|)$, yields
+\[
+  \mathbb E\|X-Y\| \le 2\!\left(e - \frac{2}{35}(1-\mathbb E\|X\|)\right) - e = \frac{48}{35} - \frac{4}{35}(1-\mathbb E\|X\|). \qedhere
+\]
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:dichotomy}(1)]
+Take any $b_0,\dots,b_{n-1}\in\R^5$ with $H = \sum_i \|b_i\|^2 > 0$, set $x_i := \sqrt{n/H}\,b_i$, and consider the antipodally symmetrized empirical probability measure
+\[
+  \mu = \frac{1}{2n}\sum_{i=0}^{n-1}(\delta_{x_i} + \delta_{-x_i}).
+\]
+Then $\mathbb E_\mu\|X\|^2 = 1$. Let $E := \mathbb E_{X,Y\sim\mu}\|X-Y\|$ and $q := \mathbb E_\mu\|X\| = \frac{1}{n}\sum_i\|x_i\| \le 1$. Separating the $2n$ antipodal diagonal pairs $(x_i, -x_i)$ (each contributing $2\|x_i\|$) from the off-diagonal pairs $i\ne j$ gives the exact counting identity
+\[
+  E = \frac{1}{n^2}\!\left(\sum_{i=0}^{n-1}\|x_i\| + \sqrt{\frac{n}{H}}\,S(B)\right)
+  \quad\Longleftrightarrow\quad
+  \frac{S(B)}{\sqrt{nH}} = nE - q.
+\]
+(Notice that simply discarding $q$ and the radial stability term already yields $\Q_{n,5} \le \frac{1152}{1225}n^3$, which suffices for $n\ge 762$; see \texttt{scripts/verify\_analytic\_bounds.py}.) Retaining both the diagonal term $-q$ and Lemma~\ref{lem:stability} gives
+\[
+  \frac{S(B)}{\sqrt{nH}} \le n\!\left(\frac{48}{35} - \frac{4}{35}(1-q)\right) - q
+  = \frac{48}{35}n - \frac{4n}{35} + \left(\frac{4n}{35} - 1\right)q.
+\]
+For every $n\ge 9$, $\frac{4n}{35} - 1 > 0$, so maximizing over $q\le 1$ gives $S(B) \le \sqrt{nH}(\frac{48n}{35}-1)$. Substituting into Lemma~\ref{lem:dual} proves
+\[
+  \Q_{n,5} \le \frac{n}{2}\!\left(\frac{48n}{35} - 1\right)^2 \qquad (n\ge 9).
+\]
+Comparing with Lemma~\ref{lem:classical}, $\Q_{n,5} < L_n$ holds whenever
+\[
+  F(n) := (n-1)\!\left[1 + \frac{2\sqrt2}{3}(n-2)\right] - \frac{1}{2}\!\left(\frac{48n}{35}-1\right)^2 > 0.
+\]
+Here $F(n)$ is an upward-opening quadratic whose leading coefficient $\frac{2\sqrt2}{3} - \frac{1}{2}(\frac{48}{35})^2$ is strictly positive. Using the exact rational lower bracket $1414213562373/10^{12} < \sqrt2$, \texttt{scripts/verify\_v8.py} certifies in pure rational arithmetic that $F(190) > 0$, $F'(190) > 0$, and the leading coefficient is positive (whereas $F(189) < 0$). Hence $F(n) > 0$ for all $n\ge 190$, proving $\Q_{n,k} \le \Q_{n,5} < L_n$ for all $1\le k\le 5$ and all $n\ge 190$.
+\end{proof}
+
+\section{Rank-Six Sufficiency for All \texorpdfstring{$n\ge 20$}{n>=20}}
+
+We first note an elementary nonconstructive proof for $n\ge 54$: for independent uniform vectors $u,v\in S^5\subset\R^6$, the angular density is $\frac{8}{3\pi}(1-t^2)^{3/2}$ on $[-1,1]$, giving the exact expected chord length
+\[
+  e_6 := \mathbb E\|u-v\| = \frac{4096}{945\pi}.
+\]
+Sampling $b_0,\dots,b_{n-1}$ i.i.d.\ uniformly on $S^5$ gives $H(B)=n$ and $\mathbb E[S(B)] = n(n-1)e_6$, so by Lemma~\ref{lem:dual} some deterministic configuration satisfies $\Q_{n,6} \ge \frac{e_6^2}{2}n(n-1)^2$. Using $\pi < 355/113$ and $\sqrt2 < 1414213562374/10^{12}$, \texttt{scripts/verify\_analytic\_bounds.py} verifies $\frac{e_6^2}{2}n(n-1)^2 > \frac{\sqrt2}{3}n(n-1)(2n-1) \ge L_n$ for every $n\ge 54$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:dichotomy}(2)]
+To cover all $n\ge 20$ constructively, we supply nine standalone integer matrices in \texttt{certificates/}:
+\begin{enumerate}
+  \item \textbf{Finite cases $20\le n\le 27$:} Each \texttt{finite\_D$n$\_k6.json} specifies an integer $n\times 6$ matrix $B$. Replacing each Euclidean norm $\|z\|$ by the integer lower approximation $\lfloor T\|z\|\rfloor/T$ with $T = 10^{10}$ gives an integer sum $S_* \le T\cdot S(B)$. Checking the pure-integer inequality $S_*^2 - 2H(B)T^2 L_n > 0$ against the exact one-bit bounds $L_{20},\dots,L_{27}$ (Table~\ref{tab:rank6}, independently certified in \texttt{bell-root-systems/}) verifies $\Q_{n,6} > L_n$ for $20\le n\le 27$.
+  \item \textbf{Infinite tail $n\ge 28$:} Let $z_0,\dots,z_{27}\in\Z^6$ be the rows of \texttt{seed\_D28\_k6.json}. For any $n = 28t + s$ ($t\ge 1$, $0\le s < 28$), form $B_n$ by repeating row $z_i$ exactly $t + h_i$ times, where $h_i = \mathbf 1(i < s)$. Setting $e_i = \lfloor T\|z_i\|\rfloor$ and $f_{ij} = \lfloor T\|z_i+z_j\|\rfloor + \lfloor T\|z_i-z_j\|\rfloor$, exact pair counting gives $H(B_n) = H_0 t + H_s$ and $S(B_n) \ge S_*(t)/T$, where $S_*(t) = A t^2 + B_s t + C_s$ with
+  \[
+    A = \sum_{i<j} f_{ij} + \sum_i e_i, \quad
+    B_s = \sum_{i<j}(h_i+h_j)f_{ij} + \sum_i(2h_i-1)e_i, \quad
+    C_s = \sum_{i<j} h_i h_j f_{ij}.
+  \]
+  With the rational upper bound $a/b = 1414213562374/10^{12} > \sqrt2$, the condition $\frac{S_*(t)^2}{2H(B_n)T^2} > \frac{a}{3b}n(n-1)(2n-1)$ is equivalent to positivity of the integer quartic polynomial
+  \[
+    P_s(t) := 3b\, S_*(t)^2 - 2a T^2 (H_0 t + H_s) n(n-1)(2n-1).
+  \]
+  For all $28$ residues $s\in\{0,\dots,27\}$, \texttt{scripts/verify\_rank6.py} expands $P_s(1+u)$ in exact integer arithmetic and verifies that all five coefficients (for $u^0,\dots,u^4$) are strictly positive. Hence $P_s(t) > 0$ for every integer $t\ge 1$, certifying $\Q_{n,6} > L_n$ for every $n\ge 28$.
+\end{enumerate}
+\end{proof}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{rrrr|rrrr}
+\toprule
+$n$ & exact $L_n$ & certified $\Q_{n,6} >$ & margin $>$ & $n$ & exact $L_n$ & certified $\Q_{n,7} >$ & margin $>$ \\
+\midrule
+20 & 6985 & 6988.3867 & 3.3867 & 13 & 1837 & 1837.6864 & 0.6864 \\
+21 & 8116 & 8126.4397 & 10.4397 & 14 & 2315 & 2319.2462 & 4.2462 \\
+22 & 9363 & 9378.9350 & 15.9350 & 15 & 2870 & 2878.1833 & 8.1833 \\
+23 & 10732 & 10756.2237 & 24.2237 & 16 & 3506 & 3520.4354 & 14.4354 \\
+24 & 12228 & 12259.7029 & 31.7029 & 17 & 4230 & 4251.6117 & 21.6117 \\
+25 & 13857 & 13898.9265 & 41.9265 & 18 & 5047 & 5077.7090 & 30.7090 \\
+26 & 15625 & 15675.6648 & 50.6648 & 19 & 5964 & 6004.2220 & 40.2220 \\
+27 & 17537 & 17599.6279 & 62.6279 & 20 & 6985 & 7037.1673 & 52.1673 \\
+\bottomrule
+\end{tabular}
+\caption{Certified pure-integer lower bounds for finite rank-$6$ ($n=20\text{--}27$) and rank-$7$ / $d=8$ ($n=13\text{--}20$) quantum strategies against exact one-bit classical bounds $L_n$.}
+\label{tab:rank6}
+\end{table}
+
+\section{Fixed Local Dimension \texorpdfstring{$d=8$}{d=8} for All \texorpdfstring{$n\ge 13$}{n>=13} and Noise Tolerance}
+
+Because seven anticommuting $8\times 8$ Hermitian Clifford generators still fit inside local complex dimension $d=8$, passing from $k=6$ to $k=7$ improves the onset of separation down to $n=13$ and adds certified robustness against uniform visibility attenuation $\eta$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:d8}]
+For $13\le n\le 20$, \texttt{certificates/witness\_D$n$\_d8.json} provides eight explicit $n\times 7$ integer matrices $B$. Forming unit vectors $u_r = B^{\mathsf T}r/\|B^{\mathsf T}r\|$ and implementing $A_r = \sum_{j=1}^7 (u_r)_j \Gamma_j^{\mathsf T}$, $B_r = \sum_{j=1}^7 (u_r)_j \Gamma_j$ on $|\Phi_8\rangle$ attains score $\|R^{\mathsf T}U\|_\F^2$. Replacing $1/\|v\|$ by $q/P$ ($q = \lfloor P/\|v\|\rfloor$, $P=10^{18}$) yields an approximate matrix $\widetilde U$ satisfying
+\[
+  \|R^{\mathsf T}U\|_\F^2 \ge \|R^{\mathsf T}\widetilde U\|_\F^2 - \frac{2n(n-1)^2 B_{\max}}{P},
+\]
+where $B_{\max} > \max\|b_i\pm b_j\|$. Pure-integer verification in \texttt{scripts/verify\_fixed\_dim.py} confirms all eight strict margins in Table~\ref{tab:rank6}.
+
+For $n = 20t + s \ge 20$ ($t\ge 1$, $0\le s < 20$), replicating the $20$ rows of \texttt{witness\_D20\_d8.json} exactly $t + \mathbf 1(i<s)$ times and forming the visibility-weighted quartic
+\[
+  P_{s,v,w}(t) := 3bv\, S_*(t)^2 - 2aw T^2 (H_0 t + H_s)(20t+s)(20t+s-1)(40t+2s-1)
+\]
+with $a/b = 1414213563/10^9 > \sqrt2$ and $T=10^{10}$ yields five strictly positive integer coefficients in $P_{s,v,w}(1+u)$ for every $s\in\{0,\dots,19\}$ at both $(v,w)=(1,1)$ and $(v,w)=(399,400)$ (\texttt{scripts/verify\_infinite\_d8.py}). Thus $\frac{399}{400}\mathcal B_n^{(8)} > L_n$ for every $n\ge 20$.
+\end{proof}
+
+\begin{remark}[Independent Gaussian-projection proof for $k=7$]
+Projecting the $D_n$ roots by a standard Gaussian matrix $G\in\R^{7\times n}$ and normalizing $u_r = Gr/\|Gr\|\in S^6$ yields expected Bell score $n(n-1)[1+2(n-2)g_7(1/2)]$, where $g_7(\rho) = \frac{2\rho}{7}[\Gamma(4)/\Gamma(7/2)]^2\,{}_2F_1(\frac12,\frac12;\frac92;\rho^2)$. Truncating the positive hypergeometric series at degree four with $\pi < 355/113$ certifies $g_7(1/2) > 690764819/1462032000$ and proves existence of a $d=8$ violation for all $n\ge 197$ (\texttt{scripts/verify\_gaussian\_projection.py}). The deterministic $20\times 7$ seed improves this threshold to $n\ge 20$ with nonzero visibility margin.
+\end{remark}
+
+\section{State-Weighted Schatten-1 Duality and Outlook on \texorpdfstring{$d=4$}{d=4}}
+
+Theorem~\ref{thm:dichotomy} resolves the sharp threshold for \emph{real-vector correlation rank} ($k_{\min}=6$). Because a maximally entangled two-ququart pair ($d=4$) admits five anticommuting Clifford generators, Theorem~\ref{thm:dichotomy}(1) rules out all rank-$\le 5$ Clifford spin-factor strategies for $n\ge 190$, but does \emph{not} exclude general non-Clifford or partially entangled $d=4$ quantum strategies. To isolate the exact noncommutative optimization problem governing arbitrary local Hilbert dimension $d$, we prove the following state-weighted duality.
+
+\begin{proposition}[State-weighted Schatten-$1$ duality for arbitrary bipartite states]\label{prop:state}
+Let $D = \operatorname{diag}(\lambda_1,\dots,\lambda_d)$ with $\lambda_a > 0$ and $\sum_{a=1}^d \lambda_a^2 = 1$, and let $|\psi_D\rangle = \sum_{a=1}^d \lambda_a |a,a\rangle$. The exact Bell optimum $Q_n(D)$ of the $D_n$ Gram inequality on $|\psi_D\rangle$ over all binary projective local measurements is
+\begin{equation}\label{eq:weighted}
+  Q_n(D) = \sup_{\substack{H_0,\dots,H_{n-1}=H_i^\dagger\\ H\ne 0}}
+  \frac{\Bigl[\sum_{0\le i<j<n}\bigl(\|H_i+H_j\|_1 + \|H_i-H_j\|_1\bigr)\Bigr]^2}{2\sum_{i=0}^{n-1}\tr(D^{-1}H_i D^{-1}H_i)}.
+\end{equation}
+Consequently, the optimum $Q_n(d)$ over all bipartite states and binary measurements of local Hilbert dimension at most $d$ is
+\begin{equation}\label{eq:allstates}
+  Q_n(d) = \sup_{\lambda_a>0,\,\sum\lambda_a^2=1}\;\sup_{\substack{H_i=H_i^\dagger\\ H\ne 0}}
+  \frac{S_1(H)^2}{2\sum_{i=0}^{n-1}\tr(D^{-1}H_i D^{-1}H_i)},
+  \qquad S_1(H) = \sum_{i<j}\bigl(\|H_i+H_j\|_1 + \|H_i-H_j\|_1\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+For $|\psi_D\rangle$, $\langle\psi_D|A\otimes B|\psi_D\rangle = \tr(DA^{\mathsf T}DB)$. Absorbing the transpose into Alice's Hermitian involutions, $\langle A, B\rangle_D := \tr(DADB)$ is a real symmetric positive-definite inner product on $d\times d$ Hermitian matrices. Writing $K_i(A) = \sum_r R_{ri} A_r$, Cauchy--Schwarz for $\langle\cdot,\cdot\rangle_D$ yields $\sup_{A,B}\sum_i \langle K_i(A), K_i(B)\rangle_D = \sup_A \sum_i \tr(DK_i(A)DK_i(A))$, achieved at $A=B$. Under the trace pairing $\sum_i \tr(K_i H_i)$, the dual quadratic form of $\sum_i \tr(DK_i D K_i)$ is $\sum_i \tr(D^{-1}H_i D^{-1}H_i)$, so
+\[
+  \sum_i \tr(DK_i(A)DK_i(A)) = \sup_{H\ne 0} \frac{\bigl[\sum_i \tr(K_i(A)H_i)\bigr]^2}{\sum_i \tr(D^{-1}H_i D^{-1}H_i)}.
+\]
+Exchanging the suprema and maximizing $\tr(A_r \sum_i R_{ri}H_i)$ over Hermitian involutions $A_r$ gives $\|\sum_i R_{ri}H_i\|_1$ (attained by the spectral sign of $\sum_i R_{ri}H_i$). Substituting $r_{ij}^\pm = (e_i\pm e_j)/\sqrt2$ yields \eqref{eq:weighted}. By affinity in the state, $Q_n(d)$ is attained by a pure state; Schmidt decomposition and density of full-rank Schmidt vectors yield \eqref{eq:allstates}.
+\end{proof}
+
+At $D = I_d/\sqrt{d}$ (maximally entangled state $|\Phi_d\rangle$), \eqref{eq:weighted} reduces to $Q_n^{\mathrm{MES}}(d) = \sup_H \frac{S_1(H)^2}{2d\sum_i\tr(H_i^2)}$, and restricting $H_i = \sum_{a=1}^5 b_{ia}\Gamma_a$ to a five-generator Clifford spin factor recovers the rank-$5$ Euclidean functional \eqref{eq:Ddual}.
+
+\paragraph{Open problems.}
+(1) Determine whether $Q_n(d=4) \le L_n$ for all sufficiently large $n$ (requiring a noncommutative upper bound on \eqref{eq:allstates} beyond Clifford spin factors); (2) close the finite window $4\le n\le 189$ for rank $k=5$ and determine whether $\Q_{19,6} > L_{19}$ (preliminary numerical searches at $n=19$ did not exceed $L_{19}=5964$, which is not a proof of impossibility). Note also that our constructions target structural rank/dimension thresholds for the $D_n$ family rather than minimal measurement-setting efficiency (cf.\ five-setting separations in \cite{sidajaya2024}).
+
+\section{Reproducibility and Verification Scope}
+
+All six standalone verification scripts in \texttt{scripts/} use only the Python~3 standard library and exact integer or rational arithmetic (zero floating-point operations, zero external solvers):
+\begin{itemize}
+  \item \texttt{verify\_v8.py}: certifies $F(190)>0$, $F'(190)>0$, positive leading coefficient, and cross-checks the normalization of Proposition~\ref{prop:state} on a non-maximally entangled $d=2$ example.
+  \item \texttt{verify\_analytic\_bounds.py}: certifies the baseline $n\ge 762$ rank-$5$ threshold and the analytic $n\ge 54$ uniform-$S^5$ rank-$6$ threshold.
+  \item \texttt{verify\_rank6.py}: certifies all eight finite rank-$6$ witnesses ($n=20\text{--}27$) and all $28$ shifted quartics $P_s(1+u)$ for $n\ge 28$.
+  \item \texttt{verify\_fixed\_dim.py}, \texttt{verify\_infinite\_d8.py}, \texttt{verify\_gaussian\_projection.py}: certify all eight finite $d=8$ witnesses ($n=13\text{--}20$), all $20$ shifted quartics for $n\ge 20$ at $\eta=1$ and $\eta=399/400$, and the analytic Gaussian-projection bound ($n\ge 197$).
+\end{itemize}
+The continuous analytic steps (Lemmas~\ref{lem:dual}--\ref{lem:stability} and Proposition~\ref{prop:state}) are proved in prose above and are not formally checked in Lean.
+
+\begin{thebibliography}{9}
+\bibitem{marton2024} I.~M\'arton, E.~Bene, P.~Divi\'anszky, and T.~V\'ertesi, \emph{Beating one bit of communication with and without quantum pseudo-telepathy}, npj Quantum Information \textbf{10}, 79 (2024). \href{https://doi.org/10.1038/s41534-024-00874-1}{doi:10.1038/s41534-024-00874-1}.
+\bibitem{toner2003} B.~F.~Toner and D.~Bacon, \emph{Communication Cost of Simulating Bell Correlations}, Phys.\ Rev.\ Lett.\ \textbf{91}, 187904 (2003). \href{https://doi.org/10.1103/PhysRevLett.91.187904}{doi:10.1103/PhysRevLett.91.187904}.
+\bibitem{sidajaya2024} P.~Sidajaya and V.~Scarani, \emph{Beating one bit of communication with quantum correlations in smaller dimensions}, Phys.\ Rev.\ A \textbf{109}, 062408 (2024). \href{https://doi.org/10.1103/PhysRevA.109.062408}{doi:10.1103/PhysRevA.109.062408}.
+\bibitem{prakash2017} A.~Prakash and A.~Varvitsiotis, \emph{Correlation matrices, Clifford algebras, and completely positive semidefinite rank}, \href{https://arxiv.org/abs/1702.06305}{arXiv:1702.06305} (2017).
+\bibitem{navascues2014} M.~Navascu\'es, G.~de~la~Torre, and T.~V\'ertesi, \emph{Characterization of Quantum Correlations with Local Dimension Constraints and Its Device-Independent Applications}, Phys.\ Rev.\ X \textbf{4}, 011011 (2014). \href{https://doi.org/10.1103/PhysRevX.4.011011}{doi:10.1103/PhysRevX.4.011011}.
+\bibitem{bjorck1956} G.~Bj\"orck, \emph{Distributions of positive mass, which maximize a certain generalized energy integral}, Arkiv f\"or Matematik \textbf{3}, 255--269 (1956).
+\bibitem{designolle2026} S.~Designolle, T.~V\'ertesi, and S.~Pokutta, \emph{Better bounds on finite-order Grothendieck constants with applications to Bell nonlocality}, Phys.\ Rev.\ A \textbf{113}, 022401 (2026).
+\end{thebibliography}
+\end{document}

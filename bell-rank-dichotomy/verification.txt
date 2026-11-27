@@ -1,0 +1,114 @@
+﻿=== bell-rank-dichotomy/scripts/verify_v8.py ===
+PASS strict n=190 comparison; n=189 insufficient with the same inequalities
+PASS derivative positive and quadratic coefficient positive for all n >= 190
+CERTIFIED: for all integer n>=190, rank-5 quantum value < one-bit classical bound
+CHECKED ALGEBRAIC FORM: radial support uses (1-r)^2*r*(2+r) for 0<=r<=1,
+and 11*r^2*(r-1)+2*r+1 >= 0 for r>=1; see the full LaTeX proof.
+PASS: independently reconstructed Bell score from a non-maximally entangled d=2 toy Schmidt state
+       state-weighted trace-norm quotient=8112/925, explicit score=10
+=== bell-rank-dichotomy/scripts/verify_analytic_bounds.py ===
+PASS: for all n >= 762, L_1bit(D_n) > (1152/1225) n^3 >= rank-5 vector quantum score.
+PASS: for all n >= 54, the rank-6 random-sphere strategy exceeds classical Cauchy upper bound.
+PASS: all comparisons exact over rational numbers; no floating point used.
+=== bell-rank-dichotomy/scripts/verify_rank6.py ===
+PASS finite D_20: 6D vector Bell score > exact one-bit L=6985; integer difference positive
+PASS finite D_21: 6D vector Bell score > exact one-bit L=8116; integer difference positive
+PASS finite D_22: 6D vector Bell score > exact one-bit L=9363; integer difference positive
+PASS finite D_23: 6D vector Bell score > exact one-bit L=10732; integer difference positive
+PASS finite D_24: 6D vector Bell score > exact one-bit L=12228; integer difference positive
+PASS finite D_25: 6D vector Bell score > exact one-bit L=13857; integer difference positive
+PASS finite D_26: 6D vector Bell score > exact one-bit L=15625; integer difference positive
+PASS finite D_27: 6D vector Bell score > exact one-bit L=17537; integer difference positive
+PASS infinite remainder s=00: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=01: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=02: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=03: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=04: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=05: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=06: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=07: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=08: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=09: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=10: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=11: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=12: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=13: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=14: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=15: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=16: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=17: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=18: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=19: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=20: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=21: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=22: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=23: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=24: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=25: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=26: all 5 coefficients of P_s(1+u) positive
+PASS infinite remainder s=27: all 5 coefficients of P_s(1+u) positive
+CERTIFIED: rank-6 real-vector Bell violation for ALL n >= 28
+THEOREM: for all n>=20, rank-six vector strategies exceed one-bit classical bound.
+Clifford implementation: local complex quantum dimension <=8.
+=== bell-rank-dichotomy/scripts/verify_fixed_dim.py ===
+PASS: D_13, rank 7, d=8, classical exact L=1837, Bell score >= 1837.6864476450 > L; margin >= 0.6864476450; 156 settings per party; max sqrt-length < 197748560
+PASS: D_14, rank 7, d=8, classical exact L=2315, Bell score >= 2319.2462457909 > L; margin >= 4.2462457909; 182 settings per party; max sqrt-length < 214616661
+PASS: D_15, rank 7, d=8, classical exact L=2870, Bell score >= 2878.1833940217 > L; margin >= 8.1833940217; 210 settings per party; max sqrt-length < 232347949
+PASS: D_16, rank 7, d=8, classical exact L=3506, Bell score >= 3520.4354661640 > L; margin >= 14.4354661640; 240 settings per party; max sqrt-length < 250176953
+PASS: D_17, rank 7, d=8, classical exact L=4230, Bell score >= 4251.6117879796 > L; margin >= 21.6117879796; 272 settings per party; max sqrt-length < 267989184
+PASS: D_18, rank 7, d=8, classical exact L=5047, Bell score >= 5077.7090781083 > L; margin >= 30.7090781083; 306 settings per party; max sqrt-length < 284798557
+PASS: D_19, rank 7, d=8, classical exact L=5964, Bell score >= 6004.2220861559 > L; margin >= 40.2220861559; 342 settings per party; max sqrt-length < 304606809
+PASS: D_20, rank 7, d=8, classical exact L=6985, Bell score >= 7037.1673302891 > L; margin >= 52.1673302891; 380 settings per party; max sqrt-length < 320473899
+=== bell-rank-dichotomy/scripts/verify_infinite_d8.py ===
+ROOT BOUND: (1414213563/1000000000)^2 > 2 : PASS
+20 source rows; 7 integer coordinates each; rational length precision 1e-10.
+CHECK VISIBILITY eta = 1/1
+  s=00: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=01: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=02: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=03: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=04: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=05: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=06: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=07: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=08: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=09: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=10: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=11: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=12: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=13: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=14: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=15: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=16: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=17: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=18: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=19: PASS, all five coefficients of P_s(1+u) strictly positive
+CHECK VISIBILITY eta = 399/400
+  s=00: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=01: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=02: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=03: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=04: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=05: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=06: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=07: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=08: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=09: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=10: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=11: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=12: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=13: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=14: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=15: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=16: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=17: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=18: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=19: PASS, all five coefficients of P_s(1+u) strictly positive
+THEOREM VERIFIED: for every n>=20, an 8x8 Clifford strategy at >= 99.75% visibility beats one-bit classical D_n.
+=== bell-rank-dichotomy/scripts/verify_gaussian_projection.py ===
+g_7(1/2) > 690764819/1462032000 = 0.47246901504207844
+n=197 margin in normalized per-root bracket > 0.0009391134105847204
+positive linear slope > 0.0021289880841568447
+PASS: Gaussian projection yields existence of d=8 quantum violation for all n >=197.
+Stronger certificate verify_infinite_d8.py yields all n >=20 without hypergeometric identities.
+

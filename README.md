@@ -1,104 +1,97 @@
 # Exact Extremal Certificates
 
-**Closing Continuous-to-Discrete Gaps in Quantum Information and Chemical Graph Theory with Lean 4 & Exact Arithmetic**
+**Closing Continuous-to-Discrete Gaps in Quantum Information and Chemical Graph Theory with Lean 4 & Exact Integer Arithmetic**
 
 [![Python Verification](https://github.com/senahimenohoshi/exact-extremal-certificates/actions/workflows/verify-python.yml/badge.svg)](https://github.com/senahimenohoshi/exact-extremal-certificates/actions/workflows/verify-python.yml)
 [![Lean 4.19.0](https://img.shields.io/badge/Lean-4.19.0%20%7C%20Mathlib%20v4.19.0-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Continuous relaxations and $n \to \infty$ asymptotics routinely carry an extremal problem to within a fraction of a unit of the truth—only to leave a stubborn final integer gap or finite-size rounding shift. This repository brings together **two self-contained, publication-ready manuscripts** and their **machine-checked Lean 4 / Python certificates** where discrete lattice geometry closes those continuous-to-discrete gaps completely:
+Continuous relaxations and $n \to \infty$ asymptotics routinely bring an extremal problem within a hair's breadth of the truth—leaving behind a stubborn integer gap, a finite-size rounding transition, or a critical dimension threshold. This repository brings together **three consolidated, self-contained manuscripts** and their **100% reproducible Lean 4 and pure-Python exact integer/rational certificates**:
 
 ---
 
-## Overview of Results
+## Three Consolidated Manuscripts
 
-### 1. Quantum Information: Exact One-Bit Classical Bounds for $E_7$ ($563$) and $FR_{10}$ ($805$)
-📁 Directory: [`bell-e7-fr10/`](./bell-e7-fr10/) · 📄 Manuscript: [`bell-e7-fr10/paper.tex`](./bell-e7-fr10/paper.tex)
+### 1. Sharp Real-Vector Rank Dichotomy ($k_{\min} = 6$) for Type-$D_n$ Bell Inequalities
+📁 [`bell-rank-dichotomy/`](./bell-rank-dichotomy/) · 📄 [`paper.tex`](./bell-rank-dichotomy/paper.tex)
 
-- **Problem:** Márton, Bene, and Vértesi (*Platonic Bell inequalities*, [arXiv:2308.10771](https://arxiv.org/abs/2308.10771)) showed that for the 63-direction $E_7$ correlation Bell inequality, the local bound is $399$, the continuous Cauchy–Schwarz one-bit upper bound is $399\sqrt{2} \approx 564.27$, and a deterministic one-bit strategy attains $563$—leaving open the single integer gap **$564$**. The analogous 90-direction $D_{10}$ inequality ($FR_{10}$) has local bound $570$ and Cauchy–Schwarz bound $570\sqrt{2} \approx 806.10$.
-- **Result:** We prove the exact one-bit classical bounds
-  $$L_{1\text{-bit}}(E_7) = 563, \qquad L_{1\text{-bit}}(FR_{10}) = 805.$$
-- **Key Idea:** Rewrite $2\max(|a|,|b|) = |a+b|+|a-b|$ to lift the score to a bilinear optimization over four vertices of the root zonotope, use Weyl-chamber gallery transitivity to put all vertices in a single orthogonal orbit, and replace $\sqrt{2}$ in the Cauchy–Schwarz defect by its rational convergent $7/5$. Evaluating $\|5(S+T)-7P\|^2 + \|5(S-T)-7Q\|^2$ modulo $20$ (for $E_7$, uniform mod-4 coordinate parity gives gap $248+248=496 > 336$) and modulo $5$ (for $FR_{10}$, gap $40+40=80 > 20$) eliminates $564$ and $806$ by pure integer arithmetic.
-- **Machine Verification:** [`E7Certificate.lean`](./bell-e7-fr10/lean/E7Certificate.lean) verifies the defect identity, modular gap ($248$), upper bound $F \le 563$, and explicit 63-root witness achieving $563$ in Lean 4.19.0; [`check_bell.py`](./bell-e7-fr10/scripts/check_bell.py) verifies all root reflections, mod-8 integrality, and witnesses for both $E_7$ and $FR_{10}$.
+- **Main Theorem (Sharp Phase Transition):** For the type-$D_n$ Gram correlation Bell family $M = RR^{\mathsf T}$ benchmarked against one bit of one-way classical communication ($L_n$):
+  - **Rank $\le 5$ Obstruction ($n \ge 190$):** Using a radial-stability refinement of the 5D Euclidean distance-energy bound on $\mathbb{R}^5$, $\mathbb{E}\|X-Y\| \le \frac{48}{35} - \frac{4}{35}(1-\mathbb{E}\|X\|)$, we prove $\mathcal{Q}_{n,5} \le \frac{n}{2}(\frac{48n}{35}-1)^2$ ($n\ge 9$) and hence $\mathcal{Q}_{n,k} < L_n$ for every $k \le 5$ and every $n \ge 190$.
+  - **Rank $= 6$ Sufficiency ($n \ge 20$):** Uniform-$S^5$ sampling proves violation analytically for $n \ge 54$; eight exact integer witnesses ($20\le n\le 27$) plus a single $28\times 6$ integer seed certified by **28 strictly positive integer quartics** prove $\mathcal{Q}_{n,6} > L_n$ for **all $n \ge 20$**.
+  - **Dichotomy:** For every $n \ge 190$, the minimum real-vector rank beating one bit of communication for $D_n$ is **precisely $k_{\min} = 6$** (Clifford local dimension $d = 8$).
+- **Fixed Local Dimension $d=8$ Coverage & Noise Tolerance:** At rank $k=7$ (still $d=8$), eight finite integer witnesses ($13 \le n \le 20$) and a single $20\times 7$ seed certified by **20 strictly positive integer quartics** prove $\mathcal{Q}_{n,7} > L_n$ for all $n \ge 13$ and $\frac{399}{400}\mathcal{B}_n^{(8)} > L_n$ (99.75% uniform visibility) for **all $n \ge 20$**.
+- **General-State Variational Outlook:** Derives the exact state-weighted Schatten-1 duality $Q_n(d)$ for arbitrary bipartite Schmidt states of local Hilbert dimension $d$, cleanly separating real-vector rank $k=5$ from the open noncommutative optimization problem $Q_n(d=4)$.
 
 ---
 
-### 2. Chemical Graph Theory: Ten-Carbon Periodicity of Extremal Alkane Skeletons & Sharp Finite-Size Threshold for Modified Total $\sigma$-Irregularity
-📁 Directory: [`alkane-trees-sigma/`](./alkane-trees-sigma/) · 📄 Manuscript: [`alkane-trees-sigma/paper.tex`](./alkane-trees-sigma/paper.tex)
+### 2. Exact One-Bit Classical Bell Bounds for Root Systems ($D_n$, $A_{n-1}$, $B_n$, and $E_7$)
+📁 [`bell-root-systems/`](./bell-root-systems/) · 📄 [`paper.tex`](./bell-root-systems/paper.tex)
 
-Studying the modified total $\sigma$-irregularity $F_p(G) = \sum_{\{v,w\}\subset V(G)} |d(v)-d(w)|^p$ on chemical graphs ($\Delta(G) \le 4$), we prove two exact finite-size theorems:
+- **Orbit-Lattice Defect Theorem:** Lifts one-bit strategies to four zonotope vertices in a single Weyl orbit and replaces $\sqrt{2}$ in the Cauchy–Schwarz defect by rational convergents $b/a$, turning the gap into modular lattice residues.
+- **Exact Finite Optima:**
+  - **$E_7$ (63 directions):** Proves **$L_{1\mathrm{bit}}(E_7) = 563$**, closing the final integer gap $564$ left open by Márton et al. (*npj Quantum Information* 10, 79, 2024). Arithmetic upper bound and 63-root witness formally verified in Lean 4 ([`E7Certificate.lean`](./bell-root-systems/lean/E7Certificate.lean)).
+  - **Type $D_n$ (26 exact dimensions):** Proves exact optima for **every $4 \le n \le 27$** (including $D_{10} = FR_{10} = 805$), plus **$n = 31$ and $n = 32$**, via a four-partite signed-permutation hypermatching equivalence with lossless edge pruning. ($D_{28}\text{--}D_{30}$ are reported transparently as verified 1-unit open intervals.)
+- **Three Infinite Families & Universal $3/(2\sqrt{2})$ Ratio:** Spherical-rank couplings prove explicit $O(n^2)$-tight two-sided bounds for $D_n$, $A_{n-1}$, and unit-normalized $B_n$, showing all three share the limiting quantum-to-one-bit ratio **$3/(2\sqrt{2})$** (limiting critical visibility $2\sqrt{2}/3 \approx 0.942809$), determining all three sharp crossover dimensions (**$D_{10}$**, **$A_{16}$** at $n=17$, and **$B_{10}$** via an exact $\mathbb{Z}[\sqrt{2}]$ certificate), and establishing spectral sum-of-squares correlation rigidity.
 
-1. **Ten-Carbon Periodicity Theorem for Alkane Skeletons (Chemical Trees):**
-   For every $n = 10q + r \ge 2$ ($0 \le r < 10$), the unique degree multiplicity vector maximizing $F_{1/n}$ among all chemical trees of order $n$ is
-   $$(x_1, x_2, x_3, x_4) = (4q + k_r,\; 3q + r + 2 - 2k_r,\; 2q + k_r - 2,\; q), \qquad (k_0,\dots,k_9) = (1,1,2,2,2,3,3,3,4,4).$$
-   - Increasing $n$ by $10$ adds exactly $(4,3,2,1)$, so every maximizer has $\lfloor n/10\rfloor$ quaternary carbons.
-   - Handshaking diagonalization reduces the objective to finding the nearest point of a **2D same-parity lattice**, certified across all $n \ge 2$ (including the infinite tail) by **13 rational interval boxes** verified by Lean kernel reduction ([`Carbon.lean`](./alkane-trees-sigma/lean/Carbon.lean), [`Cells.lean`](./alkane-trees-sigma/lean/Cells.lean), [`check.py`](./alkane-trees-sigma/scripts/check.py)).
-   - Includes a 10-carbon leaf-attachment growth operator and a generating-function proof that exactly **$17$ of the $75$ decane skeletons** are extremal, independently checked through $n=13$ by canonical tree enumeration ([`isomers.py`](./alkane-trees-sigma/scripts/isomers.py)).
+---
 
-2. **Sharp Finite-Size Threshold $c_n$ & End-to-End Lean Counterexample to Dimitrov et al. (2026) Theorem 2.2:**
-   For connected chemical graphs of order $n = 4k \ge 8$ at $p = c/n$, Dimitrov et al. (*Discrete Mathematics Letters* 18, 2026, [doi:10.47443/dml.2026.041](https://doi.org/10.47443/dml.2026.041)) used the $n \to \infty$ rounding limit to propose the uniform threshold $c < 4/\log 3 \approx 3.6410$ for balanced multiplicities $(k,k,k,k)$.
-   - We prove the exact finite-size threshold $c_n = n t_n$, where $(3/2)^{t_n} - (1/2)^{t_n} = 4/(n+2)$, show via an integral representation $I(t)=\int_{-\log 2}^{\log(3/2)} e^{tx}\,dx$ that $c_n$ increases strictly to $4/\log 3$, and determine the sharp uniform open interval $(0, c_8)$ with **$c_8 \approx 3.05477642$**.
-   - At $n=8, c=16/5 < 4/\log 3$, [`EightVertices.lean`](./alkane-trees-sigma/lean/EightVertices.lean) provides a **complete, zero-gap end-to-end Lean 4 formalization** of two concrete 8-vertex connected chemical graphs proving $F_{2/5}(G_{\text{balanced}}) + \frac{1}{12} < F_{2/5}(G_{\text{competitor}})$.
+### 3. Ten-Carbon Periodicity of Extremal Alkane Skeletons & Sharp Finite-Size Threshold for Modified Total $\sigma$-Irregularity
+📁 [`alkane-trees-sigma/`](./alkane-trees-sigma/) · 📄 [`paper.tex`](./alkane-trees-sigma/paper.tex)
+
+Studying $F_p(G) = \sum_{\{v,w\}\subset V(G)} |d(v)-d(w)|^p$ on chemical graphs ($\Delta(G) \le 4$):
+
+1. **Alkane Skeletons (Chemical Trees) 10-Carbon Periodicity:** For every $n = 10q + r \ge 2$, the unique degree multiplicity vector maximizing $F_{1/n}$ is $(4q+k_r,\; 3q+r+2-2k_r,\; 2q+k_r-2,\; q)$ with $(k_0,\dots,k_9)=(1,1,2,2,2,3,3,3,4,4)$—adding $(4,3,2,1)$ every ten carbons and $\lfloor n/10\rfloor$ quaternary carbons. Certified for all $n \ge 2$ (including the infinite tail) by **13 rational interval boxes** on a 2D parity lattice in Lean 4 ([`Carbon.lean`](./alkane-trees-sigma/lean/Carbon.lean), [`Cells.lean`](./alkane-trees-sigma/lean/Cells.lean)), with a 10-carbon growth operator and generating-function enumeration of the **17 extremal decane isomers** (out of 75).
+2. **Sharp Finite-Size Threshold $c_n$ & End-to-End Lean Counterexample to Dimitrov et al. (2026) Theorem 2.2:** Determines the exact threshold $c_n = nt_n$ ($(3/2)^{t_n}-(1/2)^{t_n}=4/(n+2)$), proves $c_n \uparrow 4/\log 3$ strictly, and identifies the sharp uniform infimum **$c_8 \approx 3.05477642$**. An explicit 8-vertex counterexample at $c = 16/5 < 4/\log 3$ is formalized **end-to-end with zero gaps** in Lean 4 ([`EightVertices.lean`](./alkane-trees-sigma/lean/EightVertices.lean)).
 
 ---
 
 ## Verification Boundary & Academic Integrity
 
-Every Lean 4 file in this repository was verified with **Lean 4.19.0** and **Mathlib v4.19.0** (`c44e0c8ee63ca166450922a373c7409c5d26b00b`) with **zero `sorry`**, **zero custom axioms**, and **zero `native_decide`** (all theorems depend strictly on `[propext, Classical.choice, Quot.sound]`). We state clearly which parts are machine-checked and which parts live in the prose manuscripts:
+Every Lean 4 file was verified with **Lean 4.19.0** and **Mathlib v4.19.0** (`c44e0c8ee63ca166450922a373c7409c5d26b00b`) with **zero `sorry`**, **zero custom axioms**, and **zero `native_decide`** (standard axioms `[propext, Classical.choice, Quot.sound]` only). Every Python verifier uses **Python 3 standard library exact integer / `Fraction` / $\mathbb{Z}[\sqrt{2}]$ arithmetic** with zero floating-point checks and zero external solvers.
 
-| Result | Formalized in Lean 4 | Checked in Python (exact int / `Fraction`) | Proved in Prose (`paper.tex`) |
+| Module | Lean 4.19.0 Verified | Python Exact Verified (stdlib only) | Proved in Prose (`paper.tex`) |
 |---|---|---|---|
-| **$E_7$ 1-bit Bell bound ($563$)** | Defect identity, mod-20 gap ($248$), $F \le 563$, 63-root witness (`E7Certificate.lean`) | All $63\times 126$ root reflections, mod-8 divisibility, gap & witness (`check_bell.py`) | Zonotope 4-vertex lifting, Weyl-chamber gallery transitivity, mod-8 & mod-4 lemmas |
-| **$FR_{10}$ 1-bit Bell bound ($805$)** | — | 90-root signed-permutation witness ($805$) & mod-5 gap ($40$) (`check_bell.py`) | Full proof via $W(D_{10})$ & $7/5$ defect |
-| **Alkane 10-carbon periodicity** | Handshaking diagonalization, parity-lattice Voronoi lemma (`Carbon.lean`), 13 rational boxes (`Cells.lean`) | 13 rational boxes + $\log 2, \log 3$ series (`check.py`), exhaustive isomer check $n\le 13$ (`isomers.py`) | Real-series enclosures for $(b^t-1)/t$, Prüfer realizability, growth operator & decane GF |
-| **Dimitrov et al. Thm 2.2 threshold & 8-vertex erratum** | **Complete end-to-end proof** of 8-vertex counterexample: simplicity, connectivity, $\Delta\le 4$, $16/5 < 4/\log 3$, strict score gap (`EightVertices.lean`) | — | Exact finite-size threshold $c_n = n t_n$ and strict monotonicity $c_n \uparrow 4/\log 3$ |
+| **[`bell-rank-dichotomy/`](./bell-rank-dichotomy/)** | — | 6 scripts + 17 JSONs: $n\ge 190$ rank-5 threshold, $n\ge 54$ analytic $S^5$, 8 finite + 28 quartics (rank 6, $n\ge 20$), 8 finite + 20 quartics ($d=8$, $n\ge 13$, $\eta=399/400$ for $n\ge 20$), Gaussian $n\ge 197$ | PSD Gram duality, 5D radial-stability distance-energy lemma, state-weighted Schatten-1 duality |
+| **[`bell-root-systems/`](./bell-root-systems/)** | `E7Certificate.lean`: $E_7$ defect identity, mod-20 gap ($248$), $L\le 563$, 63-root witness | 6 scripts: $E_7$ reflections/mod-8, 26 exact $D_n$ ($4\le n\le 27, 31, 32$), open $D_{28}\text{--}D_{30}$, $A_2\text{--}A_{17}$ (with $9!$ check), $B_1\text{--}B_{10}$ in $\mathbb{Z}[\sqrt{2}]$ | Weyl-chamber gallery transitivity, hypermatching pruning, spherical-rank moments, spectral SOS rigidity |
+| **[`alkane-trees-sigma/`](./alkane-trees-sigma/)** | `Carbon.lean` (diagonalization + Voronoi), `Cells.lean` (13 boxes), `EightVertices.lean` (**complete end-to-end 8-vertex counterexample**) | 2 scripts: 13 rational boxes (`check.py`), exhaustive isomer check through $n=13$ (`isomers.py`) | Real-series enclosures, Prüfer realizability, growth operator, decane GF, $c_n \uparrow 4/\log 3$ |
 
-> **Prior-work disclosure:** For unrestricted connected chemical graphs at $c=1$ ($p=1/n$), Conjecture 10 of Knor et al. (2025) for all $n \ge 7$ was previously proved and formalized in Lean by [`Aurantium-47/chemical-graph-sigma-extremizers`](https://github.com/Aurantium-47/chemical-graph-sigma-extremizers) (October 2026). This repository makes no priority claim on unrestricted $c=1$ Conjecture 10 and focuses exclusively on the independent chemical-tree (alkane) and finite-size $c_n$ threshold theorems above.
+> **Explicit scope & prior-work disclosures:**
+> - In `bell-rank-dichotomy/`, the $n \ge 190$ impossibility is for **real-vector rank $k \le 5$** (which includes 5-generator Clifford strategies in $d=4$), **not** general non-Clifford or partially entangled $d=4$ quantum strategies.
+> - In `bell-root-systems/`, $D_{28} \in [19598, 19599]$, $D_{29} \in [21815, 21816]$, and $D_{30} \in [24194, 24195]$ are open 1-unit intervals, not claimed as exact values.
+> - In `alkane-trees-sigma/`, Conjecture 10 of Knor et al. (2025) for unrestricted $c=1$ chemical graphs ($n \ge 7$) was previously proved and formalized in Lean by [`Aurantium-47/chemical-graph-sigma-extremizers`](https://github.com/Aurantium-47/chemical-graph-sigma-extremizers) (Oct 2026); this repository makes no priority claim on that case and focuses exclusively on chemical trees and the finite-size threshold $c_n$.
 
 ---
 
 ## Quick Reproduction
 
-### Python (standard library only, ~2 seconds)
+### Python (14 exact stdlib-only scripts, automated on every push via GitHub Actions)
 ```bash
-python3 bell-e7-fr10/scripts/check_bell.py
+# Paper I: Sharp real-vector rank dichotomy (D_n)
+python3 bell-rank-dichotomy/scripts/verify_v8.py
+python3 bell-rank-dichotomy/scripts/verify_analytic_bounds.py
+python3 bell-rank-dichotomy/scripts/verify_rank6.py
+python3 bell-rank-dichotomy/scripts/verify_fixed_dim.py
+python3 bell-rank-dichotomy/scripts/verify_infinite_d8.py
+python3 bell-rank-dichotomy/scripts/verify_gaussian_projection.py
+
+# Paper II: Three root families (D_n, A_{n-1}, B_n) & E_7
+python3 bell-root-systems/scripts/check_bell.py
+python3 bell-root-systems/scripts/verify_dn.py
+python3 bell-root-systems/scripts/verify_dn_v4.py
+python3 bell-root-systems/scripts/verify_dn_open.py
+python3 bell-root-systems/scripts/verify_typeA.py
+python3 bell-root-systems/scripts/verify_typeB10.py
+
+# Paper III: Alkane 10-carbon periodicity & isomers
 python3 alkane-trees-sigma/scripts/check.py
 python3 alkane-trees-sigma/scripts/isomers.py
 ```
 
-### Lean 4 (Lean 4.19.0 + Mathlib v4.19.0)
+### Lean 4 + All Python Checks Together
 ```bash
 ./verify_all.sh /path/to/mathlib4-v4.19.0
 ```
 
-## Repository Layout
-
-```text
-exact-extremal-certificates/
-├── README.md
-├── LICENSE
-├── CITATION.cff
-├── verify_all.sh
-├── .github/workflows/verify-python.yml
-├── bell-e7-fr10/
-│   ├── README.md
-│   ├── paper.tex
-│   ├── verification.txt
-│   ├── lean/E7Certificate.lean
-│   └── scripts/check_bell.py
-└── alkane-trees-sigma/
-    ├── README.md
-    ├── paper.tex
-    ├── verification.txt
-    ├── lean/
-    │   ├── Carbon.lean
-    │   ├── Cells.lean
-    │   └── EightVertices.lean
-    └── scripts/
-        ├── check.py
-        └── isomers.py
-```
-
 ## Citation
 
-If you use these proofs, Lean certificates, or scripts, please cite this repository via [`CITATION.cff`](./CITATION.cff).
+If you use these manuscripts, Lean certificates, or exact integer scripts, please cite this repository via [`CITATION.cff`](./CITATION.cff).

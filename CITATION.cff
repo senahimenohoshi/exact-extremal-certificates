@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "Exact Extremal Certificates: E7/FR10 One-Bit Bell Bounds and Ten-Carbon Periodicity of Extremal Alkane Skeletons"
-message: "If you use these proofs, Lean 4 certificates, or verification scripts, please cite this repository."
+title: "Exact Extremal Certificates: Root-System Bell Bounds, Real-Vector Rank Dichotomy, and Alkane Skeleton Periodicity"
+message: "If you use these manuscripts, Lean 4 certificates, or exact verification scripts, please cite this repository."
 type: software
 authors:
   - alias: senahimenohoshi
@@ -12,7 +12,9 @@ keywords:
   - formal-verification
   - bell-inequalities
   - quantum-information
-  - e7-root-system
+  - root-systems
+  - real-vector-rank
+  - distance-energy
   - chemical-graph-theory
   - extremal-graph-theory
   - alkanes
