@@ -1,0 +1,8 @@
+=== bell-rank-dichotomy/complete-dimension-theorem-v17/run_complete_audit.py ===
+PASS early/verify_fr10_qutrit.py
+PASS early/verify_d11_qutrit.py
+PASS early/verify_d12_compact.py
+PASS early/verify_v15.py
+PASS verify_v17.py
+All consecutive n>=10 analytical dependencies have passed their claimed arithmetic checks.
+

@@ -18,7 +18,7 @@ Together with the explicit $d=8$ quantum strategies in `../certificates/witness_
    - Rank-5 frame-operator spectral bound $\lambda_{\max}(\mathsf{S}) \le \frac{1}{5}+\sqrt{\frac{4}{5}(z-\frac{1}{5})}$ controlling $\sum_{i<j} t_{ij}^2 a_{ij} \le \Lambda p_2 - p_2^2$;
    - Nonnegative fourth-order angular remainder $\frac{5t^4}{4a^{7/2}}$ bounded via Cauchy–Schwarz and Jensen, certified globally on $[0, 1/50]\times[1/5, 1]$ by 1,707 exact rational rectangles.
 
-> **Scope boundary:** The finite gap $D_{16}\text{--}D_{19}$ for $\mathrm{SN}\le 3$ and the general $d=4$ quantum optimum $Q_n(d=4)$ remain open. All three verification scripts use only the Python 3 standard library (`fractions.Fraction` and `math.isqrt`, zero floating-point comparisons).
+> **Scope boundary:** At the time of this round the finite gap $D_{16}\text{--}D_{19}$ for $\mathrm{SN}\le 3$ was open — the joint spectral/quartic scalar bound used here is genuinely insufficient for $D_{16}$. It is **superseded**: [`../complete-dimension-theorem-v17/`](../complete-dimension-theorem-v17/) replaces the underlying five-dimensional bound by $V_5(n) \le \frac{n}{2}\bigl(\frac{48n}{35}-1-\frac{4}{27n}\bigr)^2$ and closes $D_{14}$–$D_{19}$ at once, giving $Q_n(\mathrm{SN}\le3) < L_n$ for every $n \ge 10$. The general $d=4$ quantum optimum $Q_n(d=4)$ remains open. All three verification scripts use only the Python 3 standard library (`fractions.Fraction` and `math.isqrt`, zero floating-point comparisons).
 
 ## Reproducing
 

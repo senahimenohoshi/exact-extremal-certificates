@@ -1,0 +1,115 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,hyperref,microtype}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Qvec}{\mathcal Q}
+\title{A Finite-to-Infinite Certificate for the Vector-Rank Threshold\\
+\large Type-$D_n$ Gram Bell Inequalities versus One Bit of Classical Communication}
+\author{V9 research note --- computer-assisted finite window with analytic tail}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The previous V7--V8 analysis established that rank-six real-vector strategies violate the one-bit classical bound for every $n\ge20$, while rank-at-most-five strategies cannot violate it for $n\ge190$. Here we close the remaining 170-dimensional finite window. Using valid deterministic one-bit strategies encoded by signed permutations, we certify $L_n>n(48n-35)^2/2450$ at each integer $20\le n\le189$. In conjunction with the previously proved analytic estimate for $n\ge190$ and the previously certified rank-six constructions, this yields the exact vector-rank dichotomy $\mathcal Q_{n,5}<L_n<\mathcal Q_{n,6}$ for \emph{every} integer $n\ge20$. The closest checked case is $n=20$, with strict margin $15/49$. This concerns the real correlator vector rank, not a general dimension-four quantum no-go. The finite verification requires only Python standard-library integer arithmetic and is independently checkable without optimization software.
+\end{abstract}
+
+\section{Definitions and new statement}
+For $n\ge4$, let $R$ be the $n(n-1)\times n$ matrix whose rows are the $n(n-1)$ normalized positive type-$D_n$ roots
+\[
+ r_{ij}^{\pm}=\frac{e_i\pm e_j}{\sqrt2},\qquad 0\le i<j<n,
+\]
+and set the bipartite correlation Bell matrix $M=RR^{\mathsf T}$. Denote by $L_n$ the largest deterministic Alice-to-Bob one-bit classical score for $M$, and by $\mathcal Q_{n,k}$ the largest unassisted quantum correlation score over real unit-vector strategies in $\R^k$ (equivalently, Gram-vector rank at most $k$).
+
+\begin{theorem}[Rank-six is necessary and sufficient for every $n\ge20$]\label{thm:main}
+For every integer $n\ge20$,
+\begin{equation}\label{eq:main}
+\boxed{\quad \mathcal Q_{n,5}<L_n<\mathcal Q_{n,6}.\quad}
+\end{equation}
+Thus for every $n\ge20$ the smallest real unit-vector dimension achieving a strict quantum-over-one-bit-classical separation is exactly six.
+\end{theorem}
+
+\section{Existing analytic ingredient}
+The V8 distance-energy stability theorem gives the global bound
+\begin{equation}\label{eq:q5}
+\mathcal Q_{n,5}\le U_5(n):=\frac{n}{2}\left(\frac{48n}{35}-1\right)^2=\frac{n(48n-35)^2}{2450}\quad(n\ge9).
+\end{equation}
+Its analytic proof uses the conditionally negative definite Euclidean distance kernel and an explicit radial support function for the uniform probability measure on $S^4$. In the same V8 analysis, the spherical-rank classical strategy gives $L_n\ge n(n-1)[1+(2\sqrt2/3)(n-2)]$. A direct exact-algebraic comparison proves
+\begin{equation}\label{eq:tail}
+ U_5(n)<L_n\qquad (n\ge190).
+\end{equation}
+These lemmas are \emph{imported} from V8, reproduced in the history directory; they are not consequences of the finite witness program alone.
+
+\section{Finite window: deterministic one-bit witnesses}
+Let $\mathcal P_n$ be the set of all signed permutations of $(0,1,\ldots,n-1)$, with the sign of zero irrelevant. For any $t\in\mathcal P_n$, set
+\begin{equation}\label{eq:score}
+W_n(t)=\sum_{0\le i<j<n}\left[\max\{i+j,\lvert t_i+t_j\rvert\}+\max\{j-i,\lvert t_i-t_j\rvert\}\right].
+\end{equation}
+The root-zonotope argument in V4 proves that $W_n(t)$ is an \emph{achievable} deterministic one-bit Bell score, and hence $L_n\ge W_n(t)$. For completeness, one can construct Bob's two response arrays directly from the signs of the root projections of real vectors whose signed magnitude ranks are $s=(0,1,\ldots,n-1)$ and $t$, respectively. Alice sends the bit selecting the larger absolute root--response sum and returns its sign. This protocol achieves precisely \eqref{eq:score}.
+
+\paragraph{A compact deterministic witness generator.}
+In addition to storing every resulting permutation, the auxiliary generator
+\texttt{generate\_v9.py} constructs all 170 successful finite witnesses from only
+13 base permutations of lengths $b=20,\ldots,32$ (those lengths were already
+available in V4). For each target $n=bm+s$, $0\le s<b$, choose $s$ base
+positions to receive one additional copy, giving block lengths
+$c_i=m+\mathbf1(i\in T)$. In the source coordinate order $i=0,\ldots,b-1$,
+replace each base entry by a consecutive block of length $c_i$; assign the
+absolute target ranks $0,\ldots,n-1$ consecutively to these blocks in
+increasing order of the base absolute ranks $|t_i|$, preserving the base
+signs (and treating the zero sign as positive). The four deterministic
+choices of $T$ are: first $s$ positions, last $s$ positions, the $s$
+largest $|t_i|$, and the $s$ smallest $|t_i-b/2|$. Testing all 13 seeds
+and these four elementary inflation rules succeeds at every
+$33\le n\le189$; for $20\le n\le32$ use the base entries directly.
+The generator is a discovery/reproduction convenience; the definitive
+certificate remains the explicit score and integer inequality
+\eqref{eq:strict-int} rechecked by \texttt{verify\_v9.py}.
+
+\begin{lemma}[Finite certificate]\label{lem:finite}
+There exist explicitly listed signed permutations $t^{(n)}\in\mathcal P_n$ for every $20\le n\le189$ such that
+\begin{equation}\label{eq:strict-int}
+\boxed{\quad 2450 W_n(t^{(n)})>n(48n-35)^2.\quad}
+\end{equation}
+The smallest difference $W_n(t^{(n)})-U_5(n)$ over these 170 certified instances is $15/49$, attained at $n=20$.
+\end{lemma}
+\begin{proof}
+The accompanying \texttt{classical\_D20\_D189.json} contains $t^{(n)}$ and the computed integer $W_n(t^{(n)})$ for each of the 170 integers $n$. The pure-Python verifier \texttt{verify\_v9.py} independently checks the length and signed-permutation property, evaluates the complete pair sum \eqref{eq:score}, recomputes the claimed score, and checks \eqref{eq:strict-int} by integer arithmetic. There is no reliance on floating-point tolerances, random search convergence, or presumed optimality. These finite arithmetic assertions can also be audited by a separate implementation. The certificates for $n=28,29,30$ provide lower bounds only: their exact one-bit optima remain unproved.
+\end{proof}
+
+\begin{table}[ht]\centering
+\begin{tabular}{rrrr}
+\toprule
+$n$ & $U_5(n)$ (rounded) & certified $W_n(t)$ & $W_n(t)-U_5(n)$ (rounded)\\
+\midrule
+19 & 5964.6739 & 5964 & $-0.6739$ (inconclusive)\\
+20 & 6984.6939 & 6985 & $+0.3061$\\
+21 & 8114.8200 & 8116 & $+1.1800$\\
+27 & 17523.7824 & 17537 & $+13.2176$\\
+28 & 19582.6400 & 19598 & $+15.3600$\\
+32 & 29426.9518 & 29459 & $+32.0482$\\
+\bottomrule
+\end{tabular}
+\caption{Representative finite witnesses. The $n=19$ row does not disprove a rank-five violation: the upper bound is above the classical optimum. All actual finite comparisons use exact integers, not these decimal displays.}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $20\le n\le189$, Lemma~\ref{lem:finite} and \eqref{eq:q5} imply $\mathcal Q_{n,5}\le U_5(n)<W_n(t^{(n)})\le L_n$. For $n\ge190$, the same conclusion follows directly from \eqref{eq:q5}--\eqref{eq:tail}. Finally, the independent V7 finite integer witnesses at $n=20,\ldots,27$ and its 28-row seed with a 28-residue polynomial-positivity certificate prove $L_n<\mathcal Q_{n,6}$ for all $n\ge20$. Combining the inequalities proves \eqref{eq:main}.
+\end{proof}
+
+\section{Scientific interpretation and limitations}
+The theorem establishes an exact lower rank in the real-vector correlator model, not a hardware-independent local Hilbert dimension witness. Standard Clifford constructions implement rank-six correlations with local Hilbert dimension eight, but general four-dimensional quantum measurements are not restricted to rank-five Clifford correlations. The all-state four-dimensional optimization from V8 therefore remains open. Likewise, the existence of rank-six violations for $n<20$ remains unsettled by this note; $n=20$ is the first dimension covered by the present sharp-range statement, not a proved global onset.
+
+The previous original article reported a heuristic one-bit value of 805 for the $D_{10}$ (Fishburn--Reeds) construction. The present result concerns a different invariant---the least Euclidean correlation rank within a specific infinite family---and relies on previously known distance-energy principles. Its complete literature priority needs independent confirmation before submission.
+
+\section*{Reproducibility}
+Run \texttt{python3 certificates/verify\_v9.py} and \texttt{python3 certificates/verify\_rank6.py} from this directory. The first checks the new 170 finite classical witnesses, the second rechecks the V7 rank-six infinite family and its finite witnesses. The imported analytic argument appears in \texttt{history/V8\_stability\_and\_general\_state.tex}. Independent validation of the general analytic lemmas and the one-bit protocol mapping remains a mathematical reviewing task; passing scripts is not a claim of end-to-end formal proof in Lean.
+
+\begin{thebibliography}{9}
+\bibitem{original} M\'arton et al., ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} \textbf{10}, 79 (2024). \url{https://doi.org/10.1038/s41534-024-00874-1}.
+\bibitem{toner} B. F. Toner and D. Bacon, ``Communication Cost of Simulating Bell Correlations,'' \emph{Phys. Rev. Lett.} \textbf{91}, 187904 (2003).
+\bibitem{energy} G. Bj\"orck, ``Distributions of positive mass, which maximize a certain generalized energy integral,'' \emph{Arkiv f\"or Matematik} \textbf{3}, 255--269 (1956).
+\end{thebibliography}
+\end{document}

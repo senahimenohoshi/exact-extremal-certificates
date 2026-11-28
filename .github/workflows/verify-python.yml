@@ -13,9 +13,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install sympy (for E7 210-term 4-design symbolic identity)
+      - name: Install symbolic dependencies (E7 4-design, V13 comparison theorem)
         run: pip install sympy
-      - name: Paper I — Real-vector rank dichotomy, D13-D15, A/B gap-free & E7 4-design
+      - name: Paper I core — Real-vector rank dichotomy, D13-D15, A/B gap-free & E7 4-design
         run: |
           python3 bell-rank-dichotomy/scripts/verify_v8.py
           python3 bell-rank-dichotomy/scripts/verify_analytic_bounds.py
@@ -30,6 +30,29 @@ jobs:
           python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_crossroot_tail.py
           python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_4design.py
           python3 bell-rank-dichotomy/three-families-and-e7-v18/verify_E7_statistics.py
+      - name: Research archive V9-V11 — window witnesses, one-seed theorem, d=8 Clifford construction
+        run: |
+          python3 bell-rank-dichotomy/classical-window-witnesses-v9/certificates/verify_v9.py
+          python3 bell-rank-dichotomy/one-seed-theorem-v10/certificates/verify_v10.py
+          python3 bell-rank-dichotomy/one-seed-theorem-v10/certificates/verify_schmidt.py
+          python3 bell-rank-dichotomy/rank6-d8-clifford-v11/certificates/verify_v11.py
+      - name: Research archive V13-V17 — Schmidt-number witnesses through all n >= 10
+        run: |
+          python3 bell-rank-dichotomy/schmidt-number-witness-v13/verify_fr10_qutrit.py
+          python3 bell-rank-dichotomy/schmidt-number-witness-v13/verify_d11_qutrit.py
+          python3 bell-rank-dichotomy/schmidt-number-witness-v13/verify_v13.py
+          python3 bell-rank-dichotomy/d12-rank5-intervals-v14/verify_d12_compact.py
+          python3 bell-rank-dichotomy/sparse-game-statistics-v16/code/verify_sparse_game.py
+          python3 bell-rank-dichotomy/sparse-game-statistics-v16/code/science_statistics.py
+          python3 bell-rank-dichotomy/sparse-game-statistics-v16/code/compare_d8_strategies.py
+          python3 bell-rank-dichotomy/complete-dimension-theorem-v17/run_complete_audit.py
+      - name: Research archive V19-V21 — E7 deletion criticality, exact simulation, noise threshold
+        run: |
+          python3 bell-rank-dichotomy/e7-deletion-criticality-v19/verify_v19.py
+          python3 bell-rank-dichotomy/e7-onebit-simulation-v20/verify_v20_stdlib.py
+          python3 bell-rank-dichotomy/e7-onebit-simulation-v20/verify_group_twirl_independent.py
+          python3 bell-rank-dichotomy/e7-noise-threshold-v21/verify_v21.py
+          python3 bell-rank-dichotomy/e7-noise-threshold-v21/check_extension.py
       - name: Paper II — Root-system one-bit Bell bounds (D_n, A_{n-1}, B_n, E_7)
         run: |
           python3 bell-root-systems/scripts/check_bell.py

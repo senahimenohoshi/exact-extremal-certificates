@@ -1,0 +1,4 @@
+construction,local_d,certified_B_lower,visibility,margin_lower,hoeffding_at_observed_mean_alpha_05,conservative_alpha_beta_05
+"V11 minimal real rank 6, local d=8",8,6989.7388395,0.99933,0.05571447753482062,381564103473,1526256413892
+"V6 real rank 7, local d=8",8,7037.167330289,0.9975,34.57441196327818,990819,3963274
+"Unrestricted root-direction, local d>=1024",1024,7220.0,0.99933,230.16260000000057,22359,89433

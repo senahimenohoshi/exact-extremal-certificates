@@ -1,0 +1,11 @@
+=== bell-rank-dichotomy/e7-deletion-criticality-v19/verify_v19.py ===
+PASS 63-root tight frame: sum rr^T =72 I -9 J.
+PASS orbit frame sums: orth=5P_perp, nonorth=4P_perp+8P_parallel.
+PASS reflection orbits: one relative class each (same, orthogonal, nonorthogonal), full E7 transitivity.
+PASS 62x62 same : classical feasible 562 > universal quantum upper 558.
+PASS 62x62 orthogonal : classical feasible 560 > universal quantum upper 558.
+PASS 62x62 nonorthogonal : classical feasible 1119/2 > universal quantum upper 558.
+PASS 62x63 and 63x62 diagonal-dual PSD: quantum <= 22389/40 = 559.725 < classical >=562.
+CONCLUSION: Any one-setting deletion on one side or on both sides (same/different directions) destroys one-bit separation for this unweighted E7 Gram construction.
+PASS uniform nonnegative diagonal shifts: no improvement in root quantum vs one-bit classical gap or visibility threshold.
+

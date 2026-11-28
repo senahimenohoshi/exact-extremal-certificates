@@ -1,0 +1,145 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\title{Positive Gram Bell Functionals: An Odd-Dimensional Entanglement Caveat and a Rank-Five Sufficiency Theorem}
+\author{Bell A -- V12 verification and constructive research note}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We critically revisit the question raised in V11 of whether a positive-semidefinite (PSD) correlation Bell matrix always admits a maximally entangled optimal strategy when the local physical dimension is fixed. A $4\times4$ integer PSD Gram matrix of rank two gives an explicit negative answer if ``maximally entangled'' means maximally entangled across the entire prescribed odd-dimensional local space. For this matrix we evaluate the unrestricted and fixed-full-rank-maximally-entangled optima for all local dimensions, using the standard CHSH bound and Jordan's lemma. We then prove a complementary rank-reduction statement: any PSD correlation Bell functional of matrix rank at most five attains its unrestricted quantum maximum with a maximally entangled state of local dimension four. Finally, we report a targeted, explicitly non-certifying ququart optimization for the original type-$D_{20}$ Gram game. These results narrow the correct question but do not settle whether arbitrary local-dimension-four strategies beat one-bit classical communication for the type-$D_n$ family.
+\end{abstract}
+
+\section{An integer rank-two positive Gram lift of CHSH}
+For $m$ binary measurements per party and real symmetric $M$, set
+\begin{equation}
+  \mathcal B_M(A,B,\psi)=\sum_{i,j=1}^{m} M_{ij}\langle\psi|A_i\otimes B_j|\psi\rangle,
+\end{equation}
+where each $A_i,B_j$ is a Hermitian involution. Consider
+\begin{equation}\label{eq:matrix}
+  R=\begin{pmatrix}1&0\\0&1\\1&1\\1&-1\end{pmatrix},\qquad
+  M=RR^{\mathsf T}=
+  \begin{pmatrix}
+    1&0&1&1\\
+    0&1&1&-1\\
+    1&1&2&0\\
+    1&-1&0&2
+  \end{pmatrix}.
+\end{equation}
+The spectrum is $\{3,3,0,0\}$, so $M$ is PSD and has rank two. The four diagonal terms in $\mathcal B_M$ are bounded by $1+1+2+2=6$. The remaining terms consist of two CHSH expressions, each bounded above by $2\sqrt2$. Therefore
+\begin{equation}\label{eq:full}
+  \mathcal B_M\le6+4\sqrt2.
+\end{equation}
+Equality is attained on $|\Phi_2\rangle=(|00\rangle+|11\rangle)/\sqrt2$ with identical reflected measurement arrays $B_i=A_i^{\mathsf T}$ and
+\begin{equation}
+ A_1=Z,\quad A_2=X,\quad
+ A_3=(Z+X)/\sqrt2,\quad A_4=(Z-X)/\sqrt2.
+\end{equation}
+The same strategy is feasible in every physical local dimension $d\ge2$ by embedding its two-dimensional support and extending each observable as an involution on the unused dimensions.
+
+\begin{theorem}[Full-dimensional maximally entangled state is not always sufficient]\label{thm:odd}
+For the integer Gram matrix~\eqref{eq:matrix}, the unrestricted quantum optimum at every allowed local dimension $d\ge2$ is $6+4\sqrt2$. By contrast, for the \emph{full $d\times d$ maximally entangled state} $|\Phi_d\rangle$ the exact optimum is
+\begin{equation}\label{eq:mes}
+ Q^{\rm MES}_d(M)=
+ \begin{cases}
+  6+4\sqrt2,&d\ \text{even},\\[2pt]
+  6+\displaystyle\frac{4((d-1)\sqrt2+1)}d,&d\ \text{odd}.
+ \end{cases}
+\end{equation}
+In particular, for every odd $d\ge3$ there is a strict gap
+\begin{equation}
+ Q_d(M)-Q^{\rm MES}_d(M)=\frac{4(\sqrt2-1)}{d}>0.
+\end{equation}
+\end{theorem}
+\begin{proof}
+For arbitrary $d$, the unrestricted value follows from the CHSH bound and the embedded two-dimensional construction above. For the full-dimensional maximally entangled state the four diagonal correlations contribute at most six. Each off-diagonal CHSH expression is at most $\beta^{\rm MES}_d$, the maximum CHSH value on $|\Phi_d\rangle$. To evaluate it, fix Alice's two involutions $P,Q$. Bob's optimal observables are the spectral signs of $P+Q$ and $P-Q$, giving
+\begin{equation}
+ \beta^{\rm MES}_d=\max_{P^2=Q^2=I}
+ \frac{\|P+Q\|_1+\|P-Q\|_1}{d}.
+\end{equation}
+Jordan's lemma block-diagonalizes the pair $P,Q$ into blocks of dimensions one or two. Each two-dimensional block contributes at most $4\sqrt2$ to the numerator, attained by anticommuting Pauli reflections. Each one-dimensional block contributes exactly $2$. Since $4\sqrt2>2\cdot2$, it is optimal to use as many two-dimensional blocks as possible, hence
+\begin{equation}
+ \beta^{\rm MES}_d=
+ \begin{cases}
+ 2\sqrt2,&d\text{ even},\\
+ \displaystyle\frac{2((d-1)\sqrt2+1)}d,&d\text{ odd}.
+ \end{cases}
+\end{equation}
+Thus $\mathcal B_M\le6+2\beta^{\rm MES}_d$. The bound is saturated by choosing $B_i=A_i^{\mathsf T}$ and taking a direct sum of optimal qubit CHSH arrays, with a one-dimensional classical block when $d$ is odd. This also saturates every diagonal correlation.
+\end{proof}
+
+\noindent\textbf{Important scope.} This counterexample refutes a claim about the \emph{full $d$-dimensional} maximally entangled state. It does \emph{not} refute the stronger possibility that the optimum is achieved by some maximally entangled state on a \emph{smaller support} of dimension $r\le d$: here a rank-two maximally entangled state already achieves the optimum. Moreover, it is derived from standard CHSH/Jordan results and is not claimed to constitute a novel Bell inequality.
+
+\section{Positive Gram matrices of rank at most five need only ququarts}
+\begin{proposition}[Low-Gram-rank sufficiency]\label{prop:rank}
+Let $M\in\mathbb R^{m\times m}$ be symmetric PSD of rank $r\ge1$. The unrestricted correlation Bell quantum maximum is attained by real unit-vector correlations of rank at most $r$. Consequently, if $r\le5$, it can be attained using the full four-dimensional maximally entangled state $|\Phi_4\rangle$ and binary projective local observables (in fact local dimension $2^{\lfloor r/2\rfloor}$ suffices).
+\end{proposition}
+\begin{proof}
+Take $M=RR^{\mathsf T}$ with $R\in\mathbb R^{m\times r}$. The real-vector form of Tsirelson's theorem and Cauchy--Schwarz for the PSD bilinear functional show that its quantum value is
+\begin{equation}\label{eq:psdvec}
+ \max_{u_1,\ldots,u_m\in S^{k-1}}
+  \sum_{\ell=1}^{r}\left\|\sum_{i=1}^{m}R_{i\ell}u_i\right\|^2,
+\end{equation}
+where any sufficiently large ambient $k$ may be used. Put $K_\ell(u)=\sum_iR_{i\ell}u_i$. Its value equals the maximum over $u$ and unconstrained vectors $y_1,\ldots,y_r$ of
+\begin{equation}\label{eq:dual}
+ 2\sum_{i=1}^{m}u_i\cdot\left(\sum_\ell R_{i\ell}y_\ell\right)
+  -\sum_\ell\|y_\ell\|^2,
+\end{equation}
+with equality at $y_\ell=K_\ell(u)$. Take a global maximizer and its corresponding $y$'s. Keeping those $y$'s fixed, replace each $u_i$ by a unit vector parallel to $\sum_\ell R_{i\ell}y_\ell$; if this vector vanishes choose any unit vector in the span of the nonzero $y$'s. This does not decrease~\eqref{eq:dual}; therefore it remains globally optimal for~\eqref{eq:psdvec}. All the new $u_i$'s lie in a subspace of dimension at most $r$.
+
+For $r\le5$, choose $r$ pairwise anticommuting Hermitian $4\times4$ Clifford generators $\Gamma_a$ with $\Gamma_a^2=I$. For real unit $u_i\in\mathbb R^r$, put $A_i=\sum_a(u_i)_a\Gamma_a$ and $B_i=A_i^{\mathsf T}$. Then $A_i^2=B_i^2=I$, and on $|\Phi_4\rangle$ the correlator is $\frac14\operatorname{Tr}(A_iA_j)=u_i\cdot u_j$. This realizes the vector optimum at local dimension four. Smaller Clifford representations give the stated general bound.
+\end{proof}
+
+A useful consequence for the next stage: a rank-$\le5$ PSD coefficient matrix cannot provide an example whose \emph{unrestricted quantum optimum} intrinsically needs local dimension greater than four. Any prospective ququart-versus-eight-dimensional separation must therefore use a Gram matrix of rank at least six. The type-$D_n$ matrices already satisfy this rank requirement, but it is only a necessary condition, not a no-go or a dimension witness.
+
+
+\section{An exact positive-map reduction for the remaining fixed-$d$ problem}
+The preceding Gram property also allows the bipartite state and one entire party's measurement array to be removed from the variational problem, without imposing maximal entanglement.
+\begin{proposition}[Exact completely positive superoperator form]\label{prop:cp}
+For any real PSD coefficient matrix $M=RR^{\mathsf T}$ and local complex dimension at most $d$, let $A_i$ range over Hermitian involutions in $M_d(\mathbb C)$ and define $K_\ell(A)=\sum_i R_{i\ell}A_i$. On the real Hilbert space of Hermitian $d\times d$ matrices with inner product $\operatorname{Tr}(XY)$, define
+\begin{equation}\label{eq:map}
+ \mathcal T_A(X)=\sum_\ell K_\ell(A)\,X\,K_\ell(A).
+\end{equation}
+Then the exact quantum optimum (allowing arbitrary pure or mixed states) is
+\begin{equation}\label{eq:mapopt}
+ \boxed{\ Q_d(M)=\sup_{A_i=A_i^\dagger,\ A_i^2=I_d}\lambda_{\max}(\mathcal T_A).\ }
+\end{equation}
+In particular, for ququarts the inner state optimization is an ordinary real symmetric eigenvalue problem of dimension $d^2=16$, and only one family of projective measurements must be varied.
+\end{proposition}
+\begin{proof}
+By convexity in the state it suffices to optimize pure states. The Schmidt decomposition allows, after absorbing local bases into the measurements, the state $|\psi_D\rangle=\sum_a\lambda_a|aa\rangle$ with $D=\operatorname{diag}(\lambda_a)\succeq0$ and $\operatorname{Tr}D^2=1$. Its score is the PSD bilinear form $\sum_\ell\operatorname{Tr}(D K_\ell(A)D K_\ell(B))$, after transposing one array. Cauchy--Schwarz in the weighted Hilbert--Schmidt inner product shows it is never greater than the maximal symmetric score $\sum_\ell\operatorname{Tr}(D K_\ell(A)D K_\ell(A))$, and this is attained with $B=A$ in the transposed convention. For fixed $A$ the latter is $\langle D,\mathcal T_A(D)\rangle$.
+
+The map $\mathcal T_A$ is self-adjoint on Hermitian matrices. Its largest Rayleigh quotient is attained by a PSD matrix: if a Hermitian $X$ has eigenvalues $x_a$, then, in its eigenbasis,
+\begin{equation}
+\langle |X|,\mathcal T_A(|X|)\rangle-\langle X,\mathcal T_A(X)\rangle
+=\sum_{\ell,a,b} (|x_a x_b|-x_a x_b)\, |(K_\ell)_{ab}|^2\ge0.
+\end{equation}
+Since $\||X|\|_{\!F}=\|X\|_{\!F}$, a PSD top Rayleigh maximizer exists. Any PSD $D$ of unit Frobenius norm is a valid Schmidt matrix up to local bases. Maximizing over $A$ proves~\eqref{eq:mapopt}.
+\end{proof}
+
+This is a reduction of the \emph{search space}, not a global numerical solution: maximizing the top superoperator eigenvalue over the involutions remains nonconvex. The map is completely positive, but in general its Hilbert--Schmidt matrix can have negative eigenvalues; the objective uses its \emph{largest} eigenvalue, not the sum or the smallest eigenvalue.
+
+\section{Targeted ququart calculation for type $D_{20}$ (not a certificate)}
+The earlier V11 code used unconstrained two-party measurements and Schmidt-state updates. We performed two follow-up numerical tests for the $D_{20}$ normalized positive-root Gram matrix. First, an L-BFGS optimization of the exact five-dimensional vector expression converged to a feasible value
+\begin{equation}
+ \mathcal Q_{20,5}\ \ge\ 6913.4689033478.
+\end{equation}
+This is a \emph{lower bound}, not the exact rank-five optimum. Its Clifford-$5$ realization on the full ququart MES gave the same Bell value to numerical precision. The unperturbed strategy also gives $\lambda_{\max}(\mathcal T_A)=6913.4689033484$, with the four-dimensional maximally entangled Schmidt matrix as its top positive eigenmatrix. Second, the resulting $380$ Hermitian $4\times4$ involutions were perturbed outside their Clifford-$5$ subspace and optimized both by a symmetric coordinate-ascent method and by the previous arbitrary-state two-party seesaw. The best observed score remained $\simeq6913.46890335$; the seesaw Schmidt spectra returned close to $(1/2,1/2,1/2,1/2)$. The certified one-bit classical value is $L_{20}=6985$ (V4--V10). The numerical shortfall, about $71.53$, is \emph{not} a quantum upper bound; searches can fail to locate global optima. Thus the unrestricted local-$d=4$ question for type $D_n$ remains open.
+
+\section{Research decisions and verification boundaries}
+The general full-dimension-MES conjecture should be removed from any planned theorem chain: Theorem~\ref{thm:odd} disproves it, though its mechanism is the known odd-dimensional CHSH obstruction. A narrower, mathematically meaningful question remains whether for \emph{this particular type-$D_n$ family} a full ququart MES is sufficient, or whether a nonmaximally entangled four-dimensional state can cross $L_n$. More fundamentally, one needs a globally valid upper bound for the state-weighted Schatten-1 variational problem of V8. Proposition~\ref{prop:rank} suggests explicitly retaining the Gram rank as a resource parameter, and not conflating it with real correlator rank or physical Hilbert dimension.
+
+The supplementary Python program checks the exact integer Gram decomposition, the spectrum, the achieving qubit strategy and the algebraic odd-dimensional gaps. The CHSH/Jordan proof of maximality is mathematical and is not `verified' merely by running Python. The numerical ququart experiments are supplied as reproducible explorations, not as rigorous non-existence certificates.
+
+\begin{thebibliography}{9}
+\bibitem{CHSH} B.~S. Cirel'son, ``Quantum generalizations of Bell's inequality,'' \emph{Letters in Mathematical Physics} \textbf{4}, 93--100 (1980).
+\bibitem{Tsirelson} B.~S. Tsirelson, ``Some results and problems on quantum Bell-type inequalities,'' \emph{Hadronic Journal Supplement} \textbf{8}, 329--345 (1993).
+\bibitem{TonerBacon} B.~F. Toner and D.~Bacon, ``Communication Cost of Simulating Bell Correlations,'' \emph{Physical Review Letters} \textbf{91}, 187904 (2003). \url{https://doi.org/10.1103/PhysRevLett.91.187904}.
+\bibitem{Briet} J.~Bri\"et, F.~M. de Oliveira Filho and F.~Vallentin, ``Grothendieck inequalities for semidefinite programs with rank constraint,'' \emph{Theory of Computing} \textbf{10}, 77--105 (2014). \url{https://theoryofcomputing.org/articles/v010a004/}.
+\bibitem{RootBell} ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} \textbf{10}, 79 (2024). \url{https://doi.org/10.1038/s41534-024-00874-1}.
+\end{thebibliography}
+\end{document}

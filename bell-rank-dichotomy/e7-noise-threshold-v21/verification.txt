@@ -1,0 +1,19 @@
+=== bell-rank-dichotomy/e7-noise-threshold-v21/verify_v21.py ===
+PASS: exact E7 Weyl signed pair orbit classification (diagonal/nonorthogonal/frustrated orthogonal)
+PASS: two complete deterministic one-bit protocols: (diagonal sum, off-diagonal signed sum) = (63,1000) and (57,1000)
+PASS: Weyl orbit twirl and weights 11/12,1/12 reproduce all 3969 entries eta*G, eta=125/126 exactly
+PASS: a simultaneous shared random output flip makes both marginals zero without altering correlations
+THEOREM: the entire 63x63 ideal E7 binary behavior at uniform visibility 125/126 has an explicit one-way one-bit classical simulation
+NOT PROVEN: whether this is the optimal one-bit simulable visibility
+
+=== bell-rank-dichotomy/e7-noise-threshold-v21/check_extension.py ===
+nonorthog 32
+weight 46779/530066 column maxima [0, 0] max coordinate 0 weighted 0
+weight 78135/2120264 column maxima [-7, -7] max coordinate 7/16 weighted 546945/33924224
+weight 1847835/4240528 column maxima [0, 0] max coordinate 0 weighted 0
+weight 308715/2120264 column maxima [25, 1] max coordinate 13/16 weighted 4013295/33924224
+weight 429379/4240528 column maxima [0, 0] max coordinate 0 weighted 0
+weight 334765/2120264 column maxima [16, -16] max coordinate 1 weighted 334765/2120264
+weight 36463/1060132 column maxima [-12, -6] max coordinate 9/16 weighted 328167/16962112
+sum coord max 5286407/16962112 target 1/2 gap 3194649/16962112
+

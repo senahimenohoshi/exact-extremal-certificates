@@ -1,0 +1,16 @@
+=== bell-rank-dichotomy/rank6-d8-clifford-v11/certificates/verify_v11.py ===
+PASS finite D_20, source=classical exact value, strict integer margin positive
+PASS finite D_21, source=classical exact value, strict integer margin positive
+PASS finite D_27, source=classical exact value, strict integer margin positive
+PASS finite D_28, source=sqrt(2) global upper bound, strict integer margin positive
+PASS finite D_38, source=sqrt(2) global upper bound, strict integer margin positive
+PASS finite D_39, source=sqrt(2) global upper bound, strict integer margin positive
+PASS finite D_40, source=sqrt(2) global upper bound, strict integer margin positive
+PASS finite D_55, source=sqrt(2) global upper bound, strict integer margin positive
+PASS 28 residue classes: 28 x 5 strictly positive quartic coefficients at t=2+u.
+Minimum coefficient by power: [379809099052518790100940914222684800322075964000000000000, 734423300738969372351955832949376761725785920000000000000, 492535353237100153226887187705297461155312316000000000000, 144909335143440878906176553662975083395049676000000000000, 15724809672245603322453928940121497432660399000000000000]
+THEOREM: all n>=20, there is a local d=8 (3 qubits each) maximally entangled projective strategy with
+  (99933/100000)*Bell_value > L_1bit(D_n).
+Equivalent: independent isotropic uniform correlation attenuation of 0.067% remains tolerable.
+Scope: explicit Clifford spin-factor measurement family; ququart general dimension-4 problem remains OPEN.
+

@@ -1,0 +1,25 @@
+=== bell-rank-dichotomy/sparse-game-statistics-v16/code/verify_sparse_game.py ===
+PASS n=4 m=12 total=144 nonzero=108 W=60 Frobenius2=36
+PASS n=5 m=20 total=400 nonzero=260 W=140 Frobenius2=80
+PASS n=6 m=30 total=900 nonzero=510 W=270 Frobenius2=150
+PASS n=7 m=42 total=1764 nonzero=882 W=462 Frobenius2=252
+PASS n=8 m=56 total=3136 nonzero=1400 W=728 Frobenius2=392
+PASS n=9 m=72 total=5184 nonzero=2088 W=1080 Frobenius2=576
+PASS n=10 m=90 total=8100 nonzero=2970 W=1530 Frobenius2=810
+PASS n=11 m=110 total=12100 nonzero=4070 W=2090 Frobenius2=1100
+PASS n=12 m=132 total=17424 nonzero=5412 W=2772 Frobenius2=1452
+PASS complete sparse-game combinatorics
+
+=== bell-rank-dichotomy/sparse-game-statistics-v16/code/science_statistics.py ===
+n=10 m=90 W=1530 margin=5.000000 5% Hoeffding_mean=561017 95% power_conservative=2244068 KL_mean=405068
+n=15 m=210 W=5670 margin=40.600000 5% Hoeffding_mean=116855 95% power_conservative=467420 KL_mean=86632
+n=20 m=380 W=14060 margin=230.162600 5% Hoeffding_mean=22359 95% power_conservative=89433 KL_mean=16718
+n=29 m=812 W=44660 margin=10.560000 5% Hoeffding_mean=107162441 95% power_conservative=428649762 KL_mean=81582734
+eta=1: analytic guaranteed separation for n>=10; asymptotic Hoeffding at mean ~7,328 shots
+eta=0.96: analytic guaranteed separation for n>=29; asymptotic Hoeffding at mean ~81,095 shots
+
+=== bell-rank-dichotomy/sparse-game-statistics-v16/code/compare_d8_strategies.py ===
+V11 minimal real rank 6, local d=8: gap≥0.055714478; Hoeffding_at_mean≤381,564,103,473 sufficient rounds; 95%-power bound≤1,526,256,413,892 sufficient rounds
+V6 real rank 7, local d=8: gap≥34.574411963; Hoeffding_at_mean≤990,819 sufficient rounds; 95%-power bound≤3,963,274 sufficient rounds
+Unrestricted root-direction, local d>=1024: gap≥230.162600000; Hoeffding_at_mean≤22,359 sufficient rounds; 95%-power bound≤89,433 sufficient rounds
+

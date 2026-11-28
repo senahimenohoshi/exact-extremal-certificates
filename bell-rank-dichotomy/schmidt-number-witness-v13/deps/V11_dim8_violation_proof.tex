@@ -1,0 +1,105 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\RR}{\mathbb{R}}
+\title{A Uniform Visibility Certificate for Rank-Six Clifford Strategies\\in Type-$D_n$ Gram Bell Games}
+\author{Bell A research note V11 --- computationally certified draft}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an explicit, uniformly robust realization of the type-$D_n$ positive-root Gram correlation Bell games in local complex dimension eight. For every $n\ge20$, a maximally entangled pair of local three-qubit systems and a family of binary projective Clifford measurements achieve a correlation Bell value that remains above the optimal one-way one-bit classical value after uniform attenuation by $\eta=99933/100000$. The proof uses four new integer vector configurations at dimensions $20,38,39,40$, previous six-dimensional finite configurations and a single $28\times6$ periodic seed. A finite set of exact integer comparisons and 28 quartic polynomial positivity certificates cover all $n$; the certificates run with the Python standard library and no numerical optimizer. The construction does not establish a dimension-four no-go or an optimal noise tolerance. An earlier rank-seven strategy (which uses the same local Hilbert dimension eight) already has a stronger $99.75\%$ visibility certificate; the present contribution is the rank-six restriction and explicit physical realization.
+\end{abstract}
+
+\section{Bell model and a physical three-qubit construction}
+Let $R$ be the $n(n-1)\times n$ matrix with rows
+\begin{equation}
+ r_{ij}^{\pm}=(e_i\pm e_j)/\sqrt2, \qquad 0\le i<j<n,
+\end{equation}
+and put $M=RR^{\mathsf T}$. Write $L_n$ for the optimal correlation score when Alice may send one classical bit to Bob (with shared randomness allowed). The pre-existing exact signed-permutation certificates give $L_n$ for $20\le n\le27$; for every $n$, a rigorous upper bound is
+\begin{equation}\label{eq:class-upper}
+ L_n\le U_n:=\frac{\sqrt2}{3}n(n-1)(2n-1).
+\end{equation}
+The normalization here is that the ideal root-direction quantum strategy has score $n(n-1)^2$.
+
+Let $X,Y,Z,I$ be the standard two-by-two Pauli matrices and the identity. Define six Hermitian $8\times8$ operators
+\begin{align}\label{eq:gamma}
+ \Gamma_1&=X\otimes I\otimes I,&\Gamma_2&=Y\otimes I\otimes I,\\
+ \Gamma_3&=Z\otimes X\otimes I,&\Gamma_4&=Z\otimes Y\otimes I,\\
+ \Gamma_5&=Z\otimes Z\otimes X,&\Gamma_6&=Z\otimes Z\otimes Y.
+\end{align}
+They satisfy $\Gamma_a\Gamma_b+\Gamma_b\Gamma_a=2\delta_{ab}I_8$. For arbitrary nonzero integer vectors $z_i\in\mathbb Z^6$, form the vectors
+\begin{equation}
+ a_{ij}^{\pm}=\frac{z_i\pm z_j}{\|z_i\pm z_j\|_2}\in\RR^6.
+\end{equation}
+If the denominator vanishes, use any fixed unit vector, e.g. $e_1$. Alice measures the dichotomic observable $A_{ij}^{\pm}=\sum_{a=1}^6 (a_{ij}^{\pm})_a\Gamma_a$. Bob measures $B_{ij}^{\pm}=(A_{ij}^{\pm})^{\mathsf T}$ on the maximally entangled state $|\Phi_8\rangle=8^{-1/2}\sum_{a=1}^8|a,a\rangle$. Each observable squares to $I_8$ and hence is a binary projective measurement.
+
+\begin{lemma}[Vector certificate for the physical Bell score]\label{lem:vector}
+Let
+\begin{equation}\label{eq:SH}
+ H=\sum_{i=0}^{n-1}\|z_i\|_2^2,\qquad
+ S=\sum_{i<j}\bigl(\|z_i+z_j\|_2+\|z_i-z_j\|_2\bigr).
+\end{equation}
+The above local-dimension-eight strategy achieves $\mathcal B_8(z)\ge S^2/(2H)$.
+\end{lemma}
+\begin{proof}
+For each row $r$ of $R$, let $a_r\in\RR^6$ be the corresponding unit measurement vector, and let $K_i=\sum_rR_{ri}a_r$. On $|\Phi_8\rangle$, the correlation of $A_r$ and $B_s=A_s^{\mathsf T}$ equals $a_r\cdot a_s$, by the Clifford anti-commutation relations. Therefore the score is $\sum_i\|K_i\|^2$. Moreover $\sum_i z_i\cdot K_i=S/\sqrt2$ by the choice of measurement vectors. Cauchy--Schwarz gives $\sum_i\|K_i\|^2\ge (\sum_i z_i\cdot K_i)^2/H=S^2/(2H)$.
+\end{proof}
+
+\section{A uniform visibility statement}
+In this note, visibility $\eta\in[0,1]$ means that \emph{all two-party correlators} are multiplied by the same factor, so that the observed score is $\eta\mathcal B_8(z)$. It is a specified noise model, not a guarantee against arbitrary adversarial experimental errors.
+
+\begin{theorem}[Uniformly robust fixed-dimension construction]\label{thm:noise}
+For each integer $n\ge20$ there exists an explicit configuration $z_0,\ldots,z_{n-1}\in\mathbb Z^6$ such that the above binary projective strategy on a maximally entangled pair of local dimension-eight systems satisfies
+\begin{equation}\label{eq:robust}
+\boxed{\frac{99933}{100000}\,\mathcal B_8(z)>L_n,\qquad\forall n\ge20.}
+\end{equation}
+Thus the construction tolerates uniform correlation attenuation of $0.067\%$ in every dimension $n\ge20$.
+\end{theorem}
+\begin{proof}
+Use $T=10^{10}$ and the integer approximation $h(v)=\lfloor T\sqrt{\sum_a v_a^2}\rfloor$, so $h(v)/T\le\|v\|_2$. Every configuration provides a strict rational lower bound $S_*^2/(2HT^2)$ by replacing the terms in $S$ with $h$.
+
+For $n=20,38,39,40$, the supplementary files \texttt{optimized\_Dn\_k6.json} provide new integer vectors. For $21\le n\le27$, use the seven pre-existing finite certificates. For the remaining $28\le n\le55$, repeat the 28-row seed once and append the first $s=n-28$ rows once more. The integer validator checks
+\begin{equation}\label{eq:finite}
+\begin{cases}
+ 99933\,S_*^2>2(100000)L_nHT^2,&20\le n\le27,\\
+ 3(10^{12})(99933)S_*^2>2(100000)(1414213562374)HT^2\,n(n-1)(2n-1),&28\le n\le55.
+\end{cases}
+\end{equation}
+The second line uses the strict rational inequality $\sqrt2<1414213562374/10^{12}$ and Eq.~\eqref{eq:class-upper}. Every finite check is strictly positive.
+
+For all remaining dimensions write $n=28t+s$, where $t\ge2$ and $0\le s<28$. Repeat seed row $i$ exactly $t+\mathbf1\{i<s\}$ times. Exact counting of equal-row and distinct-row pairs produces a quadratic rational lower bound on $S_*(t)$ with integer coefficients, and $H(t)$ is linear. Consequently, after clearing the upper bound for $\sqrt2$, the difference
+\begin{equation}\label{eq:poly}
+ P_s(t)=3(10^{12})(99933)\,S_*(t)^2-2(100000)(1414213562374)T^2H(t)n(t)(n(t)-1)(2n(t)-1)
+\end{equation}
+is a degree-four integer polynomial. Here $S_*(t)$ denotes the \emph{quadratic counted lower bound}, not a separate exact square-root evaluation at each $t$. The bundled verifier constructs all 28 polynomials and proves that every coefficient of $P_s(2+u)$ is a strictly positive integer. Thus $P_s(t)>0$ for all integers $t\ge2$, completing the infinite certificate. Finally Lemma~\ref{lem:vector} converts the certified vector score into the claimed physical strategy.
+\end{proof}
+
+\section{Numerical construction details and limits}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}rrrl@{}}\toprule
+$n$ & $S^2/(2H)$ from rounded vectors & Threshold for comparison & Role \\ \midrule
+20 & $6989.7388395$ & $L_{20}=6985$ & Uniform worst finite margin \\
+38 & $49989.2027563$ & $U_{38}$ & Replaces weak seed instance \\
+39 & $54103.0000216$ & $U_{39}$ & Replaces weak seed instance \\
+40 & $58436.9386411$ & $U_{40}$ & Replaces weak seed instance \\ \bottomrule
+\end{tabular}
+\caption{For readability, values are printed in decimal. All comparisons in the certificate use only integer arithmetic and rational square-root lower bounds.}
+\end{table}
+
+The optimized vectors were found by nonconvex numerical optimization and then rounded to integer entries. The optimizer is \emph{not} needed to verify any claim: the fixed JSON configurations and the independent integer validator suffice. The proof does not optimize noise tolerance or prove a local-dimension-four impossibility. Separate exploratory seesaw optimization over arbitrary ququart observables and states did not find a violating configuration at $n=13,20,28$; these negative numerical results have no no-go implication. A stronger physical dimension witness would require an independent upper bound on all local-$d=4$ states and observables, not just the Clifford spin-factor subclass.
+
+The rank-seven V6 construction already gives the stronger uniform visibility $399/400=99.75\%$ on the same local Hilbert dimension eight, since seven Clifford generators also fit into three qubits per side. Thus the present theorem is a narrower rank-six construction and should not be presented as an improvement in overall noise tolerance or device size. The present method is a specialized application of elementary Clifford representations, Cauchy--Schwarz, and exact polynomial certificates. It should be compared to prior one-bit communication inequalities before making any novelty claim.\cite{marton2024,sidajaya2024}
+
+\section*{Reproducibility}
+Run \texttt{python3 certificates/verify\_v11.py} for the standalone integer proof. Optional \texttt{python3 certificates/check\_physical\_clifford.py} (NumPy) constructs the explicit 8-dimensional Pauli measurement operators and independently evaluates the Bell score for the four new instances. The ququart numerical search, raw candidate arrays, JSON configurations and log files are included in the archive. No Lean kernel check or external mathematical peer review has yet been carried out.
+
+\begin{thebibliography}{9}
+\bibitem{marton2024} K.~M\'arton et al., ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} \textbf{10}, 79 (2024), \url{https://www.nature.com/articles/s41534-024-00874-1}.
+\bibitem{sidajaya2024} P.~Sidajaya and V.~Scarani, ``Beating one bit of communication with quantum correlations in smaller dimensions,'' \emph{Physical Review A} \textbf{109}, 062408 (2024), \url{https://doi.org/10.1103/PhysRevA.109.062408}.
+\end{thebibliography}
+\end{document}

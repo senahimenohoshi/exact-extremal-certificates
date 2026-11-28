@@ -1,0 +1,175 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,hyperref,xcolor}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Lcl}{L_{\mathrm{1bit}}}
+\title{A Vector-Rank Threshold for Root-System Correlation Bell Inequalities\\
+\large Exact Six-Dimensional Infinite-Family Certificates and a Five-Dimensional Obstruction}
+\author{Research note --- proof and source audit version V7}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider the bipartite correlation Bell matrix formed from the normalized positive roots of type $D_n$, against a one-way one-bit-assisted classical model. We establish a sharp \emph{eventual vector-rank dichotomy}: every real vector strategy of rank at most five fails to exceed the one-bit classical bound for $n\ge762$, whereas rank-six strategies achieve a strict violation for \emph{all} $n\ge20$. The obstruction follows from an explicit five-dimensional distance-energy inequality with optimal constant $48/35$. The existence theorem is supported by eight finite integer witnesses and a $28\times6$ seed whose replicated instances are certified by 28 quartic polynomials with strictly positive integer coefficients. A separate uniform-sphere argument yields a fully analytic, albeit weaker, rank-six threshold $n\ge54$. Under Clifford implementation, rank five is representable with local complex dimension four and rank six with local dimension eight. The five-dimensional obstruction is \emph{not} a general impossibility theorem for arbitrary four-dimensional quantum strategies. All integer certificates are provided as standalone source files.
+\end{abstract}
+
+\section{Model and exact rank reduction}
+For $n\ge4$ let $r_{ij}^{\pm}=(e_i\pm e_j)/\sqrt2$ for $0\le i<j<n$, and let $R$ contain the $m=n(n-1)$ roots as rows. Set $M=RR^T$; then $R^TR=(n-1)I_n$. Let $\Lcl(D_n)$ denote the largest Bell value among Alice-to-Bob one-bit deterministic communication strategies. Shared randomness does not increase its optimum.
+For $k\ge1$, let $\Q_{n,k}$ denote the maximum Bell score from rank-$k$ real unit-vector correlations. Because $M$ is positive semidefinite, a Frobenius duality argument gives
+\begin{equation}\label{eq:rank}
+\Q_{n,k}=
+\max_{b_0,\ldots,b_{n-1}\in\R^k\atop H>0}
+\frac{S(b_0,\ldots,b_{n-1})^2}{2H},\quad
+H=\sum_i\|b_i\|^2,\quad
+S=\sum_{i<j}(\|b_i+b_j\|+\|b_i-b_j\|).
+\end{equation}
+Indeed, first symmetrize Alice and Bob's vector arrays using the positivity of $M$, then dualize the resulting squared Frobenius norm against $B\in\R^{n\times k}$, and optimize each root measurement vector independently.
+
+We use the two previously established classical estimates
+\begin{equation}\label{eq:classical}
+\boxed{
+ n(n-1)\left[1+\frac{2\sqrt2}{3}(n-2)\right]
+ \le \Lcl(D_n)\le\frac{\sqrt2}{3}n(n-1)(2n-1).}
+\end{equation}
+The upper bound follows by the root-zonotope Cauchy inequality. The lower bound comes from four signed-rank permutations obtained by projecting $n$ i.i.d. uniform points of $S^2$ along directions $e_1,e_2,(e_1+e_2)/\sqrt2,(e_1-e_2)/\sqrt2$; the expected feasible score is exactly its displayed value. The previous V4 note provides a full cross-moment calculation and complete classical integer certificates for $20\le n\le27$, reproduced in the present archive.
+
+\section{A sharp five-dimensional distance-energy inequality}
+\begin{lemma}[Second-moment distance-energy bound]\label{lem:distance}
+Let $X,Y$ be independent, identically distributed random vectors in $\R^5$, with $\mathbb E\|X\|^2=1$. Then
+\begin{equation}\label{eq:energy}
+\boxed{\mathbb E\|X-Y\|\le\frac{48}{35}.}
+\end{equation}
+Uniform measure on the unit sphere $S^4$ attains equality.
+\end{lemma}
+\begin{proof}
+Write $\sigma$ for normalized surface measure on $S^4$ and $U(x)=\int\|x-y\|\,d\sigma(y)$. Rotational symmetry makes $U(x)=U(r)$ with $r=\|x\|$. Directly integrating the $S^4$ angular density $\tfrac34(1-t^2)$ yields
+\begin{equation}\label{eq:potential}
+U(r)=\begin{cases}
+1+\frac25r^2-\frac1{35}r^4,&0\le r\le1,\\[2pt]
+r+\frac2{5r}-\frac1{35r^3},&r\ge1.
+\end{cases}
+\end{equation}
+The quadratic polynomial $T(r)=(36+12r^2)/35$ is a global upper support function. Indeed, $T(r)-U(r)=(1-r^2)^2/35$ for $r\le1$, whereas for $r\ge1$,
+\[
+T(r)-U(r)=\frac{(r-1)^2(12r^3-11r^2+2r+1)}{35r^3}\ge0.
+\]
+Here the last cubic is positive for $r\ge1$. If $\mu$ is the law of $X$, its second-moment constraint implies
+$\int U\,d\mu\le (36+12)/35=48/35$.
+The Euclidean distance kernel is conditionally negative definite: for any signed measure $\nu$ of total mass zero and finite first moments,
+$\iint\|x-y\|\,d\nu(x)d\nu(y)\le0$ (a classical consequence of Schoenberg's representation). Apply it to $\nu=\mu-\sigma$ and expand:
+\[
+\iint\|x-y\|\,d\mu(x)d\mu(y)
+\le2\int U\,d\mu-\iint\|x-y\|\,d\sigma(x)d\sigma(y).
+\]
+The last sphere energy equals $U(1)=48/35$. This proves the claim.
+\end{proof}
+
+\begin{theorem}[Universal rank-five obstruction]\label{thm:no-go}
+For every $n\ge4$,
+\begin{equation}\label{eq:rank5upper}
+\boxed{\Q_{n,k}\le\Q_{n,5}\le\frac{1152}{1225}\,n^3\qquad(k\le5).}
+\end{equation}
+Consequently, for every integer $n\ge762$, no rank-five-or-less real vector strategy violates the one-bit classical bound:
+\begin{equation}\label{eq:failed}
+\boxed{\Q_{n,5}<\Lcl(D_n)\quad(n\ge762).}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Fix arbitrary $b_i\in\R^5$ with $H>0$ in Eq.~\eqref{eq:rank} and let $\mu$ assign mass $1/(2n)$ to each $\pm\sqrt{n/H}\,b_i$. Then $\mathbb E_\mu\|X\|^2=1$, and an exact counting identity gives
+\[
+\mathbb E_{X,Y\sim\mu}\|X-Y\|
+=\frac{\sqrt{n/H}}{n^2}\left[S+\sum_i\|b_i\|\right].
+\]
+Lemma~\ref{lem:distance} yields $S\le\frac{48}{35}n^{3/2}\sqrt H$; substitute into Eq.~\eqref{eq:rank} to obtain Eq.~\eqref{eq:rank5upper}. Combining it with the lower bound in Eq.~\eqref{eq:classical} reduces Eq.~\eqref{eq:failed} to positivity of
+\[
+F(n)= (n-1)\left[1+\tfrac{2\sqrt2}{3}(n-2)\right]-\tfrac{1152}{1225}n^2.
+\]
+This is an upward-opening quadratic with $F(762)>0$ and $F'(n)>0$ for all $n\ge762$. Both statements have been checked by strict rational comparisons, using $1414213562373/10^{12}<\sqrt2$; see \texttt{verify\_analytic\_bounds.py}. Hence $F(n)>0$ for all integers $n\ge762$.
+\end{proof}
+
+\section{Rank six is sufficient: analytic proof and stronger certificates}
+For independent uniform $u_i\in S^5\subset\R^6$, the expected distance between two points is
+\[
+ e_6=\mathbb E\|u_i-u_j\|=\frac{4096}{945\pi}.
+\]
+Since $H=n$ and $\mathbb E S=n(n-1)e_6$, there exists a deterministic choice of $u_1,\ldots,u_n$ such that
+\begin{equation}\label{eq:prob}
+\Q_{n,6}\ge\frac{e_6^2}{2}n(n-1)^2.
+\end{equation}
+Using $\pi<355/113$ and a rational upper approximation to $\sqrt2$, comparison of Eq.~\eqref{eq:prob} with the classical upper bound in Eq.~\eqref{eq:classical} proves a strict rank-six violation for every $n\ge54$. This argument is analytic and nonconstructive; the following integer certificates improve its threshold.
+
+\begin{theorem}[Explicit rank-six infinite-family violation]\label{thm:rank6}
+For \emph{every} integer $n\ge20$,
+\begin{equation}
+\boxed{\Q_{n,6}>\Lcl(D_n).}
+\end{equation}
+Consequently, the smallest real-vector rank that can surpass the one-bit classical bound for all sufficiently large $n$ is exactly six.
+\end{theorem}
+\begin{proof}
+For each $n=20,\ldots,27$, the supplied file \texttt{finite\_Dn\_k6.json} provides an explicit integer $n\times6$ matrix $B$. For a squared integer length $\ell=\sum_a z_a^2$, replace $\|z\|$ by the rational lower bound $\lfloor T\sqrt\ell\rfloor/T$, $T=10^{10}$. Writing $S_*$ for the sum of these integer floors and $H$ for the exact integer squared norm, the pure-integer inequality
+\[
+S_*^2-2H T^2\Lcl(D_n)>0
+\]
+proves the eight finite cases. The independently reproduced exact classical values and certified quantum scores are reported in Table~\ref{tab:finite}.
+
+For $n\ge28$, use the single published $28\times6$ integer seed $z_0,\ldots,z_{27}$. For each $n=28t+s$ ($t\ge1,0\le s<28$), repeat seed row $z_i$ exactly $t+\mathbf1(i<s)$ times. Then $H(t)$ is linear and the lower bound $S_*(t)$ is quadratic in $t$ by exact pair counting. As in the supplied \texttt{verify\_rank6.py}, define
+\[
+P_s(t)=3b S_*(t)^2-2aT^2H(t)n(t)(n(t)-1)(2n(t)-1),
+\]
+where $a/b=1414213562374/10^{12}>\sqrt2$. Expanding $P_s(1+u)$ gives five strictly positive integer coefficients for every $s=0,\ldots,27$. Hence $P_s(t)>0$ for all integer $t\ge1$, and $S_*(t)^2/(2H(t)T^2)$ strictly exceeds the continuous one-bit classical upper bound for the entire infinite family.
+\end{proof}
+
+\begin{table}[ht]\centering
+\begin{tabular}{rrrr}\toprule
+$n$&measurements / party&exact $\Lcl(D_n)$&certified rank-six score $>$\\\midrule
+20&380&6985&6988.3867\\
+21&420&8116&8126.4397\\
+22&462&9363&9378.9350\\
+23&506&10732&10756.2237\\
+24&552&12228&12259.7029\\
+25&600&13857&13898.9265\\
+26&650&15625&15675.6648\\
+27&702&17537&17599.6279\\\bottomrule
+\end{tabular}
+\caption{All strict inequalities were verified using rational lower approximations to square roots, with integer numerators. Values are rounded downward for display only.}\label{tab:finite}
+\end{table}
+
+\section{An exact matrix reduction for maximally entangled ququarts}
+The preceding theorems concern real-vector correlations. They lead to a useful, separate reduction for the requested physical $d=4$ case. Let $\mathcal Q^{\mathrm{MES}}_{n,d}$ be the Bell optimum over binary projective measurements on the maximally entangled state $|\Phi_d\rangle$, with local complex dimension $d$. If $H_0,\ldots,H_{n-1}$ range over arbitrary Hermitian $d\times d$ matrices, define the trace-norm pair energy
+\[
+ S_*(H)=\sum_{i<j}\bigl(\|H_i+H_j\|_1+\|H_i-H_j\|_1\bigr),\qquad
+ J(H)=\sum_i\operatorname{tr}(H_i^2).
+\]
+\begin{proposition}[Exact Schatten--1 reduction]\label{prop:matrix}
+For every $d\ge1$ and $n\ge4$,
+\begin{equation}\label{eq:matrix}
+ \boxed{\mathcal Q^{\mathrm{MES}}_{n,d}=\max_{H_i=H_i^\dagger\atop J(H)>0}\frac{S_*(H)^2}{2dJ(H)}.}
+\end{equation}
+\end{proposition}
+\begin{proof}
+With $|\Phi_d\rangle$, a correlator is $\operatorname{tr}(A^T B)/d$; the transpose can be absorbed into Alice's observable set. The Gram matrix $M=RR^T$ is positive semidefinite, so Cauchy--Schwarz and arithmetic--geometric mean show that the optimum over separate Alice and Bob arrays equals the optimum using the same Hermitian involutions $A_r$ on both sides. It equals $\max_A\|R^TA\|_F^2/d$. Dualize the square of this Hilbert--Schmidt norm against $H_i$ under the constraint $J(H)=1$. Maximizing $\operatorname{tr}(A_r K_r)$ over Hermitian involutions gives $\|K_r\|_1$, achieved by the spectral sign of $K_r$. Finally insert $r_{ij}^\pm=(e_i\pm e_j)/\sqrt2$, which contributes the factor $1/2$ in Eq.~\eqref{eq:matrix}.
+\end{proof}
+Equation~\eqref{eq:matrix} is an exact noncommutative $nd^2$-real-variable reformulation of the maximally entangled $d$-dimensional problem. For a five-generator Clifford spin factor $H_i=\sum_{a=1}^5 b_{ia}\Gamma_a$ with $d=4$, it reduces exactly to the rank-five Euclidean expression \eqref{eq:rank}. However, a generic $4\times4$ Hermitian family is not confined to this Clifford subspace. A universal trace-norm energy inequality strong enough to control all the matrices in Eq.~\eqref{eq:matrix} would settle the maximally entangled ququart case; arbitrary partially entangled states require an additional step.
+
+\section{What this does and does not imply for quantum resources}
+The familiar Clifford map realizes rank-$k$ real dot-product correlations using anticommuting Hermitian generators of local complex dimension $2^{\lfloor k/2\rfloor}$. Thus a rank-five strategy can be implemented on a maximally entangled ququart pair ($d=4$ per party), and the rank-six certificates use a maximally entangled pair of local dimension eight. Our result yields a sharp \emph{asymptotic boundary for real vector strategies}, not an absolute $d=4$ versus $d=8$ dimension witness: general ququart observables need not lie in a single five-generator Clifford spin factor, and arbitrary (nonmaximally entangled) ququart strategies are not excluded by Theorem~\ref{thm:no-go}.
+Moreover, Toner and Bacon demonstrated that all projective two-qubit singlet correlations admit exact one-bit classical simulation. Thus rank-three dot-product correlations do not violate the one-bit benchmark at any $n$; this is preexisting physics, not a discovery of the current note.
+
+The new candidate contribution is the root-family application of a continuous distance-energy obstruction, together with constructive six-dimensional infinite certificates. The distance-energy extremum itself is related to classical work on Euclidean Riesz energies, and the Clifford and one-bit simulation principles are established literature. The general ququart quantum optimization $Q_n(d=4)$ remains unresolved by this paper; our independent nonconvex numerical tests did not find a violation, but unsuccessful optimization is \emph{not} an upper bound.
+
+\section*{Reproducibility and scope}
+Run \texttt{python3 verify\_analytic\_bounds.py} and \texttt{python3 verify\_rank6.py} in the supplied directory. These checks require only the Python standard library, all nine JSON integer witnesses, and no numerical optimizer. The five-dimensional energy lemma and rank reduction are deductive arguments, not claims of end-to-end Lean formalization. The separate V4 original classical-bound source and independent validators are included in the larger research archive. External peer review and prior-art audit are still necessary before describing these deductions as peer-reviewed or internationally first.
+
+\begin{thebibliography}{9}
+\bibitem{toner} B. F. Toner and D. Bacon, ``Communication Cost of Simulating Bell Correlations,'' \emph{Phys. Rev. Lett.} \textbf{91}, 187904 (2003). \url{https://doi.org/10.1103/PhysRevLett.91.187904}.
+\bibitem{sidajaya} P. Sidajaya and V. Scarani, ``Beating one bit of communication with quantum correlations in smaller dimensions,'' \emph{Phys. Rev. A} \textbf{109}, 062408 (2024). \url{https://doi.org/10.1103/PhysRevA.109.062408}.
+\bibitem{platonic} ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} (2024), \url{https://www.nature.com/articles/s41534-024-00874-1}.
+\bibitem{energy} D. Bilyk, F. Dai, and R. Matzke, ``The Stolarsky Principle and Energy Optimization on the Sphere,'' survey of Euclidean distance energy and the classical Bj\"orck extremum; see \url{https://www.academia.edu/80550229/The_Stolarsky_Principle_and_Energy_Optimization_on_the_Sphere}.
+\end{thebibliography}
+\end{document}

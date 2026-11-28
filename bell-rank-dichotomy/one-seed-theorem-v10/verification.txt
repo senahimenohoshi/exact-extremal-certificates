@@ -1,0 +1,13 @@
+=== bell-rank-dichotomy/one-seed-theorem-v10/certificates/verify_v10.py ===
+PASS 18 explicit small signed permutations n=20..37.
+PASS one D31 seed, last-block inflation, n=38..61.
+PASS 31 cubic Jensen polynomials; each has 4 positive forward differences.
+PASS integer-degree-3 Newton identity for m=2..8, all residues.
+PROVED: for every n>=20, L_n > U5(n) >= Q_{n,5}.
+Uniform certified margin: L_n-Q_{n,5} >=15/49 (stronger may hold).
+Minimum (over 31 residues) Newton differences: [492612, 2469409, 1987828, 264116]
+
+=== bell-rank-dichotomy/one-seed-theorem-v10/certificates/verify_schmidt.py ===
+PASS diagonal 4x4 fixed-matrix Schmidt optimization: J_opt=100, J_uniform=120
+For fixed H, numerator identical; optimizing Schmidt weights gives 20% quotient gain.
+

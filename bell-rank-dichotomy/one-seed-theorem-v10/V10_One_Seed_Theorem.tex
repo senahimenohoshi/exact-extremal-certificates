@@ -1,0 +1,107 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,hyperref,microtype}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathbb R}
+\title{A Single-Seed, All-Dimensional Certificate for Type-$D_n$ Bell Rank Separation\\\large Jensen Block Inflation and a Convex Schmidt-Weight Subproblem}
+\author{V10 mathematical research note --- independent verification draft}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A previous analysis of the positive-root Gram Bell matrices of type $D_n$ proved that real correlator dimension six is necessary and sufficient to beat the one-way one-bit classical benchmark for every $n\ge20$. Its rank-five impossibility component used 170 individual signed-permutation certificates and a separate asymptotic tail. We replace this finite-to-infinite patchwork with a single signed-permutation seed of length 31, a convex Jensen lower bound and 31 cubic polynomial positivity certificates, supplemented by only 18 small-dimensional witnesses. This proves the explicit, uniform inequality $L_n-\mathcal Q_{n,5}\ge15/49$ for every $n\ge20$. The argument needs no optimization solver and no floating-point arithmetic. As a separate computational observation for the still-open local Hilbert-dimension-four problem, we show that the Schmidt coefficients form a convex subproblem in the full-state Schatten-1 variational formula. These are rank-separation results, not a physical ququart no-go.
+\end{abstract}
+
+\section{Model and the exact finite-rank upper bound}
+Let $R$ list the $n(n-1)$ positive $D_n$ roots
+\[
+ r_{ij}^{\pm}=(e_i\pm e_j)/\sqrt2,\qquad0\le i<j<n,
+\]
+and let $M=RR^{\mathsf T}$ be the correlation Bell matrix. Denote by $L_n$ the largest deterministic score with one bit of Alice-to-Bob classical communication, and by $\mathcal Q_{n,k}$ the maximum unassisted correlation score of real Gram-vector rank $\le k$. The independently derived five-dimensional sphere-distance inequality from V8 implies, for $n\ge9$,
+\begin{equation}\label{eq:U}
+ \mathcal Q_{n,5}\le U_5(n):=\frac{n(48n-35)^2}{2450}.
+\end{equation}
+We will replace the earlier 170-entry lower-bound certificate by a single universal classical construction. For any signed permutation $t$ of $(0,1,\ldots,n-1)$, the valid one-bit response protocol of V4 yields
+\begin{equation}\label{eq:W}
+ W_n(t)=\sum_{0\le a<b<n}\left[\max\{a+b,|t_a+t_b|\}+\max\{b-a,|t_a-t_b|\}\right]\le L_n.
+\end{equation}
+The proof below uses only this explicitly achievable score, not an unverified claim of classical optimality.
+
+\section{Block inflation and a convex lower bound}
+Fix the explicit signed permutation $\tau=(\tau_0,\ldots,\tau_{30})$ in \texttt{certificates/v10\_small\_seeds.json}. Write $n=31m+s$ with $m\ge1$ and $0\le s\le30$. Give source block $i$ size $c_i=m+\mathbf1\{i\ge31-s\}$. In source order, let block $i$ occupy consecutive source ranks beginning at $X_i=\sum_{h<i}c_h$. In increasing order of $|\tau_i|$, let its absolute target ranks begin at $Y_i=\sum_{|\tau_h|<|\tau_i|}c_h$. The inflated permutation $t^{(n)}$ maps the source block $i$ consecutively onto the $c_i$ target ranks from $Y_i$, with fixed sign $\operatorname{sgn}\tau_i$ (taking zero as positive). Since all target absolute rank intervals partition $0,\ldots,n-1$, this is a valid signed permutation for every $m,s$.
+
+Put
+\[
+ f(x,x',y,y')=\max\{x+x',|y+y'|\}+\max\{x'-x,|y-y'|\}, \qquad x<x'.
+\]
+The function is convex in the four variables: each summand is a maximum of three affine functions. For each block write $\bar x_i=X_i+(c_i-1)/2$ and $\bar y_i=\operatorname{sgn}(\tau_i)(Y_i+(c_i-1)/2)$. For pairs from different blocks, Jensen's inequality lower-bounds the sum by $c_ic_j f(\bar x_i,\bar x_j,\bar y_i,\bar y_j)$. Within one block, the contribution is \emph{exactly}
+\begin{equation}\label{eq:within}
+ c_i(c_i-1)\left[\max\{X_i,Y_i\}+\frac{2c_i-1}{3}\right].
+\end{equation}
+Consequently the sum of \eqref{eq:within} and the Jensen between-block terms is a valid lower bound on $W_n(t^{(n)})$. For each residue $s$ we now select a fixed affine branch of every maximum by evaluating at $m=3$. Keeping that branch at arbitrary $m$ \emph{always} gives a lower bound, whether or not it remains the maximizing branch. Denote the resulting expression by $J_s(m)$. All $c_i,X_i,Y_i$ are affine in $m$; therefore $J_s(m)$ is an explicitly specified cubic polynomial with rational coefficients and $2J_s(m)$ is integer-valued.
+
+\begin{lemma}[31 uniform cubic certificates]\label{lem:cubic}
+For every residue $s\in\{0,\ldots,30\}$ and every integer $m\ge2$,
+\begin{equation}\label{eq:positive}
+ C_s(m):=2450J_s(m)-(31m+s)[48(31m+s)-35]^2>0.
+\end{equation}
+More precisely, with $u=m-2\ge0$,
+\begin{equation}\label{eq:newton}
+ C_s(2+u)=\sum_{j=0}^{3}d_{s,j}\binom{u}{j},\qquad d_{s,j}>0.
+\end{equation}
+Across the 31 residues, the minima of the four integer coefficients are, respectively,
+\[
+ \min_s d_{s,0}=492612,\quad \min_s d_{s,1}=2469409,\quad
+ \min_s d_{s,2}=1987828,\quad \min_s d_{s,3}=264116.
+\]
+\end{lemma}
+\begin{proof}
+The coefficients are constructed without floating point arithmetic as the zeroth through third forward differences of $C_s(2),\ldots,C_s(5)$. Their exact values are recorded in a supplementary JSON certificate. The standalone Python verifier reconstructs all 31 affine branch choices, recomputes these four values and their forward differences, and asserts that every displayed coefficient is positive. Since \eqref{eq:positive} is cubic in $m$, the Newton identity \eqref{eq:newton} follows identically; all binomial coefficients on its right are nonnegative integers for integer $u\ge0$. This supplies a finite exact-arithmetic proof covering all infinitely many $m\ge2$. Cross-checks compare the Jensen bound with the original $O(n^2)$ one-bit strategy score at multiple independent dimensions.
+\end{proof}
+
+\begin{theorem}[One-seed infinite classical separation]\label{thm:main}
+For all integers $n\ge20$,
+\begin{equation}\label{eq:main}
+ \boxed{\quad L_n-\mathcal Q_{n,5}\ge\frac{15}{49}>0.\quad}
+\end{equation}
+In particular, in combination with the previously certified six-dimensional constructions,
+\[
+ \mathcal Q_{n,5}<L_n<\mathcal Q_{n,6}\qquad(n\ge20).
+\]
+\end{theorem}
+\begin{proof}
+For $n=20,\ldots,37$, use the 18 explicit signed permutations in the JSON file. For $n=38,\ldots,61$, use the single seed $\tau$ with $m=1$ and $s=n-31$. The verifier directly evaluates \eqref{eq:W}, checks every signed-permutation property, and verifies the strict integer inequality
+\[
+ 2450W_n(t)>n(48n-35)^2.
+\]
+The minimum integer difference across those 42 cases is 750, attained at $n=20$. For $n\ge62$, write $n=31m+s$ with $m\ge2$, then Lemma~\ref{lem:cubic} implies
+\[
+ 2450W_n(t^{(n)})-n(48n-35)^2\ge C_s(m)\ge492612>750.
+\]
+Therefore for every integer $n\ge20$, $L_n\ge W_n(t)\ge U_5(n)+750/2450$. Together with \eqref{eq:U} this proves \eqref{eq:main}. The rank-six existence theorem is inherited from V7; the present note does not claim a new construction for it.
+\end{proof}
+
+\section{A separate useful reduction: Schmidt weights form a convex subproblem}
+The full-state expression from V8 for a pure Schmidt state $|\psi_D\rangle$ with $D=\operatorname{diag}(\sqrt{p_1},\ldots,\sqrt{p_d})$ has denominator $2J(p)$, where for fixed Hermitian matrices $H_i$,
+\[
+ J(p)=\sum_{a,b=1}^{d}\frac{G_{ab}}{\sqrt{p_ap_b}},\qquad G_{ab}=\sum_i |(H_i)_{ab}|^2\ge0,\qquad p_a>0,\quad\sum_a p_a=1.
+\]
+The numerator is independent of $p$. Because $(x,y)\mapsto(xy)^{-1/2}$ is jointly convex on the positive quadrant, $J(p)$ is convex on the probability simplex. Hence \emph{for each fixed matrix tuple} the Schmidt-coefficient optimization is a globally solvable convex subproblem, even though the outer optimization over the $H_i$ remains nonconvex. At an interior stationary point its KKT equations read
+\begin{equation}\label{eq:KKT}
+ J(p)\,p_a^{3/2}=\sum_b G_{ab}/\sqrt{p_b}.
+\end{equation}
+If $G$ is diagonal, its unique optimum (for positive diagonal entries) is $p_a\propto\sqrt{G_{aa}}$, and $\min J=(\sum_a\sqrt{G_{aa}})^2$. The verifier includes a four-dimensional diagonal example in which the optimized denominator is 100 while the uniform-Schmidt denominator is 120. This is a reduction of the search task, \emph{not} a proof that a non-maximally entangled ququart beats the one-bit classical bound or that $Q_n(4)$ is known.
+
+\section{Limitations and manuscript positioning}
+The theorem is about the least \emph{real correlation-vector rank} within this $D_n$ Gram family. It is not a local Hilbert-dimension-four exclusion and does not constitute device-independent dimensional certification. The sphere-distance bound imported from V8 must be checked as an analytic proof, whereas the new arithmetic certificate has been independently executed using Python standard-library integers. The classical root-zonotope response mapping is imported from V4 and should be included in any consolidated journal submission. The use of Jensen, Ehrhart-type block counting and convex matrix scaling draws on established mathematical methods; publication originality would lie in the specific Bell optimization implications after a complete prior-art audit.
+
+\begin{thebibliography}{9}
+\bibitem{marton} M\'arton \emph{et al.}, ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} (2024). \url{https://doi.org/10.1038/s41534-024-00874-1}.
+\bibitem{toner} B.~F. Toner and D.~Bacon, ``Communication Cost of Simulating Bell Correlations,'' \emph{Phys. Rev. Lett.} \textbf{91}, 187904 (2003).
+\bibitem{sidajaya} P.~Sidajaya and V.~Scarani, ``Beating one bit of communication with quantum correlations in smaller dimensions,'' \emph{Phys. Rev. A} \textbf{109}, 062408 (2024).
+\bibitem{bjorck} G. Bj\"orck, ``Distributions of positive mass, which maximize a certain generalized energy integral,'' \emph{Arkiv f\"or Matematik} \textbf{3}, 255--269 (1956).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,27 @@
+=== bell-rank-dichotomy/e7-onebit-simulation-v20/verify_v20_stdlib.py ===
+PASS: signed Weyl stabilizer, 8 valid orbitals + 4 forced-zero orbitals, 3844 matrix entries
+PASS: quantum Gram table lies in the 8-dimensional invariant subspace
+PASS: seven explicit deterministic one-bit protocols, exact positive rational weights
+PROVEN: H-twirl of seven weighted protocols = 62x62 E7 Gram correlation matrix
+PROVEN: global shared output flip gives zero marginals, hence the full ideal binary-output joint distribution
+COROLLARY: no Bell linear functional on these 62x62 root correlations can separate quantum from one-bit classical communication
+COROLLARY: the same holds on ANY common proper subset of the original 63 root measurements
+certificate weights: 46779/530066, 78135/2120264, 1847835/4240528, 308715/2120264, 429379/4240528, 334765/2120264, 36463/1060132
+
+=== bell-rank-dichotomy/e7-onebit-simulation-v20/verify_group_twirl_independent.py ===
+PASS direct enumeration of 23040 signed root-line transformations
+PASS orbit partition independently generated: [32, 480, 32, 480, 480, 480, 480, 480, 30, 480, 360, 30]
+PASS representative 0 0 size 32 value 1
+PASS representative 0 1 size 480 value 1/2
+PASS representative 0 6 size 32 value 1/2
+PASS representative 0 7 size 480 value 0
+PASS representative 0 12 size 480 value -1/2
+PASS representative 0 17 size 480 value 0
+PASS representative 12 0 size 480 value -1/2
+PASS representative 12 2 size 480 value 0
+PASS representative 12 12 size 30 value 1
+PASS representative 12 13 size 480 value 1/2
+PASS representative 12 21 size 360 value 0
+PASS representative 12 61 size 30 value 0
+CERTIFIED: exact 23040-element group average of seven one-bit strategies matches E7 Gram table in all 12 orbital classes.
+

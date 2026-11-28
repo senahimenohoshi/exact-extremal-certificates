@@ -1,0 +1,159 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,hyperref,microtype}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Sone}{\|\cdot\|_1}
+\newcommand{\Qvec}{\mathcal Q}
+\title{Finite-Size Distance-Energy Stability and State-Weighted Trace-Norm Duality\\\large Two Improvements to Root-System Correlation Bell Optimization}
+\author{Research addendum V8 --- independent mathematical audit draft}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two refinements of the preceding type-$D_n$ Gram Bell analysis are given. First, retaining the antipodal diagonal term in a five-dimensional distance-energy estimate yields the finite-size bound $\mathcal Q_{n,5}\le \frac n2(48n/35-1)^2$ for $n\ge9$. Combined with the proved one-bit classical lower bound, this excludes every rank-at-most-five real vector strategy for $n\ge190$, replacing the previous sufficient threshold $n\ge762$. Since explicit rank-six violating strategies were independently certified for all $n\ge20$, the least real vector rank permitting a violation is exactly six for every $n\ge190$. Second, the previously maximally entangled Schatten-1 optimization is extended exactly to arbitrary pure Schmidt states, and hence to arbitrary bipartite states with bounded local Hilbert space dimension, using a weighted Hilbert--Schmidt duality. The latter is a variational equivalence, not an evaluation of the $d=4$ optimum. All finite threshold comparisons and a normalization test are provided in standalone rational arithmetic.
+\end{abstract}
+
+\section{The Bell family and rank-restricted vector value}
+For $n\ge4$, let the $m=n(n-1)$ rows of $R\in\mathbb R^{m\times n}$ be the normalized positive type-$D_n$ roots
+\[
+   r_{ij}^{\pm}=\frac{e_i\pm e_j}{\sqrt2},\qquad 0\le i<j<n,
+\]
+and set $M=RR^{\mathsf T}$. Let $L_n$ be its optimal deterministic one-way one-bit-assisted classical value. Let $\mathcal Q_{n,k}$ be its optimal value over real unit-vector correlations of vector dimension at most $k$. The positive-semidefinite Gram reduction proved in V7 gives
+\begin{equation}\label{eq:reduction}
+ \Qvec_{n,k}=\sup_{b_0,\ldots,b_{n-1}\in\substack{\mathbb R^k\\ H>0}}\frac{S(b)^2}{2H},\quad
+ H=\sum_i\|b_i\|^2,\quad
+ S(b)=\sum_{i<j}\bigl(\|b_i+b_j\|+\|b_i-b_j\|\bigr).
+\end{equation}
+The preceding classical proof supplies the rigorous all-$n$ lower bound
+\begin{equation}\label{eq:classlower}
+L_n\ge n(n-1)\left[1+\frac{2\sqrt2}{3}(n-2)\right].
+\end{equation}
+
+\section{A stability correction to the five-dimensional obstruction}
+\begin{lemma}[Radial stability of five-dimensional distance energy]\label{lem:stability}
+If $X,Y$ are independent copies of a random vector in $\mathbb R^5$ with $\mathbb E\|X\|^2=1$, then
+\begin{equation}\label{eq:stable}
+\boxed{\mathbb E\|X-Y\|\le\frac{48}{35}-\frac4{35}\bigl(1-\mathbb E\|X\|\bigr).}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $\sigma$ be uniform surface probability on $S^4$, $\mu$ be the law of $X$, and $e=\iint\|x-y\|\,d\sigma(x)d\sigma(y)=48/35$. The $\sigma$-potential depends only on $r=\|x\|$ and has the explicitly integrable form
+\[
+U(r)=\int_{S^4}\|x-y\|\,d\sigma(y)=
+\begin{cases}
+1+\frac25r^2-\frac1{35}r^4,&0\le r\le1,\\[2pt]
+r+\frac2{5r}-\frac1{35r^3},&r\ge1.
+\end{cases}
+\]
+Put $T(r)=(36+12r^2)/35$. For $0\le r\le1$,
+\[
+T(r)-U(r)=\frac{(1-r^2)^2}{35}\ge\frac{(r-1)^2}{35};
+\]
+for $r\ge1$,
+\[
+T(r)-U(r)=\frac{(r-1)^2(12r^3-11r^2+2r+1)}{35r^3}\ge\frac{(r-1)^2}{35},
+\]
+since $11r^3-11r^2+2r+1\ge0$. The Euclidean distance kernel is conditionally negative definite. Applying this to the signed measure $\mu-\sigma$, which has zero total mass, gives
+\[
+\iint\|x-y\|\,d\mu(x)d\mu(y)
+\le 2\int U(\|x\|)\,d\mu(x)-e.
+\]
+Because $\int T(\|x\|)d\mu(x)=e$ under the unit second-moment constraint, and $\mathbb E(\|X\|-1)^2=2(1-\mathbb E\|X\|)$, the right-hand side is at most $e-\frac4{35}(1-\mathbb E\|X\|)$. This proves~\eqref{eq:stable}.
+\end{proof}
+
+\begin{theorem}[Improved finite-size rank-five obstruction]\label{thm:obstruct}
+For all integers $n\ge9$,
+\begin{equation}\label{eq:refined}
+\boxed{\mathcal Q_{n,5}\le\frac n2\left(\frac{48n}{35}-1\right)^2.}
+\end{equation}
+Consequently, for all integers $n\ge190$,
+\begin{equation}\label{eq:threshold}
+\boxed{\mathcal Q_{n,k}<L_n\qquad(1\le k\le5).}
+\end{equation}
+Together with the already certified rank-six construction for all $n\ge20$, the minimal vector rank of any strategy violating this one-bit bound equals six for \emph{each} $n\ge190$.
+\end{theorem}
+\begin{proof}
+For arbitrary $b_i\in\mathbb R^5$ with $H>0$, put $x_i=\sqrt{n/H}\,b_i$, and form the antipodally symmetrized empirical measure
+\[
+ \mu=\frac1{2n}\sum_{i=0}^{n-1}(\delta_{x_i}+\delta_{-x_i}).
+\]
+Let $E$ denote its pairwise mean distance and $q=\int\|x\|\,d\mu(x)\le1$. A direct diagonal/off-diagonal count gives the \emph{exact} identity
+\begin{equation}\label{eq:diag}
+\frac{S(b)}{\sqrt{nH}}=nE-q.
+\end{equation}
+By Lemma~\ref{lem:stability}, $E\le e-\frac4{35}(1-q)$, so
+\[
+ \frac{S(b)}{\sqrt{nH}}\le en-\frac{4n}{35}+\left(\frac{4n}{35}-1\right)q.
+\]
+The coefficient of $q$ is nonnegative for $n\ge9$; hence $q\le1$ yields $S(b)\le\sqrt{nH}(en-1)$. Substitution in~\eqref{eq:reduction} proves~\eqref{eq:refined}.
+
+It remains to compare~\eqref{eq:refined} with~\eqref{eq:classlower}. Define $c=2\sqrt2/3$ and
+\begin{align*}
+F(n)&=(n-1)[1+c(n-2)]-\frac12(en-1)^2\\
+&=\left(c-\frac{e^2}{2}\right)n^2+(1-3c+e)n+2c-\frac32.
+\end{align*}
+The exact rational verifier accompanying this note checks $F(190)>0$, $F'(190)>0$, and $c-e^2/2>0$ using a strict rational lower approximation to $\sqrt2$. Since $F$ is an upward-opening quadratic, $F(n)>0$ for every real $n\ge190$, and multiplying by $n$ proves~\eqref{eq:threshold}. The same comparison is negative at $n=189$; this does not imply that five-dimensional violation exists there.
+\end{proof}
+
+\section{Exact trace-norm reduction for arbitrary Schmidt states}
+The preceding rank restriction is a statement about \emph{Euclidean vector rank}. Its application to arbitrary local quantum Hilbert dimension $d$ requires a different optimization. We give an exact state-weighted version of the maximally entangled matrix expression in V7.
+
+\begin{proposition}[Fixed-state state-weighted Schatten-1 duality]\label{prop:state}
+Let $D=\operatorname{diag}(\lambda_1,\ldots,\lambda_d)$ with every $\lambda_a>0$ and $\sum_a\lambda_a^2=1$. Let
+$|\psi_D\rangle=\sum_a\lambda_a|a,a\rangle$.
+The exact Bell optimum $Q_n(D)$ on this fixed pure state over arbitrary binary projective local measurements is
+\begin{equation}\label{eq:weighted}
+\boxed{
+Q_n(D)=\sup_{\substack{H_i=H_i^\dagger\\ H\ne0}}
+\frac{\left[\sum_{i<j}\left(\|H_i+H_j\|_1+\|H_i-H_j\|_1\right)\right]^2}
+{2\sum_{i=0}^{n-1}\tr(D^{-1}H_iD^{-1}H_i)}.}
+\end{equation}
+Moreover, allowing $D$ to vary over positive Schmidt coefficient vectors (including rank-deficient limits) gives the optimum $Q_n(d)$ among \emph{all} bipartite states and binary measurements of local dimension at most $d$:
+\begin{equation}\label{eq:allstates}
+\boxed{Q_n(d)=\sup_{\lambda_a>0,\ \sum\lambda_a^2=1}\ \sup_{H_i=H_i^\dagger,\ H\ne0}
+\frac{S_1(H)^2}{2\sum_i\tr(D^{-1}H_iD^{-1}H_i)},}
+\end{equation}
+where $S_1(H)=\sum_{i<j}(\|H_i+H_j\|_1+\|H_i-H_j\|_1)$.
+\end{proposition}
+\begin{proof}
+For the Schmidt state, $\langle\psi_D|A\otimes B|\psi_D\rangle=\tr(D A^{\mathsf T}D B)$. Since transposition preserves the set of Hermitian involutions, replace Alice's array by its transpose without restricting the feasible set. The resulting bilinear form
+\[
+\langle A,B\rangle_D=\tr(DADB)
+\]
+is a symmetric real positive inner product on Hermitian matrices. For the positive semidefinite Bell matrix $M=RR^{\mathsf T}$, write $K_i(A)=\sum_rR_{ri}A_r$. Cauchy--Schwarz shows
+\[
+\sup_{A,B}\sum_i\tr(DK_i(A)D K_i(B))
+=\sup_A\sum_i\tr(DK_i(A)D K_i(A)),
+\]
+because equality of the upper bound is achieved by taking Alice's and Bob's arrays equal.
+
+The dual norm of $\sum_i\tr(DK_iD K_i)$ under the trace pairing is the weighted quadratic form $\sum_i\tr(D^{-1}H_iD^{-1}H_i)$. Thus
+\[
+\sum_i\tr(DK_iD K_i)=\sup_{H\ne0}\frac{[\sum_i\tr(K_iH_i)]^2}{\sum_i\tr(D^{-1}H_iD^{-1}H_i)}.
+\]
+Interchanging the two independent suprema and maximizing over each $A_r$ yields the trace norm $\|\sum_i R_{ri}H_i\|_1$ (spectral sign is a feasible Hermitian involution). For the two roots $r_{ij}^\pm$, the support-function sum is exactly $S_1(H)/\sqrt2$, proving~\eqref{eq:weighted}.
+
+At fixed measurements the Bell score is affine in the bipartite density operator, so some pure state attains the unrestricted quantum maximum. Any pure state admits a Schmidt decomposition, and the local bases are absorbed into the measurements. Full-rank Schmidt vectors are dense among all Schmidt vectors, hence their supremum recovers the rank-deficient boundary as well. This proves~\eqref{eq:allstates}.
+\end{proof}
+
+\begin{equation*}
+\boxed{D=I_d/\sqrt d\implies Q_n(D)=\sup_H\frac{S_1(H)^2}{2d\sum_i\tr(H_i^2)},}
+\end{equation*}
+which recovers the V7 maximally entangled formula without an extra factor of $d$ or $2$.
+
+\section{Scope, verification and next mathematical problem}
+The first theorem is an unconditional rank-five vector impossibility for each $n\ge190$; it is \emph{not} a general impossibility theorem for quantum devices of local Hilbert dimension four. The second proposition is an exact, finite-dimensional noncommutative reformulation for \emph{arbitrary states}; it does not solve the resulting nonconvex optimization for $d=4$. Its derivation uses established Hilbert-space duality and the trace-norm support function and should be credited as a specialized reformulation rather than a new general principle of functional analysis.
+
+Run \texttt{python3 verify\_v8.py} in the accompanying archive to check the square-root comparisons and a nonmaximally entangled $d=2$ normalization example using rational arithmetic. The source proof of the infinite rank-six construction is in \texttt{V7\_rank\_threshold\_note.tex}; its integer validator is also included. A global no-go for $Q_n(d=4)$ would require an upper bound for the weighted trace-norm expression~\eqref{eq:allstates} that holds for all Schmidt spectra and all Hermitian matrix configurations, not merely for Clifford spin factors.
+
+\begin{thebibliography}{9}
+\bibitem{toner} B. F. Toner and D. Bacon, ``Communication Cost of Simulating Bell Correlations,'' \emph{Phys. Rev. Lett.} \textbf{91}, 187904 (2003). \url{https://doi.org/10.1103/PhysRevLett.91.187904}.
+\bibitem{original} ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} \textbf{10}, 79 (2024). \url{https://www.nature.com/articles/s41534-024-00874-1}.
+\bibitem{dimension} M. Navascu\'es, G. de la Torre, and T. V\'ertesi, ``Characterization of Quantum Correlations with Local Dimension Constraints and Its Device-Independent Applications,'' \emph{Phys. Rev. X} \textbf{4}, 011011 (2014). \url{https://doi.org/10.1103/PhysRevX.4.011011}.
+\bibitem{energy} G. Bj\"orck, ``Distributions of positive mass, which maximize a certain generalized energy integral,'' \emph{Arkiv f\"or Matematik} \textbf{3}, 255--269 (1956). See also modern surveys on Euclidean distance energy.
+\end{thebibliography}
+\end{document}

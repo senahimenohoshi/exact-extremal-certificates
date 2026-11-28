@@ -1,0 +1,6 @@
+=== bell-rank-dichotomy/classical-window-witnesses-v9/certificates/verify_v9.py ===
+PASS n=20..189: 170 independently checked deterministic one-bit strategies
+PASS smallest excess over 5D global bound: n=20, excess = 15/49 = 0.306122449
+For n>=190 apply the analytic V8 5D bound versus the spherical classical construction.
+For existence of rank-six violation use the V7 rank-six certificate in this directory.
+

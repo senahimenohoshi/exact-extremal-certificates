@@ -1,0 +1,350 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,hyperref,xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathrm F}
+\title{Fixed Local Dimension versus One Bit of Communication:\\[2pt]
+Eight-Dimensional Quantum Strategies for an Infinite Type-$D$ Bell Family}
+\author{Research note -- proof-and-certificate draft}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the standard type-$D_n$ Gram correlation Bell matrix, the one-bit-assisted
+classical bound is known exactly in numerous finite dimensions and has a
+simple Cauchy bound for every $n$. We study a different resource question:
+can quantum strategies of fixed local Hilbert dimension beat one bit of
+classical communication as the number of root directions grows? We establish
+an exact low-rank reduction of positive-semidefinite Gram Bell optimization to
+a sum-of-Euclidean-norms problem. An explicit $13\times7$ integer matrix gives
+a certified quantum score $>1837.6864$ against the exact one-bit bound $1837$
+for $D_{13}$, realizable with a maximally entangled $8\times8$ state. More
+substantially, a single $20\times7$ integer matrix generates a family of
+strategies for \emph{every} $n\ge20$ and proves a violation even after
+uniform attenuation to $399/400=99.75\%$ visibility. The infinite-family
+assertion reduces to checking five positive integer polynomial coefficients
+for each of twenty residues. Together with eight consecutive finite
+witnesses, this gives an eight-dimensional separation for every $n\ge13$. The finite and infinite certificates use the
+Python standard library and no floating-point arithmetic. These results
+concern achievable quantum scores, not the optimal values under a local
+dimension constraint or a minimal-dimension theorem. Literature priority
+and external mathematical review remain outstanding.
+\end{abstract}
+
+\section{Gram Bell scenario and the resource question}
+Fix $n\ge4$ and the $m=n(n-1)$ normalized positive roots of type $D_n$,
+\begin{equation}
+ r_{ij}^{\pm}=\frac{e_i\pm e_j}{\sqrt2},\qquad 0\le i<j<n.
+\end{equation}
+Let $R\in\R^{m\times n}$ contain these roots as rows and take the
+correlation Bell matrix $M=RR^T$. Then
+\begin{equation}
+ R^TR=(n-1)I_n,\qquad Q_n^{\mathrm{unbounded}}=n(n-1)^2.
+\end{equation}
+The one-bit-assisted classical optimum $L_n$ in the Alice-to-Bob communication
+model satisfies
+\begin{equation}\label{eq:classical}
+ L_n\le 2\sqrt2 N_n=\frac{\sqrt2}{3}n(n-1)(2n-1),\qquad
+ N_n=\frac{n(n-1)(2n-1)}6.
+\end{equation}
+The root-zonotope/lattice arithmetic of the preceding study proves
+$L_n$ exactly for every $13\le n\le20$,
+with finite signed-permutation witnesses independently checked in
+\texttt{verify\_dn.py} and \texttt{verify\_dn\_v4.py}.
+For example, at $n=13$ the lattice-defect inequality with $(a,b)=(5,7)$
+gives $L_{13}\le\lfloor(99\cdot650-25)/35\rfloor=1837$; a matching
+signed-permutation strategy attains it.
+
+For an integer $k\ge1$ define the \emph{rank-$k$ vector value}
+\begin{equation}\label{eq:qk}
+ \mathcal Q_{n,k}:=\max_{\substack{u_r,v_r\in\R^k\\\|u_r\|=\|v_r\|=1}}
+ \sum_{r,r'}M_{rr'}\,u_r\cdot v_{r'}.
+\end{equation}
+The Clifford construction represents all rank-$k$ real vector correlations
+on a maximally entangled state of local complex dimension
+$2^{\lfloor k/2\rfloor}$. In particular $k=7$ requires only $d=8$.
+This does \emph{not} imply every eight-dimensional quantum correlation has
+rank at most seven; it provides an explicit physically realizable subclass.
+
+\section{Exact rank reduction and an integer-friendly lower bound}
+\begin{lemma}[Positive-semidefinite Gram rank reduction]\label{lem:dual}
+For any real $m\times n$ matrix $R$ with row vectors $r_1,\dots,r_m$,
+and $M=RR^T$,
+\begin{align}
+\max_{u_r,v_r\in S^{k-1}}\sum_{r,r'}M_{rr'}u_r\cdot v_{r'}
+&=\max_{u_r\in S^{k-1}}\Big\|\sum_r r_r u_r^T\Big\|_\F^2\label{eq:psd}\\
+&=\max_{\substack{B\in\R^{n\times k}\\\|B\|_\F=1}}
+ \left(\sum_r\|B^Tr_r\|\right)^2.\label{eq:dual}
+\end{align}
+In particular, every nonzero $B\in\R^{n\times k}$ gives an achievable
+rank-$k$ quantum score at least
+\begin{equation}\label{eq:lower}
+ \frac{\left(\sum_r\|B^Tr_r\|\right)^2}{\|B\|_\F^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+With rows of $U,V$ denoted $u_r,v_r$, the Bell objective is
+$\langle R^TU,R^TV\rangle_\F$. The Cauchy and arithmetic-geometric mean
+inequalities bound it by
+$\tfrac12(\|R^TU\|_\F^2+\|R^TV\|_\F^2)$, while $U=V$
+is admissible, proving the first equality. For the second,
+$\|R^TU\|_\F=\max_{\|B\|_\F=1}\langle B,R^TU\rangle_\F$.
+Exchange two maxima over compact sets; for fixed $B$, maximize each
+$\langle B^Tr_r,u_r\rangle$ independently to obtain $\|B^Tr_r\|$.
+This proves both equalities and the asserted achievable lower bound.
+\end{proof}
+
+For type $D_n$, denote the rows of $B$ by $b_0,\dots,b_{n-1}\in\R^k$.
+Lemma~\ref{lem:dual} becomes the exact $nk$-variable representation
+\begin{equation}\label{eq:Ddual}
+ \mathcal Q_{n,k}=\max_{\sum_i\|b_i\|^2=1}\frac12
+ \left[\sum_{i<j}
+ (\|b_i+b_j\|+\|b_i-b_j\|)\right]^2.
+\end{equation}
+For any integer (or rational) rows $b_i$, set
+\begin{equation}\label{eq:SH}
+ S(B)=\sum_{i<j}(\|b_i+b_j\|+\|b_i-b_j\|),\qquad
+ H(B)=\sum_i\|b_i\|^2.
+\end{equation}
+It follows immediately that
+\begin{equation}\label{eq:cert}
+ \mathcal Q_{n,k}\ge\frac{S(B)^2}{2H(B)}.
+\end{equation}
+This is also the basis of an efficient search: the original $n(n-1)$
+unit vectors can be represented through only $n$ rows of length $k$.
+The variational identity is standard finite-dimensional duality; its
+specific type-$D$ resource consequence is the focus here.
+
+\section{Explicit eight-dimensional finite examples}
+\begin{theorem}[Certified $D_{13}$ quantum-over-one-bit separation]
+For the standard Gram matrix $M$ of $D_{13}$, there is a maximally
+entangled state of local dimension $8$ and $156$ binary observables per side
+with Bell score
+\[
+ \mathcal B_{13}^{(8)}>1837.6864>1837=L_{13}.
+\]
+The same certification method produces the additional witnesses
+in Table~\ref{tab:finite}.
+\end{theorem}
+\begin{table}[ht]\centering
+\begin{tabular}{rrrrr}\toprule
+$n$&settings/party&one-bit $L_n$&certified $d=8$ score $>$&score margin $>$\\\midrule
+13&156&1837&1837.6864&0.6864\\
+14&182&2315&2319.2462&4.2462\\
+15&210&2870&2878.1833&8.1833\\
+16&240&3506&3520.4354&14.4354\\
+17&272&4230&4251.6117&21.6117\\
+18&306&5047&5077.7090&30.7090\\
+19&342&5964&6004.2220&40.2220\\
+20&380&6985&7037.1673&52.1673\\\bottomrule
+\end{tabular}
+\caption{Each score is a rigorously certified \emph{lower} bound, and
+never described as the exact dimension-eight optimum. These finite witnesses cover every $13\le n\le20$.}
+\label{tab:finite}
+\end{table}
+\begin{proof}
+The accompanying JSON files contain eight independent integer matrices
+$B\in\Z^{n\times7}$. For each positive or negative root $r$,
+set $u_r=B^Tr/\|B^Tr\|$ and take the same vector on Bob's side.
+These unit vectors are implemented by seven anticommuting $8\times8$
+Hermitian Clifford generators $\Gamma_j$, with observables
+$A_r=\sum_j(u_r)_j\Gamma_j^T$ and
+$B_r=\sum_j(u_r)_j\Gamma_j$ on $|\Phi_8\rangle$.
+The program \path{verify_fixed_dim.py} computes the actual
+score $\|R^TU\|_\F^2$ with a certified rational lower bound:
+for a nonzero integer vector $z$, it replaces $1/\|z\|$ with
+$q/T$ for $q=\lfloor T/\|z\|\rfloor$, $T=10^{18}$.
+The induced Frobenius error is bounded by
+$\sqrt{(n-1)m}\,B_{\max}/T$, where
+$B_{\max}>\max\|b_i\pm b_j\|$ is an explicitly computed integer.
+Consequently, writing $\widetilde V$ for the approximate unit-row array,
+\[
+ \|R^TU\|_\F^2\ge\|R^T\widetilde V\|_\F^2
+ -\frac{2n(n-1)^2B_{\max}}{T}.
+\]
+The strict inequalities in the table are checked using \emph{integers
+only}; the source matrices and complete verification script are supplied.
+\end{proof}
+
+\section{A single finite seed certifies \texorpdfstring{$d=8$}{d=8} for all \texorpdfstring{$n\ge20$}{n>=20}}
+\begin{theorem}[Fixed local dimension for all $n\ge13$]\label{thm:infinite}
+For every integer $n\ge13$, the standard type-$D_n$ Gram Bell
+correlation has a local-dimension-eight quantum strategy exceeding the
+one-bit-assisted classical optimum. Moreover, for every $n\ge20$, a maximally entangled bipartite state of
+local dimension eight admits binary projective measurements satisfying
+\begin{equation}\label{eq:infinite}
+ \boxed{\frac{399}{400}\,\mathcal B^{(8)}_n>L_n,}
+\end{equation}
+where $L_n$ is the optimal one-bit-assisted classical value for the
+standard $D_n$ Gram Bell inequality. The same fixed list of twenty
+seven-dimensional vectors generates every $n$ in the theorem.
+\end{theorem}
+\begin{proof}
+Let $z_0,\ldots,z_{19}\in\Z^7$ be the rows of the explicit matrix
+\texttt{witness\_D20\_d8.json}. Write $n=20t+s$ with integers $t\ge1$
+and $0\le s<20$. Form $B_n$ by repeating $z_i$ exactly
+$t+h_i$ times, where $h_i=\boldsymbol 1(i<s)$.
+The two quantities in Eq.~\eqref{eq:SH} then satisfy
+\[
+ H(B_n)=H_0t+H_s,\quad H_0=\sum_i\|z_i\|^2,\quad
+ H_s=\sum_i h_i\|z_i\|^2.
+\]
+Let $T=10^{10}$, and define the following integer square-root lower
+approximations:
+\[
+ e_i=\lfloor T\|z_i\|\rfloor,\quad
+ f_{ij}=\lfloor T\|z_i+z_j\|\rfloor+
+ \lfloor T\|z_i-z_j\|\rfloor.
+\]
+Set
+\begin{align*}
+ A&=\sum_{i<j}f_{ij}+\sum_i e_i,\\
+ B_s&=\sum_{i<j}(h_i+h_j)f_{ij}
+        +\sum_i(2h_i-1)e_i,\\
+ C_s&=\sum_{i<j}h_i h_j f_{ij}.
+\end{align*}
+The exact combinatorics of replicated pairs give
+\begin{equation}\label{eq:Sq}
+ S(B_n)\ge\frac{At^2+B_st+C_s}{T},
+\end{equation}
+with the right side strictly positive for $t\ge1$.
+We use the strict rational upper bound
+$\sqrt2< a/b$ with $a=1414213563$, $b=10^9$,
+verified by $a^2>2b^2$.
+By Eqs.~\eqref{eq:classical}, \eqref{eq:cert}, and~\eqref{eq:Sq},
+it suffices to prove, with $\eta=v/w=399/400$,
+\begin{align}\label{eq:P}
+P_{s,v,w}(t):={}&3bv(At^2+B_st+C_s)^2\notag\\
+&-2awT^2(H_0t+H_s)(20t+s)\notag\\
+&\qquad\times(20t+s-1)(40t+2s-1)>0.
+\end{align}
+For every fixed $s\in\{0,\ldots,19\}$ this is an \emph{integer
+quartic polynomial} in $t$. The file
+\path{verify_infinite_d8.py} calculates it from the published
+$20\times7$ integer matrix and expands $P_{s,399,400}(1+u)$.
+All five coefficients, for powers $u^0$ through $u^4$, are strictly
+positive in each of the twenty cases. Therefore $P_{s,399,400}(t)>0$
+for every integer $t\ge1$. This proves Eq.~\eqref{eq:infinite} for all $n\ge20$.
+For $13\le n\le19$, the strictly positive separations in
+Table~\ref{tab:finite}, checked in integer arithmetic, complete the
+claim for all $n\ge13$.
+The program also verifies the easier noiseless case $v=w=1$.
+No floating-point operations, random seeds, optimization software or
+unverified numerical minimizers enter this infinite-family certificate.
+\end{proof}
+
+\section{Independent Gaussian-projection construction}
+A separate probabilistic derivation leads to a weaker infinite-family
+threshold but supplies a useful analytic explanation for why fixed rank
+can eventually beat the communication bound. Let
+$G\in\R^{7\times n}$ have independent standard normal entries and set
+$u_r=Gr/\|Gr\|\in S^6$. For two normalized roots with inner product
+$\rho$, the expectation $\mathbb E(u_r\cdot u_{r'})$ equals the
+normalized correlated-Gaussian cosine moment
+\begin{equation}\label{eq:g}
+ g_7(\rho)=\frac{2\rho}{7}
+ \left[\frac{\Gamma(4)}{\Gamma(7/2)}\right]^2
+ {}_2F_1\!\left(\frac12,\frac12;\frac92;\rho^2\right).
+\end{equation}
+This classical hypergeometric moment belongs to the theory of
+spherical random projection, not to the new mathematical ingredients.
+Because the only nonzero off-diagonal $D_n$ Gram entries are $\pm1/2$,
+counting the $4(n-2)$ neighbors of each root yields
+\begin{equation}\label{eq:expected}
+ \mathbb E\mathcal B^{(8)}_n
+ =n(n-1)[1+2(n-2)g_7(1/2)].
+\end{equation}
+The positive hypergeometric series, truncated after degree four, and
+$\pi<355/113$ give the exact lower bound
+\[
+ g_7(1/2)>\frac{690764819}{1462032000}>0.4724690.
+\]
+Substitution in Eq.~\eqref{eq:expected}, together with the rational
+upper bound on $\sqrt2$, proves that the expectation exceeds the
+right side of Eq.~\eqref{eq:classical} for \emph{all} $n\ge197$.
+Thus some rank-seven projection beats one bit for every such dimension;
+\path{verify_gaussian_projection.py} checks the rational inequalities.
+The explicit twenty-vector construction in Theorem~\ref{thm:infinite}
+is substantially stronger, covering all $n\ge20$ and nonzero uniform
+noise, with a finite deterministic certificate.
+
+\section{Physical meaning, limitations, and literature boundary}
+The exact maximizing root correlation has rank $n$ and its extreme
+Clifford representation requires local dimension growing as
+$2^{\lfloor n/2\rfloor}$, according to established quantum-correlation
+theory. Theorem~\ref{thm:infinite} instead concerns a strictly
+\emph{suboptimal} score that already exceeds the one-bit classical
+threshold. There is no contradiction: \emph{exact saturation} and
+\emph{resource separation} impose different requirements.
+
+Toner--Bacon one-bit simulation of correlations from a maximally
+entangled two-qubit state is a relevant pre-existing limitation. Its
+extension to arbitrary partially entangled two-qubit projective
+statistics is a separate question and is not asserted here.
+Our result should not be described as the smallest possible local
+dimension or the first quantum-over-one-bit inequality: earlier
+examples use different matrices, outcome alphabets and settings. In
+particular, Sidajaya and Scarani (2024) demonstrated a one-bit separation
+using only five input settings, so our construction makes no claim to
+experimental setting-count efficiency~\cite{sidajaya}.
+Nor does it establish practical experiment feasibility.
+For instance, at $n=13$ the certified margin is less than $0.7$ on a
+classical bound $1837$ and the indicated strategy needs above $99.96\%$
+uniform visibility; the $n=20$ witness offers a larger $52.16$ margin
+but requires $380$ binary settings per party.
+
+The finite-order Grothendieck literature and random-projection
+moment theory supply much of the general machinery. The specific
+novelty candidate is the explicit fixed-$d=8$ and all-$n\ge13$
+construction \emph{against the one-bit communication optimum} for the
+type-$D_n$ Gram family, with a complete integer proof certificate.
+A comprehensive independent priority search, checks of the physical
+communication model, and specialist referee review remain necessary
+before journal submission.
+
+\section*{How to verify}
+Run the standard-library certificate programs alongside the eight JSON witnesses:
+\begin{quote}\small
+\path{verify_fixed_dim.py},\quad
+\path{verify_infinite_d8.py},\quad and\\
+\path{verify_gaussian_projection.py}.
+\end{quote}
+All three programs use the Python standard library only.
+The resulting checks reproduce finite scores, the twenty remainder
+classes (with and without uniform visibility loss), and the separate
+Gaussian-projection rational bound. The underlying twenty integer
+vectors are given verbatim in the included JSON file and can be
+independently transcribed into another proof assistant.
+
+\begin{thebibliography}{9}
+\bibitem{marton} I. M\'arton, E. Bene, P. Divi\'anszky, and T. V\'ertesi,
+``Beating one bit of communication with and without quantum pseudo-telepathy,''
+\textit{npj Quantum Information} (2024); original article for the
+Fishburn--Reeds $D_{10}$ and $E_7$ cases.
+\bibitem{sidajaya} P. Sidajaya and V. Scarani,
+``Beating one bit of communication with quantum correlations in smaller dimensions,
+\textit{Phys. Rev. A} \textbf{109}, 062408 (2024).
+\bibitem{toner} B. F. Toner and D. Bacon,
+``Communication Cost of Simulating Bell Correlations,''
+\textit{Phys. Rev. Lett.} \textbf{91}, 187904 (2003).
+\bibitem{cliff} A. Prakash and A. Varvitsiotis,
+``Correlation matrices, Clifford algebras, and completely positive
+semidefinite rank,'' arXiv:1702.06305 (2017).
+\bibitem{grot} S. Designolle, T. V\'ertesi, and S. Pokutta,
+``Better bounds on finite-order Grothendieck constants with
+applications to Bell nonlocality,'' \textit{Phys. Rev. A} \textbf{113},
+022401 (2026).
+\bibitem{sph} S. Kang and H.-S. Oh,
+``Spherical random projection,'' \textit{J. R. Stat. Soc. B}
+\textbf{86}, 1364--1382 (2024).
+\bibitem{q2018} D. Ostrev and T. Vidick,
+``Entanglement of approximate quantum strategies in XOR games,''
+\textit{Quantum Information \& Computation} \textbf{18}, 617--631 (2018).
+\end{thebibliography}
+\end{document}

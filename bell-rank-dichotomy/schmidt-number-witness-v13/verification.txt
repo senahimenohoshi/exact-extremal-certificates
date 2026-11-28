@@ -1,0 +1,45 @@
+=== bell-rank-dichotomy/schmidt-number-witness-v13/verify_fr10_qutrit.py ===
+PASS interval 1: v in [0,1/100], correction >= 12/65, which exceeds 1/8
+PASS interval 2: v in [1/100,1/50], correction >= 116121/806050, which exceeds 1/8
+PASS interval 3: v in [1/50,3/100], correction >= 126137/965925, which exceeds 1/8
+PASS interval 4: v in [3/100,1/25], correction >= 23549/184150, which exceeds 1/8
+PASS interval 5: v in [1/25,1/20], correction >= 202073/1549350, which exceeds 1/8
+PASS interval 6: v in [1/20,1/16], correction >= 92981/695435, which exceeds 1/8
+PASS all v: S(b)/sqrt(H) <= sqrt(1620)-1/8 < sqrt(1610)
+PROVED: real vector rank <=5 has D10 Bell value strictly less than 805
+PASS L_1bit(D10)=805: signed-permutation witness + rational grid upper certificate
+Numerical reporting only: rank-five upper <= 804.9766595506255
+Q(D10)=810 and visibility threshold is 805/810= 0.9938271604938271
+
+=== bell-rank-dichotomy/schmidt-number-witness-v13/verify_d11_qutrit.py ===
+D11 verifier PASS
+Interval count 29 max width 0.45454545454545453
+Smallest certified correction 0.270587598042121 > 27/100
+Upper one-bit lattice certificates, first 5: [(5, 7), (7, 10), (8, 11), (9, 13), (10, 14)]
+Theorem: Q_D11(Schmidt <= 3) <= (sqrt(2200) - 27/100)^2/2 < 1088 = L_1bit(D11)
+Certificate saved bell-rank-dichotomy/schmidt-number-witness-v13/D11_INTERVAL_CERTIFICATE.json (JSON-identical to the shipped file)
+
+=== bell-rank-dichotomy/schmidt-number-witness-v13/verify_v13.py ===
+PASS 18 explicit small signed permutations n=20..37.
+PASS one D31 seed, last-block inflation, n=38..61.
+PASS 31 cubic Jensen polynomials; each has 4 positive forward differences.
+PASS integer-degree-3 Newton identity for m=2..8, all residues.
+PROVED: for every n>=20, L_n > U5(n) >= Q_{n,5}.
+Uniform certified margin: L_n-Q_{n,5} >=15/49 (stronger may hold).
+Minimum (over 31 residues) Newton differences: [492612, 2469409, 1987828, 264116]
+D20: classical witness=6985, rank5 upper=6984.693878, margin>=0.306122
+D21: classical witness=8116, rank5 upper=8114.820000, margin>=1.180000
+D28: classical witness=19598, rank5 upper=19582.640000, margin>=15.360000
+D31: classical witness=26740, rank5 upper=26713.256735, margin>=26.743265
+D32: classical witness=29459, rank5 upper=29426.951837, margin>=32.048163
+D38: classical witness=49642, rank5 upper=49640.733878, margin>=1.266122
+D61: classical witness=208700, rank5 upper=208382.199592, margin>=317.800408
+D62: classical witness=219246, rank5 upper=218884.825306, margin>=361.174694
+D100: classical witness=928228, rank5 upper=926743.877551, margin>=1484.122449
+D190: classical witness=6413609, rank5 upper=6400846.020408, margin>=12762.979592
+D500: classical witness=117462867, rank5 upper=117208413.265306, margin>=254453.734694
+PASS exact Schmidt commutator-defect identity
+PASS Hermitian-Householder rank (2d-1) geometry
+PASS Pauli 3-vector Gram construction
+PASS representative D_n margins, together with separate infinite V10 certificate
+

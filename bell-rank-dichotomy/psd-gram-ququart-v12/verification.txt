@@ -1,0 +1,17 @@
+=== bell-rank-dichotomy/psd-gram-ququart-v12/verify_psd_chsh_lift.py ===
+odd dimension 3 max MES 11.10456949966 full optimal 11.65685424949 strict gap 0.5522847498308
+odd dimension 5 max MES 11.32548339959 full optimal 11.65685424949 strict gap 0.3313708498985
+odd dimension 7 max MES 11.42016078528 full optimal 11.65685424949 strict gap 0.2366934642132
+odd dimension 9 max MES 11.47275933288 full optimal 11.65685424949 strict gap 0.1840949166103
+PASS: integer Gram rank 2, spectrum {0,0,3,3}, optimum 4*sqrt(2) + 6
+Note: Jordan-lemma MES upper-bound is an analytic proof, not inferred from this code.
+
+=== bell-rank-dichotomy/psd-gram-ququart-v12/verify_clifford5.py ===
+PASS 5 Clifford generators and 4D maximally entangled correlator construction
+
+=== bell-rank-dichotomy/psd-gram-ququart-v12/verify_positive_map.py ===
+PASS D20 Hermitian 16x16 CP superoperator; top eigen 6913.468903348409
+PASS fixed-strategy state optimum = MES score 6913.4689033484065
+Minimum superoperator eigenvalue -4150.904714644099
+Only the fixed-strategy state optimum is certified by this numerical diagonalization.
+

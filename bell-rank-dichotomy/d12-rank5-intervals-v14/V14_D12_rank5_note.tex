@@ -1,0 +1,74 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\V}{\mathcal V}
+\title{A finite-size pair-sum certificate for the $D_{12}$ Gram Bell inequality}
+\author{Bell A: V14 mathematical audit and addendum}
+\date{28 November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We tighten the rank-five vector bound from the preceding V13 analysis by using the sum of the two largest squared lengths, rather than twice the maximal squared length. The resulting universal weighted Welch inequality proves that the $D_{12}$ positive-root Gram Bell expression cannot exceed its exact one-bit-assisted classical value $1430$ on any state of Schmidt number at most three. The final one-variable inequality is certified on 17 rational intervals, requiring only exact rational arithmetic. This is an internal research proof, not a claim of established novelty or formal peer review.
+\end{abstract}
+
+\section{Pair-sum improvement}
+Let $b_1,\ldots,b_n\in\mathbb R^5$, $H=\sum_i\|b_i\|^2>0$, and set $p_i=\|b_i\|^2/H$, $u_i=b_i/\|b_i\|$ for $p_i>0$ (arbitrary unit vectors for zero lengths). Write
+\[
+ v=\sum_{i=1}^n(p_i-1/n)^2,\quad
+ S=\sum_{i<j}\bigl(\|b_i+b_j\|+\|b_i-b_j\|\bigr).
+\]
+Then $0\le v\le (n-1)/n$, $\sum p_i=1$, and for all pairs $i\ne j$,
+\begin{equation}\label{eq:pair}
+ p_i+p_j\le A_n(v):=\frac2n+\sqrt{\frac{2(n-2)}n v}.
+\end{equation}
+Indeed, writing $d_i=p_i-1/n$ and $\sum_i d_i=0$, Cauchy--Schwarz applied to the two-coordinate indicator vector after projection onto the zero-sum subspace gives $d_i+d_j\le\sqrt{2(n-2)v/n}$. This improves the less precise $p_i+p_j\le2\max_k p_k$ used in V13.
+
+\begin{lemma}[Pair-sum weighted Welch bound]\label{lem:weighted}
+For any $n\ge6$ and any $b_1,\ldots,b_n\in\mathbb R^5$,
+\begin{equation}\label{eq:main}
+\frac{S}{\sqrt H}\le (n-1)\sqrt{2n}
+-\frac{\frac{n-2}{4}v+\frac12(\frac15-\frac1n-v)_+}{\left(\frac2n+\sqrt{\frac{2(n-2)}n v}\right)^{3/2}}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $a=p_i+p_j$, $t=\sqrt{p_ip_j}\,u_i\cdot u_j$, we have $|2t|\le a$ and
+\[\sqrt{a+2t}+\sqrt{a-2t}\le2\sqrt a-\frac{t^2}{a^{3/2}}.\]
+The zero case follows by continuity. On the interval $a\in[0,A_n(v)]$, the second derivative of $\sqrt a$ is bounded above by $-1/[4A_n(v)^{3/2}]$. Since $\sum_{i<j}(p_i+p_j-2/n)^2=(n-2)v$, Jensen with a uniform curvature remainder gives
+\[
+ 2\sum_{i<j}\sqrt{p_i+p_j}\le(n-1)\sqrt{2n}-\frac{(n-2)v}{4 A_n(v)^{3/2}}.
+\]
+The weighted Welch inequality (rank at most five) gives
+\[
+ \sum_{i<j}p_ip_j(u_i\cdot u_j)^2\ge\frac12\left(\frac15-\sum_i p_i^2\right)_+
+ =\frac12\left(\frac15-\frac1n-v\right)_+.
+\]
+Use $a\le A_n(v)$ for every denominator in the angular term and combine these estimates.\end{proof}
+
+\section{A 17-interval exact certificate for $D_{12}$}
+Set $n=12$ in Lemma~\ref{lem:weighted}. The subtraction term is
+\[
+ g_{12}(v)=\frac{\frac52 v+\frac12(\frac7{60}-v)_+}{(\frac16+\sqrt{\frac53 v})^{3/2}},\qquad 0\le v\le\frac{11}{12}.
+\]
+The numerator is increasing in $v$, while the denominator is increasing. Consequently, on any interval $[\ell,r]$, one obtains a valid lower bound by evaluating the numerator at $\ell$ and the denominator at $r$. We use upward rational approximations to the two square roots; each bound is checked using exact integer squaring.
+
+\begin{theorem}[A $D_{12}$ Schmidt-number-four witness]\label{thm:d12}
+For the standard $D_{12}$ normalized-root Gram correlation Bell expression $M_{12}$,
+\[
+ \boxed{\ Q_{12}(\operatorname{Schmidt\ number}\le3)
+\ \le\ \frac12\left(11\sqrt{24}-\frac9{20}\right)^2\ <\ 1430=L_{1\mathrm{bit}}(M_{12})\ <\ Q_{12}(\mathrm{unrestricted})=1452.\ }
+\]
+Thus a Bell score strictly above $1430$ in the standard no-communication quantum measurement model certifies Schmidt number at least four.\end{theorem}
+\begin{proof}
+The program \texttt{verify\_d12\_compact.py} checks the exact inequality $g_{12}(v)>9/20$ across 17 contiguous rational intervals whose union is $[0,11/12]$. The classical bound $1430$ follows independently from an explicit signed-permutation witness and the $(5,7)$ lattice upper certificate, also checked in the same program. The vector reduction from V7 gives $\V_5(M_{12})=\sup_{b\ne0}S^2/(2H)$; the PSD-specific comparison from V13 gives $Q_{12}(\operatorname{Schmidt\ number}\le3)\le\V_5(M_{12})$. Finally,
+\[(11\sqrt{24}-9/20)^2<2860\]
+reduces to the rational square comparison $(44+81/400)^2<(99/10)^2\cdot24$. The unrestricted quantum optimum $1452=12(11)^2$ is the standard tight-frame value.\end{proof}
+
+\section{Scope and prior art}
+The following parts are not new mathematical primitives: Tsirelson vector representations, weighted Welch/frame-potential inequalities, rank-constrained positive-semidefinite Grothendieck optimization, and the original $D_{12}$ Gram Bell construction. The present candidate contribution is their particular combination into a verifiable finite-size $D_{12}$ Schmidt-number bound. Direct bibliographic priority checks remain necessary before submission; the interval verifier does not establish originality.
+
+\begin{thebibliography}{9}
+\bibitem{orig} I.~M\'arton et al., ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} \textbf{10}, 79 (2024), doi:10.1038/s41534-024-00874-1.
+\bibitem{briet} J.~Bri\"et, F.~M.~de Oliveira Filho, and F.~Vallentin, ``Grothendieck inequalities for semidefinite programs with rank constraint,'' \emph{Theory of Computing} \textbf{10}, 77--105 (2014).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,15 @@
+Verification: exact rational arithmetic only
+D_14: U5 ≈ 2314.9292926434, L=2315, exact gap L-U ≈ 0.0707073566 PASS
+D_15: U5 ≈ 2869.9073831453, L=2870, exact gap L-U ≈ 0.0926168547 PASS
+D_16: U5 ≈ 3505.7241628174, L=3506, exact gap L-U ≈ 0.2758371826 PASS
+D_17: U5 ≈ 4229.0772743995, L=4230, exact gap L-U ≈ 0.9227256005 PASS
+D_18: U5 ≈ 5045.6091659746, L=5047, exact gap L-U ≈ 1.3908340254 PASS
+D_19: U5 ≈ 5960.9622858145, L=5964, exact gap L-U ≈ 3.0377141855 PASS
+PASS 18 explicit small signed permutations n=20..37.
+PASS one D31 seed, last-block inflation, n=38..61.
+PASS 31 cubic Jensen polynomials; each has 4 positive forward differences.
+PASS integer-degree-3 Newton identity for m=2..8, all residues.
+PROVED: for every n>=20, L_n > U5(n) >= Q_{n,5}.
+Uniform certified margin: L_n-Q_{n,5} >=15/49 (stronger may hold).
+Minimum (over 31 residues) Newton differences: [492612, 2469409, 1987828, 264116]
+PASS: D14-D19 and all n>=20, given the analytic energy-distance proof.

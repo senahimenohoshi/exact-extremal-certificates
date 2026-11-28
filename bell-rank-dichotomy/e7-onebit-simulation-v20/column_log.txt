@@ -1,0 +1,4 @@
+iter 0 vertices 393 old_gap 1.308854166666662 new_heur_gap -0.415182291666671 added 243
+iter 1 vertices 590 old_gap 0.054447565543068344 new_heur_gap -0.31633895131086476 added 197
+iter 2 vertices 828 old_gap 0.027083333333332293 new_heur_gap -0.07578125000000702 added 238
+FEASIBLE! 3 len 828

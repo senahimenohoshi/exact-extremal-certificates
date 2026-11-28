@@ -1,0 +1,118 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=21mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\one}{\mathrm{1bit}}
+\title{A Sparse Binary Game for Type-$D_n$ Gram Bell Expressions\\\large Exact input counts, visibility thresholds and finite-trial certificates}
+\author{Bell A --- V16 research addendum (audit draft)}
+\date{28 November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We present a fully explicit sparse binary-game realization of the type-$D_n$ positive-root Gram Bell functional. The coefficient matrix has only $n(n-1)(4n-7)$ nonzero entries rather than $n^2(n-1)^2$, and a simple input sampler selects the nonzero entries without constructing the matrix. We derive exact one-bit-assisted classical and quantum win probabilities, a simple sufficient visibility-dependent dimension threshold, and a conditional finite-trial significance bound. At fixed visibility above $2\sqrt2/3$, the sufficient number of randomly sampled rounds is asymptotically bounded independently of $n$, despite quadratic growth in the number of distinct measurement settings and exponential growth of the local Hilbert-space dimension needed to attain the ideal quantum value. The game-conversion and concentration techniques are standard; the contribution here is their root-specific explicit synthesis, not a claim of fundamentally new statistical or quantum foundations. We also report an unsuccessful independent attempt to close the $D_{16}$--$D_{19}$ Schmidt-number-three gaps from the V15 relaxation.
+\end{abstract}
+
+\section{Root conventions and exact sparsity}
+Let $\mathcal R_n=\{r_{ij}^{\pm}=(e_i\pm e_j)/\sqrt2: 1\le i<j\le n\}$, $m=n(n-1)$, and let $M_{xy}=r_x\cdot r_y$ be the $m\times m$ Gram matrix. All entries belong to $\{0,\pm\tfrac12,1\}$.
+\begin{proposition}[Exact support and norms]\label{prop:count}
+For $n\ge4$, every row of $M$ contains one entry of absolute value $1$, precisely $4(n-2)$ entries of absolute value $\tfrac12$, and all remaining entries are zero. Consequently
+\begin{align}
+\#\{(x,y):M_{xy}\ne0\}&=n(n-1)(4n-7),\\
+W_n:=\sum_{xy}|M_{xy}|&=n(n-1)(2n-3),\\
+\sum_{xy}M_{xy}^2&=n(n-1)^2=:Q_n.
+\end{align}
+\end{proposition}
+\begin{proof} The same root pairs with opposite signs are orthogonal. Two different unordered pairs of coordinate indices have nonzero inner product exactly when they share one coordinate, in which case the inner-product magnitude is $1/2$. For a fixed two-index root there are $2(n-2)$ other overlapping edges and two signs per edge, giving $4(n-2)$ entries, in addition to the unit diagonal entry. Summing each row gives all three formulas.\end{proof}
+
+\section{An exact sparse binary win/lose game}
+Sample $x\in\mathcal R_n$ uniformly, and then sample $y$ conditionally as follows: with probability $1/(2n-3)$ use $y=x$; otherwise select one of the $4(n-2)$ roots overlapping $x$ in exactly one coordinate, uniformly. Equivalently,
+\[
+ \Pr(x,y)=\frac{|M_{xy}|}{W_n}\qquad(M_{xy}\ne0).
+\]
+Alice and Bob output $a,b\in\{-1,1\}$ and win if $ab=\operatorname{sign}(M_{xy})$. This joint input distribution must be chosen independently of any devices' internal variables; the input choices are delivered to physically isolated devices at measurement time.
+\begin{theorem}[Exact conversion to a binary game]\label{thm:game}
+Writing $\mathcal B(E)=\sum_{xy}M_{xy}E_{xy}$ for a correlation table $E_{xy}=\mathbb E[ab|x,y]$, the win probability is
+\[
+ \boxed{p_{\mathrm{win}}(E)=\frac12\left(1+\frac{\mathcal B(E)}{W_n}\right).}
+\]
+If $L_n$ is the exact one-way one-bit-assisted classical bound, the corresponding one-bit-assisted game value is $p_{\one}=\tfrac12(1+L_n/W_n)$. The ideal root-direction quantum strategy reaches $p_{\mathrm Q}=\tfrac12(1+Q_n/W_n)$; the uniform correlation-visibility model $E_{xy}=\eta M_{xy}$ reaches $p_{\mathrm Q,\eta}=\tfrac12(1+\eta Q_n/W_n)$.
+\end{theorem}
+\begin{proof}
+For each nonzero coefficient, the conditional win probability is $[1+\operatorname{sign}(M_{xy})E_{xy}]/2$. Summing with weights $|M_{xy}|/W_n$ gives the first identity. Maximization in the classical model yields $L_n$; the ideal Clifford/Tsirelson realization has correlation $E=M$, hence its score is $\sum M_{xy}^2=Q_n$.\end{proof}
+
+\section{Visibility threshold and a dimension-independent sampling limit}
+The previously certified classical continuous relaxation is
+\[
+ L_n\le U_n=\frac{\sqrt2}{3}n(n-1)(2n-1).
+\]
+Therefore $\eta Q_n>U_n$ holds whenever
+\begin{equation}\label{eq:threshold}
+\boxed{\eta>\frac{2\sqrt2}{3},\qquad n>\frac{\eta-\sqrt2/3}{\eta-2\sqrt2/3}.}
+\end{equation}
+This is a \emph{sufficient} threshold based only on $U_n$; it recovers $n\ge10$ for $\eta=1$ and $n\ge29$ for $\eta=.96$ without finite one-bit optimization. Combining the existing asymptotically matching lower bound for $L_n$ with Proposition~\ref{prop:count} yields
+\[
+ \lim_{n\to\infty}p_{\one}=\frac12+\frac{\sqrt2}{6},\qquad
+ \lim_{n\to\infty}p_{\mathrm Q,\eta}=\frac12+\frac\eta4.
+\]
+Their limiting win-probability gap is $\delta_\infty(\eta)=(\eta-2\sqrt2/3)/4>0$ for the stated regime.
+
+\begin{proposition}[Conservative finite-trial test]\label{prop:stat}
+Let $L_n^{\rm up}\ge L_n$ be any rigorous upper bound, and suppose independent setting pairs are sampled from the above distribution, with each device unable to predict future inputs. Define $Z_t\in\{0,1\}$ as the success indicator in round $t$ and $p_0=[1+L_n^{\rm up}/W_n]/2$. For one-bit-assisted classical strategies, including those that adapt to the full previous transcript,
+\[
+ \Pr\!\left(\frac1N\sum_{t=1}^N Z_t\ge q\right)
+ \le \exp[-N D_{\rm KL}(q\|p_0)]\qquad(q>p_0).
+\]
+A simpler bound, sufficient to reject at level $\alpha$ when the \emph{observed} win rate equals $p_1=[1+\eta Q_n/W_n]/2>p_0$, is
+\[
+ \boxed{N\ge\frac{\log(1/\alpha)}{2(p_1-p_0)^2}
+ =\frac{2W_n^2\log(1/\alpha)}{(\eta Q_n-L_n^{\rm up})^2}.}
+\]
+This is a significance condition evaluated at a specified observed score, not a guaranteed test power. Splitting the margin in half and also requiring power $\ge1-\beta$ under independent ideal-visibility rounds gives the conservative sufficient condition
+\[
+ N\ge\frac{2}{(p_1-p_0)^2}\max\{\log(1/\alpha),\log(1/\beta)\}.
+\]
+\end{proposition}
+\begin{proof}
+Conditionally on any past transcript, the free next input is sampled independently of the devices, so the one-bit classical upper bound enforces $\mathbb E[Z_t\mid\text{past}]\le p_0$. The exponential conditional moment-generating-function estimate and Markov inequality give the Bernoulli KL Chernoff bound (without an i.i.d. assumption for the null). Hoeffding gives the stated simpler formula; applying Hoeffding also under the independent ideal-visibility alternative and taking a midpoint threshold gives the power statement.\end{proof}
+Since $W_n=2n^3+O(n^2)$, $Q_n=n^3+O(n^2)$, and $L_n=(2\sqrt2/3)n^3+O(n^2)$, the significance-only sufficient shot count at a fixed $\eta>2\sqrt2/3$ has a finite large-$n$ limit at most $8\log(1/\alpha)/(\eta-2\sqrt2/3)^2$. There is \emph{no} corresponding constant bound on the number of distinct experimental measurement directions (which grows as $n^2$), or on the quantum hardware dimension for the ideal strategy (which grows exponentially with $n$).
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$n$&settings/side&$W_n$&$\eta$&$\eta Q_n-L_n^{\rm up}$&Hoeffding rounds at mean ($\alpha=.05$)\\\midrule
+10&90&1530&1.00000&5.0000&561,017\\
+15&210&5670&0.99000&40.6000&116,855\\
+20&380&14,060&0.99933&230.1626&22,359\\
+29&812&44,660&0.96000&10.5600&107,162,441\\
+\bottomrule
+\end{tabular}
+\end{center}
+The displayed $L_n^{\rm up}$ values are 805, 2870, 6985 and 21816. The first three are exact values from earlier root certificates; at $n=29$ the value 21816 is the rigorous upper end of a one-unit open interval. Rounding of sample counts is upward, computed by the accompanying script.
+
+
+\section{A practical resource trade-off hidden by rank optimality}
+An important distinction concerns the two previously certified \emph{local-dimension-eight} constructions. At $D_{20}$, V11 uses the mathematically minimal violating real-vector rank six, but its certified unattenuated score is only $6989.7388395\ldots$, whereas the older V6 rank-seven strategy reaches at least $7037.1673302890$. Both fit within \emph{the same eight-dimensional local Hilbert space}. Inserting these strict lower scores and their previously certified attenuation parameters into the exact game estimator yields:
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Strategy and visibility&Classical margin lower bound&$N_{\alpha=.05}$ at mean&$N_{\alpha=\beta=.05}$\\\midrule
+V11 rank 6, $\eta=.99933$&$0.0557144$&$3.82\cdot10^{11}$&$1.53\cdot10^{12}$\\
+V6 rank 7, $\eta=.9975$&$34.5744$&$9.91\cdot10^{5}$&$3.97\cdot10^{6}$\\
+Full quantum, $\eta=.99933$&$230.1626$&$2.24\cdot10^{4}$&$8.95\cdot10^{4}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+At the \emph{same} ideal visibility $\eta=1$ and the same local dimension $d=8$, the rank-six and rank-seven strategies yield the tighter comparison $52,742,370$ versus $435,218$ Hoeffding rounds at the respective mean scores (5\% significance), a factor exceeding $121$. Thus the ranking is not an artifact of using different attenuation parameters.\par
+The table gives deliberately conservative \emph{sufficient bounds} from Hoeffding, not minimum achievable shot counts. Moreover, the full root-direction quantum maximum at $n=20$ requires much larger local Hilbert dimension than eight. Thus optimizing real-vector rank alone can yield a strictly worse practical experiment even at the same local $d=8$. For empirical work, target the \emph{normalized Bell gap per shot} and visibility first; use minimal vector rank only as a separate mathematical objective.
+
+\section{Independent audit, non-collision boundary, and open problem}
+The new scripts independently enumerate $M$ for $n=4,\ldots,12$, verify the row and global formulas using exact fractions, generate a toy sparse-game sample and compute the finite-trial statistics. A separate numerical audit evaluates the V15 two-parameter relaxation for $n=15,\ldots,19$. It gives candidate deficit values below the proof target at $n=16,17,18,19$. These are \emph{feasible scalar relaxation points}, not necessarily actual five-dimensional vector configurations; they show that making the existing interval partition finer cannot by itself prove the four desired Schmidt-three obstructions. Their actual status remains open.
+
+This construction is a \emph{root-family-specific} specialization of standard Bell-game input reweighting and supermartingale finite-statistics methods. Such methods were developed well before this project; the exact coefficients and closed input sampler are useful combinatorial identities, not an independently established priority claim. Similarly, general sphere-distance energy bounds are existing work, so the suggested future direction is a genuinely stronger \emph{coupled radial-angular} finite-vector inequality, not another application of a published energy bound.
+
+\begin{thebibliography}{9}
+\bibitem{marton} I. M\'arton et al., ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} \textbf{10}, 79 (2024), \url{https://doi.org/10.1038/s41534-024-00874-1}.
+\bibitem{bellp} ``(Nearly) optimal P values for all Bell inequalities,'' \emph{npj Quantum Information} (2016), \url{https://doi.org/10.1038/npjqi.2016.26}.
+\bibitem{barg} A. Barg, P. Boyvalenkov, M. Stoyanova, ``Bounds for the sum of distances of spherical sets of small size,'' \emph{Discrete Mathematics} (2023), \url{https://doi.org/10.1016/j.disc.2023.113346}.
+\end{thebibliography}
+\end{document}

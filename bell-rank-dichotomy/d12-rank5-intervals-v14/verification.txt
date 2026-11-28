@@ -1,0 +1,6 @@
+=== bell-rank-dichotomy/d12-rank5-intervals-v14/verify_d12_compact.py ===
+PASS: 17 rational intervals cover [0,11/12] with g12(v)>9/20
+Smallest certified interval lower bound: 9462500000000000/21027021782842159
+PASS: certified Q_D12(Schmidt <=3) <= 0.5*(11*sqrt(24)-9/20)^2 < 1430
+PASS: exact one-bit classical value L_D12=1430 (witness and lattice upper)
+
