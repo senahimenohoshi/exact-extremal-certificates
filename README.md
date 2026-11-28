@@ -155,6 +155,14 @@ Each package directory also carries a `verification.txt` with its captured outpu
 ./verify_all.sh /path/to/mathlib4-v4.19.0
 ```
 
+## Master Archive (V1–V98)
+
+Everything in this repository is curated: a claim appears here only after its certificate reproduces. The **complete working trail**, including superseded drafts, failed searches, raw logs and the per-round ZIPs as originally produced, is preserved separately as a release asset so that it does not bloat the git history:
+
+📦 [`archive-20261129`](https://github.com/senahimenohoshi/exact-extremal-certificates/releases/tag/archive-20261129) — 375 files, 31 nested ZIPs, 98.2 MiB, V1–V98, with a per-file SHA-256 manifest.
+
+> **Read that archive as evidence, not as results.** It carries no peer review, mixes real-vector rank statements with local-dimension statements in places, and leaves the physical $d=4$ Bell optimum open. Only the curated packages above carry the scope statements and CI-verified certificates this repository stands behind. Individual notes in the vault occasionally use "dimension" for what the curated text calls *rank*; trust the curated terminology.
+
 ## Citation
 
 If you use these manuscripts, Lean certificates, or exact integer scripts, please cite this repository via [`CITATION.cff`](./CITATION.cff).
