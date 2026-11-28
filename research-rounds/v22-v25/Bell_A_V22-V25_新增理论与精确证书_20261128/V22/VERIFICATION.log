@@ -1,0 +1,13 @@
+PASS: 126-root reflection closure, explicit positive chamber, Weyl vertex B norm^2=3192, uniform odd mod-4 cosets
+PASS: exact E7 full-Gram one-bit upper score 563 from Weyl-chamber and modular-gap argument
+PASS: exact constructive lower score 563, so L_1bit(G)=563
+PASS: local zero-bit Bell optimum 399; all-ones Weyl twirl attains perfect diagonal with cross visibility 2/3
+PASS: E7 tight frame gives C_beta=(1-beta)I+beta G PSD for every 0<=beta<=1 (real unit Gram/quantum correlation)
+PASS: explicit zero-bit Weyl twirl realizes C_(2/3) exactly on all 3969 entries
+THEOREM: exact zero-bit threshold beta_0=2/3
+PASS: protocol A signed Weyl twirl exactly realizes (1-beta)I + beta G, beta=125/126, all 3969 entries
+PASS: Bell upper 563 proves beta <=125/126 when all same-setting correlations equal +1
+THEOREM: exact one-bit threshold for diagonal-perfect E7 interpolation is beta*=125/126
+COROLLARY: by mixing the perfect-diagonal protocol with local shared-random I, all beta in [0,125/126] are feasible
+HIERARCHY: beta<=2/3 needs 0 bits; 2/3<beta<=125/126 needs exactly 1; beta>125/126 needs >=2
+OPEN: uniform visibility eta for eta G (different diagonal attenuation); no S<=1000 claim

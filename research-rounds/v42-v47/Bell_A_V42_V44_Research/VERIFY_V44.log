@@ -1,0 +1,3 @@
+Casimir mass: 55.31226405872549 prediction: 55.31226405872548 total spectral variance: 61.69992990955571
+100 random Hermitian X: exact degree-2 spherical-design mass identity passed
+25 QMC cross-checks: global variance upper bound consistent with direct matrix norm integration

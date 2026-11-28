@@ -1,0 +1,52 @@
+[
+  {
+    "path": "HIGH_IMPACT_NEXT_AND_PRIOR_ART.md",
+    "bytes": 3722,
+    "sha256": "0a8aef2290dea602bf05fd4657d3b95d719a3ec878831b323d2cc702553c021a"
+  },
+  {
+    "path": "README_中文.md",
+    "bytes": 2288,
+    "sha256": "94718f10f23adfa09320a810f5c3197b0f42314bdd8014cde0a88b07d099a0cf"
+  },
+  {
+    "path": "V80_EFFECTIVE_SHARP_LIMINF_RATE.md",
+    "bytes": 5248,
+    "sha256": "6034d150faf73f973b3ce486c884aab0de7b073695026fce3c94b24f3aa0d24d"
+  },
+  {
+    "path": "V81_ORTHOGONAL_ARRAY_ENERGY_TRANSFER.md",
+    "bytes": 2830,
+    "sha256": "c369d19500f6f892295095cf010972952ad429702becd61924446b25886e25e0"
+  },
+  {
+    "path": "V82_GENERAL_PROJECTIVE_KERNEL_EFFECTIVE_TRANSFER.md",
+    "bytes": 2433,
+    "sha256": "82f8b32a0606f38225ee3d71756d3b2053da59cccf5104e0e1a66897faf450c0"
+  },
+  {
+    "path": "V83_FOUR_MOMENT_FINITE_CERTIFICATES.md",
+    "bytes": 2648,
+    "sha256": "37fb92a8778f7527c457b0e4fc3d1e6cf94e26652dcfb462d59be56bae365ae2"
+  },
+  {
+    "path": "VERIFY_V80.log",
+    "bytes": 2752,
+    "sha256": "b6bda88ad9794be15e91e35e58edf355ebd206b9741cea78318ed8ac6449d8fe"
+  },
+  {
+    "path": "VERIFY_V83.log",
+    "bytes": 953,
+    "sha256": "6c949d7a45bd62be129c384d85e75311bf9ff174e85987b6e4cc683e8f106e3b"
+  },
+  {
+    "path": "verify_v80.py",
+    "bytes": 2829,
+    "sha256": "535d4658106ece73ed3a29cd4e20807646687c0f1f5bc486a4d8a8890dfe9bef"
+  },
+  {
+    "path": "verify_v83_four_moments.py",
+    "bytes": 1334,
+    "sha256": "e8d5487534ab1bb3dbd2e2244daa2a3134dff21d7bf6624d16c443b6386d829b"
+  }
+]

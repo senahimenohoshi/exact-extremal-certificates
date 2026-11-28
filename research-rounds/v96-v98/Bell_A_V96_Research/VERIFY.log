@@ -1,0 +1,13 @@
+[EXACT STAR] n=4 purity-gap=2/3, sharp=2/3
+[EXACT STAR] n=5 purity-gap=3/4, sharp=3/4
+[EXACT STAR] n=6 purity-gap=4/5, sharp=4/5
+[EXACT STAR] n=9 purity-gap=7/8, sharp=7/8
+[EXACT STAR] n=12 purity-gap=10/11, sharp=10/11
+[EXACT TRIANGLE] n=4 = 2/3
+[MIXED 2-FERMION] n=4, max identity err=3.78e-15, min inequality gap=0.100069
+[MIXED 2-FERMION] n=5, max identity err=4.95e-15, min inequality gap=0.241267
+[MIXED 2-FERMION] n=6, max identity err=6.81e-15, min inequality gap=0.330881
+[MIXED 2-FERMION] n=8, max identity err=1.07e-14, min inequality gap=0.472609
+[QUQUART] 700 random pairs, max spin6 err=1.98e-15, min Jensen margin=1.901e-05
+[SHARP] Q=-0.600000000000, comm2=12.800000000000, c2+v=0.200000000000
+ALL CHECKS PASSED

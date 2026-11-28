@@ -1,0 +1,7 @@
+n=   30 integer_onebit_lower=       24148 / universal_upper=       24197.2 ratio=0.997967 beta_feasible=0.95558292
+n=  100 integer_onebit_lower=      927783 / universal_upper=      928714.0 ratio=0.998997 beta_feasible=0.94607607
+n=  300 integer_onebit_lower=    25315843 / universal_upper=    25328706.3 ratio=0.999492 beta_feasible=0.94371780
+n= 1000 integer_onebit_lower=   941244988 / universal_upper=   941395299.4 ratio=0.999840 beta_feasible=0.94307332
+n= 3000 integer_onebit_lower= 25442718767 / universal_upper= 25443117614.9 ratio=0.999984 beta_feasible=0.94293242
+n=10000 integer_onebit_lower=942661717211 / universal_upper=942667624939.9 ratio=0.999994 beta_feasible=0.94284456
+asymptotic beta*=2*sqrt(2)/3= 0.9428090415820635

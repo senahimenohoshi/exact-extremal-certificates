@@ -1,0 +1,16 @@
+PASS exact rank-one finite-n formula all tested n, Q_n1 = n(n-1)(2n-1)/3
+PASS rigorous rational gap: c5 < 2sqrt2/3 < c6, using pi < 22/7
+  rank 1: M_k=1.154700538379, c_k=0.666666666667
+  rank 2: M_k=1.282549830162, c_k=0.822467033424
+  rank 3: M_k=1.333333333333, c_k=0.888888888889
+  rank 4: M_k=1.358122181051, c_k=0.922247929331
+  rank 5: M_k=1.371428571429, c_k=0.940408163265
+  rank 6: M_k=1.379679675988, c_k=0.951758004167
+  rank 7: M_k=1.385281385281, c_k=0.959502258204
+  rank 8: M_k=1.389327785610, c_k=0.965115847935
+  rank 9: M_k=1.392385392385, c_k=0.969368540464
+  rank 10: M_k=1.394776129868, c_k=0.972700226224
+PASS d=2 arbitrary Schmidt D weighted matrix energy identity, Q=109.4258956705
+PASS d=4 arbitrary Schmidt D weighted matrix energy identity, Q=72.1604050857
+PASS physical d=4 maximally entangled Clifford 5-generator equals real rank-five value
+V30/V31 algebra and all finite consistency checks PASS

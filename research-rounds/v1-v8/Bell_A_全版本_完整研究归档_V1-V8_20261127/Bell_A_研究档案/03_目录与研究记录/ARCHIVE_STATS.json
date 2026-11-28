@@ -1,0 +1,27 @@
+{
+  "source_file_count": 341,
+  "source_bytes": 31232522,
+  "old_zip_count": 8,
+  "extensions": {
+    ".zip": 8,
+    ".pyc": 12,
+    ".md": 9,
+    ".aux": 8,
+    ".log": 18,
+    ".out": 8,
+    ".pdf": 14,
+    ".tex": 13,
+    "(none)": 4,
+    ".cpp": 4,
+    ".lean": 20,
+    ".txt": 17,
+    ".py": 53,
+    ".sh": 2,
+    ".png": 91,
+    ".npz": 34,
+    ".json": 26
+  },
+  "duplicate_hash_groups": 40,
+  "test_count": 11,
+  "note": "Archive reproduces all accessible unique source-path files under /mnt/data, except duplicate UI cached copies with user-specific directory IDs."
+}

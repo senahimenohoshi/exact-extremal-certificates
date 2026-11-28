@@ -1,0 +1,23 @@
+n  m  L_0  L_1  Q  beta_1  b_1>=1  proof
+ 4  12   28    39    36        9/8    True PASS
+ 5  20   60    84    80      16/15    True PASS
+ 6  30  110   155   150      25/24    True PASS
+ 7  42  182   256   252    107/105    True PASS
+ 8  56  280   395   392    113/112    True PASS
+ 9  72  408   576   576          1    True PASS
+10  90  570   805   810    143/144   False PASS
+11 110  770  1088  1100    163/165   False PASS
+12 132 1012  1430  1452      59/60   False PASS
+13 156 1300  1837  1872  1681/1716   False PASS
+14 182 1638  2315  2366    711/728   False PASS
+15 210 2030  2870  2940      38/39   False PASS
+16 240 2480  3506  3600  1633/1680   False PASS
+17 272 2992  4230  4352  1979/2040   False PASS
+18 306 3570  5047  5202  4741/4896   False PASS
+PASS signed pair orbit D4: [(12, False, 2), (12, True, 0), (96, False, 1), (12, True, 0), (12, True, 0)]
+PASS signed pair orbit D5: [(20, False, 2), (20, True, 0), (240, False, 1), (120, True, 0)]
+PASS signed pair orbit D6: [(30, False, 2), (30, True, 0), (480, False, 1), (360, True, 0)]
+PASS signed pair orbit D7: [(42, False, 2), (42, True, 0), (840, False, 1), (840, True, 0)]
+PASS signed pair orbit D8: [(56, False, 2), (56, True, 0), (1344, False, 1), (1680, True, 0)]
+THEOREM: D_n full ideal root Gram correlation is 1-bit simulable for n=4..9; for every n>=10 it is not (V1 exact/cauchy upper)
+THEOREM: D_n exact diagonal-preserving 1-bit thresholds n=10..18 as listed; universal 0-bit beta=2/3

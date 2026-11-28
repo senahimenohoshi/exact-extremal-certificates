@@ -1,0 +1,3139 @@
+{
+ "files": [
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.pdf",
+   "bytes": 558161,
+   "sha256": "05afe4349c5efe1e978da9cfec5a3a72160975f70a8b66fe4ff6a8523b6a67ff"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.tex",
+   "bytes": 52441,
+   "sha256": "008332349844528f76d6ed5358a67dcd25b97b0c367b583913a4365655f13358"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/README_V5_中文.md",
+   "bytes": 2940,
+   "sha256": "6e5f561c8bcb2c7b748f3c9afbb9af34a4e29f82a7fa7dae4af442e2fe185a1b"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_science_v5.py",
+   "bytes": 2353,
+   "sha256": "07e6ce763e223caa92aaf851a1c8145f2c7816520e50c3663f2f07506b4a8c7e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_robust_Dn.py",
+   "bytes": 1289,
+   "sha256": "8e41da4dc832d01542c88e259039e17150f0d787e98cce95351eca84cfb8bad3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_open.py",
+   "bytes": 720,
+   "sha256": "df45fc1a7ef8adb077a34db0169e272db853ceb0ee92a3d7338e0f363bc128ec"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/V6_fixed_dimension_note.pdf",
+   "bytes": 479668,
+   "sha256": "ad5d4f1592f8fd569531d9d742b32fca3042f11259f51c6e40b3b6328b699e6a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/README_V6_中文.md",
+   "bytes": 2500,
+   "sha256": "0c05b3a49459c06f9ad94e2761150232fc9ee3bd2b0f1b50cef66f9a425f6568"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_fixed_dim.py",
+   "bytes": 2176,
+   "sha256": "dc8d1a5a7979092b53f3d1a274cf36e95ba836fd089ea1ef7b8fdbe3fb13c97c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_gaussian_projection.py",
+   "bytes": 1340,
+   "sha256": "f6805023f1d24b69ed56f3ed8a2abecd7cb982ff7c98e7d57596a95a9edec4c5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D13_d8.json",
+   "bytes": 1554,
+   "sha256": "d2744abd69eaf9487870f498123b0fdce58eff98500a418370953cc797e04e6d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D14_d8.json",
+   "bytes": 1658,
+   "sha256": "0c322a8d784d2bf49b800d5f4118d2162cd54f75249c05e7a4ebefda89edf39e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D15_d8.json",
+   "bytes": 1747,
+   "sha256": "93ef431675247a41db9b93ed505926ab08696813aef24fc25445f7d079d543d5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D16_d8.json",
+   "bytes": 1870,
+   "sha256": "916d4621c495cb3a26cd20eabd2206115d352bd5e4f962a519a13e28138252bb"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D17_d8.json",
+   "bytes": 1966,
+   "sha256": "c1cd7c0a6583ae7b970df0eba041b22211b5177f39ba1fe0d4842a2d4266a53b"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D18_d8.json",
+   "bytes": 2077,
+   "sha256": "1b05d986f6d2168eace52e74345773fe320cb83030447732fccc63321d27c49f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D19_d8.json",
+   "bytes": 2193,
+   "sha256": "67cfb12b1b1a52c5e3a4208ff75755fd0aca98ab518700c26d813faece35a1c5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.pdf",
+   "bytes": 254234,
+   "sha256": "74cd443cd1485bcf67c314af79c83904838d644fbd40ec8f1d7688007f4ab358"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/README_V7_中文.md",
+   "bytes": 3357,
+   "sha256": "85f4841dcfabd38375419e07a16782288f3892a027eed19c1a310f0148b8806e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_analytic_bounds.py",
+   "bytes": 1387,
+   "sha256": "9e1a121903863399122de7be00805b1515643be9fba81d3fd58bfacb3c9f41b9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/V8_stability_and_general_state.pdf",
+   "bytes": 306132,
+   "sha256": "7065d34466da886e3a181174057306253c8e7cec614f08dd884199f1cc7aa298"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26_Working/original_README_V8_中文.md",
+   "bytes": 2943,
+   "sha256": "3ae28a8d71b6777e6003f507a108440bdff2dc4c528450596d6799570856edef"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/README_推进_V3.md",
+   "bytes": 4130,
+   "sha256": "4b0e95e8f403d44e6c5351f5c06251bb8b241bd85a86044086c09f0980a67047"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127/Root_Bell_Three_Families_V3.pdf",
+   "bytes": 495657,
+   "sha256": "7376c3852feed9a008108f64648ea29300576494fce9b4e37d533aebe87683b7"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.tex",
+   "bytes": 34960,
+   "sha256": "ea1518a008e826a908a629210b243c7a1408f992830e840a7430409ebaa56c53"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_typeA.py",
+   "bytes": 1711,
+   "sha256": "ebe38dce4f5d2682b4af9940faaa7f04b77f7c793e5dd71df12c5e21ab1e3a32"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_typeB10.py",
+   "bytes": 3247,
+   "sha256": "ad9ffb094a38d63189d1c1bf36265eba377ec40773bf6978da3c02c1787b8c45"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/spherical_lower.py",
+   "bytes": 1416,
+   "sha256": "76169a11fa6f4f80440c2f658e624fda0011643254b42587d77f31512e971967"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/spherical_typeA.py",
+   "bytes": 1031,
+   "sha256": "f03191933d69af035f12e62785e67ad15e937b43b7807641b5ffa4f6c07243b2"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/spherical_typeB.py",
+   "bytes": 1021,
+   "sha256": "7e4037a7ccf0a7587cb337525a112f8f49d112fa054d0e82570d768685f352de"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/exact_typeA_small.cpp",
+   "bytes": 609,
+   "sha256": "ddb9acf8b290c60c7646b427a624ae647f25e854ea69faa4c154769909366aa9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/anneal_typeA.cpp",
+   "bytes": 1177,
+   "sha256": "d2f3d73c5c1acfbe5bd88ebf581929ca8d0afe1be31fa15b57d97c2de1d470c0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/anneal_typeB.cpp",
+   "bytes": 2191,
+   "sha256": "3cc21c3fc0dfbab41e6c958ea9b665abd919b3a3d675d7fc656245ca46fc2ae3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/anneal.cpp",
+   "bytes": 2163,
+   "sha256": "53a21be790f5e33a73eabf1ec5a3d1af5d9ee47b3aec3c1fb7296133638aeae0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/Root_Bell_Three_Families_V4.pdf",
+   "bytes": 532705,
+   "sha256": "f7caf75a8ee151f827ce95779bfc25d6de7cedb2593d6c04dea898eebe070758"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26_Working/original_README_V4_20261127.md",
+   "bytes": 3334,
+   "sha256": "722f14b1fbd7789b1817756440add9a7c0d14ea3ddad74b257dfbf0351ac2427"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/hypermatch_dn.py",
+   "bytes": 2951,
+   "sha256": "dd008806ef181a151a4200b2e73382d37b2b034c282c23724db066deccf872b3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/exact_cover19.py",
+   "bytes": 2365,
+   "sha256": "b577dd5d7274b303ee363f287c4bb4e76e33dfe667e72f210802f481859341c1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/exact_cover20.py",
+   "bytes": 2448,
+   "sha256": "092bbba8e441a86eb5bbbcd3c578e24b291079c7ebf95281e922df77fada9765"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/README_中文.md",
+   "bytes": 3578,
+   "sha256": "7992eb20644c3cc19f4f7a364425372dd462655ded8d6263c225aa22a47cc4df"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.pdf",
+   "bytes": 404517,
+   "sha256": "486da71eba0d85a504cf5c266563cf91aa252655575879eae0db77e0ba7941a0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.tex",
+   "bytes": 18131,
+   "sha256": "09c786abbd7ba4949413d6e07b3fca4902887e89121c01eb6e635dad6e9c1941"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.log",
+   "bytes": 22874,
+   "sha256": "42ab48df7bfe3f15ecc62dfc6b1ec03523687004b14345b2396f9e8cc6699b32"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.log",
+   "bytes": 23046,
+   "sha256": "06c4857f99d0ed393ebcf44de8e5c71d8bb8403102c9777cf467bb4e1fcffe0d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.pdf",
+   "bytes": 462802,
+   "sha256": "85dc04acc758c416b1be3f5ba01d1555488954950ff7ffa65c58318f7d2d7400"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.tex",
+   "bytes": 28678,
+   "sha256": "05b708fb32df902319b2dec9b5d1fce18d6528fda122855c3d46ccc44eb68381"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.log",
+   "bytes": 23703,
+   "sha256": "5f623370e1167db5d84bb526466b5c33d840226fb89d162f6e41ad2b404d7c18"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.pdf",
+   "bytes": 495657,
+   "sha256": "00ad06e6124f46bd8a8f47966237c0660d91aeea901e23e7131b67870ca4e1c0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.log",
+   "bytes": 24267,
+   "sha256": "f30ea145fd961ed21914bd524cf1a8fffc770628d1041dbb38483b8639fc859f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.pdf",
+   "bytes": 532705,
+   "sha256": "a8ac4b0773ca66423233eac8f7f7cb853e4b1ee90a716479d771e14c20d8e325"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/anneal",
+   "bytes": 26328,
+   "sha256": "2b95a32e07253c6bbd7cdbb68b521843ed04b29baf9e90360a548fa1ae84817c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/anneal_typeA",
+   "bytes": 22032,
+   "sha256": "5b86656dc8580c6ac9259822c22047cccf8b01565775c575ad2d1cf06d9af674"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/anneal_typeB",
+   "bytes": 26272,
+   "sha256": "4f04c7be9e9e43258d01872ce1f018cd8d2d5dfde3566c49b8ada18da66ab2a3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/Carbon.lean",
+   "bytes": 2266,
+   "sha256": "fc146144b72a498fc4fd57d1a376260dc823ad9e8acfd6b1bfec9828bb2966aa"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/Cells.lean",
+   "bytes": 1542,
+   "sha256": "aacd85f02a1933e7f85cf213b5787c2ee9e188699403210642486b14283e23ab"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/REPRODUCE.txt",
+   "bytes": 898,
+   "sha256": "7dcc2aa1899c2539f54d38610e486e5b047a378033c9af9e918403cf4d5283c3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/check.py",
+   "bytes": 1861,
+   "sha256": "4b9988547100d8c5f47617f62fbc5e11df0ab558967ae8d193172354c5e25f86"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/isomers.py",
+   "bytes": 1908,
+   "sha256": "5bb4aa2eb9407b204218e71fe5dd214113cc06419c69aaa2976511bad59aaefa"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/log_endpoint.pdf",
+   "bytes": 36229,
+   "sha256": "7eecf302f7796bb2edaf6962ee72ba67d0532935cf2739a416968e786f5c88ea"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/log_endpoint.tex",
+   "bytes": 2850,
+   "sha256": "4159a7eb94bb45a6ca0ee63cd6e9582b98e13a3b862a59cd31ec7680a35c743c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/paper.pdf",
+   "bytes": 75352,
+   "sha256": "80e0bf2700935ec6f0facd158cf2a219b20afc4800654d2b6c12b270e050054d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/paper.tex",
+   "bytes": 12815,
+   "sha256": "62f06382807e1123205b2fc810e0ffd8eac85af67816888f780c45f8c2e039e0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/chemical_trees_20261127/verification.txt",
+   "bytes": 868,
+   "sha256": "ddb075cae6884171e38a5bf9c8bcf3c39242c0418046e85bd31e99d5c746d4a4"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/ChainBound.lean",
+   "bytes": 7130,
+   "sha256": "fc8b5ddc52694252f32c91a19d34beafa2e4d5a8356b3a5fbc49f688fa32d13e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/ChainCrystal.lean",
+   "bytes": 3059,
+   "sha256": "312451775a3cf00ba366d96ab83b2fa722e05b9f6498694064356fb7964939c6"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/ChainForward.lean",
+   "bytes": 4156,
+   "sha256": "706e1be899b5c2045775181940582469d399bbd534907e8b66281de72f7e8c20"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/ChainJensen.lean",
+   "bytes": 2532,
+   "sha256": "0351347252765c71da5cc5702ebd9be2c298324c5ae5a1f243cedf467bde0957"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/ChainMellin.lean",
+   "bytes": 4311,
+   "sha256": "2270cbcb3b3c0db118b7e700f4ad0a41f8dee3273f81fe23ffe4aa773d62f667"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/ChainSquares.lean",
+   "bytes": 2212,
+   "sha256": "d8282df9d1e050fbb7fba5808606e7edca938a8c45aac0bdee7d7399d943a36d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/E7Certificate.lean",
+   "bytes": 4583,
+   "sha256": "2fb154bad1ba367919cdc7d8a4166c134eaee40bd06a22a9f25fcdcb218951cf"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/EightVertices.lean",
+   "bytes": 4705,
+   "sha256": "80445905b34350c08887db8fd3d055aee7e272c5e21d9761219a52359d039633"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/check_bell.py",
+   "bytes": 2837,
+   "sha256": "37bfe812e9a87b30c005ad7ea40f7ec2746177b5ee863fed02d74cb75ea0ec3e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/chemical_sigma_proof.md",
+   "bytes": 5531,
+   "sha256": "c1f87070c742b18655e31a1ccaad01415ec3c6f4ebca45e9d381b37bd522b28e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/verification.txt",
+   "bytes": 1787,
+   "sha256": "dfec63cd07ab6665664bf51c6cdb8493caabafd4842024aa20ebe438f0db2d85"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/verify.sh",
+   "bytes": 575,
+   "sha256": "1b6393264bf95becfcdb5934817072cfa1a017e3bc09e32e70ee26630847e4e3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果/crossfield_20261127/跨领域猜想研究笔记.pdf",
+   "bytes": 140018,
+   "sha256": "78b56a8b78975ea7198ddcf748d00ccd4bff52d667eeb5e51fdbabec72b4d0db"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/d26_anneal_extra.txt",
+   "bytes": 6144,
+   "sha256": "7f190e7cf1f5afe57cd0445fbe9408b455e191a3fd9d0c1ee0550a629cd82e35"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/d28_anneal_4k.txt",
+   "bytes": 6589,
+   "sha256": "30eae761631773097aed421b93f665136bf4835373c908035e7563a23f23b65c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/d28_timer.txt",
+   "bytes": 54,
+   "sha256": "8a300cd507bf66d803cf1f7bd2329f7b8aa6801c55b2b1774aadb79cd7760656"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/d29_anneal_4k.txt",
+   "bytes": 6055,
+   "sha256": "fa526cf25ad80c7fcb1ea3569761d6e10d6d29e6cce1eaa105939d58e12e8fae"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/d29_timer.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/exact_typeA_small",
+   "bytes": 16952,
+   "sha256": "5051f589772c8af8acadcb8befedca13164887261835b7f163b96860c63591b1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/lp_relax_dn.py",
+   "bytes": 1291,
+   "sha256": "14b9eff2464ebac188892aec7c55e4484366e04488028072f3aac5166c371048"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/make_v2.py",
+   "bytes": 12500,
+   "sha256": "15d6d8083c1102da6e43ad09df247c09b5bec48d47294fc9834b8203e9db2c6e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/make_v3.py",
+   "bytes": 6384,
+   "sha256": "0c159733c97a83badb0ebddfb345324cff763ae120e4f1297abacf9af145a97c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/make_v4.py",
+   "bytes": 9791,
+   "sha256": "e8788f2ec5f30a532d08a05c3fb15b1986eccd63d549e5b92eba0d785b56b287"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/paired_defect_explore.py",
+   "bytes": 827,
+   "sha256": "affa623b0dfa66feb32f4a507c488a4aa4716d5010982b390b79703001244bd8"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered/page-1.png",
+   "bytes": 265109,
+   "sha256": "6d4e580ed782f5e92524927fc5f8ca4cdbc97486aaf8f2da712944f85611009c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered/page-2.png",
+   "bytes": 277473,
+   "sha256": "194cd650316efc2539975b8558f3419f6bc6dbc53dd89f9b688ab86c405102a3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered/page-3.png",
+   "bytes": 261693,
+   "sha256": "3db24424527f34035427fccb204c0dd0c98c65d6235d0f0c7af12989467d53f2"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered/page-4.png",
+   "bytes": 344398,
+   "sha256": "0219127030527622b96656481a698806f1b75cab1d03462907c9251394413337"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered/page-5.png",
+   "bytes": 160772,
+   "sha256": "4c5d415be49d3d788da6be269e1eb4a547c49a110c6e90bf542b22d029c7ce28"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered_final/page-1.png",
+   "bytes": 229945,
+   "sha256": "4fc72e7d053f06d153a5d686c20211e58e8f263cf308fd3523fa95e155a666e8"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered_final/page-2.png",
+   "bytes": 240427,
+   "sha256": "92767083696d9b913cf7bbbfc3c1c05af93a3a65073926168442eecb9d6f285f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-3.png",
+   "bytes": 234786,
+   "sha256": "b0a4d08d9008f174031e45b9f36f0d9c422bef3ecbacbf8bbb6df1bf29a6d813"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered_final/page-4.png",
+   "bytes": 271302,
+   "sha256": "3af972920d9223f554ff783e29126cfdfd46b5c8b8ab546c149812c8b903657b"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered_final/page-5.png",
+   "bytes": 215695,
+   "sha256": "964ca449063fb7a6e70ac26e07a9b06b08a6851d9e797268956c41f27bc8d74f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/rendered_final/page-6.png",
+   "bytes": 146312,
+   "sha256": "44e60ecbaa7ef73f3fc4b7a45a84593682f60d88aae27b28d304f7c9bc211493"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/transfer_Dn.py",
+   "bytes": 2530,
+   "sha256": "b026339a29a5d6b8f5cb68f68c9d8db4a680c3664052ebcf9b67b586c5e4129e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/typeA_search.txt",
+   "bytes": 817,
+   "sha256": "d5f268db87795cc47d95bed999588f99ab82e4657748d1dbf6a55e576fe1962f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/typeB_search.txt",
+   "bytes": 755,
+   "sha256": "76e01cf55cca0e4f9a24b02b2148617d4c4eabbf7a69b549f343adfd0a8d98a3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_montage.png",
+   "bytes": 1150616,
+   "sha256": "17c6f1fda0fab243cbf0d85c1223bad264b14cd3f1e4509cd3673530257bd8d6"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-1.png",
+   "bytes": 242645,
+   "sha256": "555be1df9f9e53c5e34fac5d9cbbbf0cf8a30e98f9a22fad809a0c740e164b65"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-2.png",
+   "bytes": 228173,
+   "sha256": "83fca96da7b6d8b7a28485c1d793f511eb58467717d8a1f3c0d6f45ff5b81922"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-4.png",
+   "bytes": 271395,
+   "sha256": "5cffdf46d6b9ae0a88d150a070c6be2dd556912c4113f448a8f341eeb0470db6"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-5.png",
+   "bytes": 259551,
+   "sha256": "a9e49092f97e66d656240101c47383c7ab9ebd1879f2238d8729ffd31e5285a2"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-6.png",
+   "bytes": 214343,
+   "sha256": "274e54f2fbf4e99d0b73d4429e4d18da5674d3751f9a4cf889764592bf052cd9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-7.png",
+   "bytes": 282712,
+   "sha256": "bec20e9b36181ed491171214f3c8922e23911bd8d68645c688d2a01e42d316b1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-8.png",
+   "bytes": 215678,
+   "sha256": "22b3f8164732c8d3b0ac5a1bca294b4a7138518238d0e9f6c257133e5bc98844"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2_render/page-9.png",
+   "bytes": 165515,
+   "sha256": "1d6581f351bc0b1d87cf427fdcb805fb71112ff1bd86892ac748c6f75b0f80ee"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2compile1.log",
+   "bytes": 10247,
+   "sha256": "6f3c793864401ed1e6ce67f9862472bb25189ae2aff8cb1dfa1a7b3782790196"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v2compile2.log",
+   "bytes": 7189,
+   "sha256": "8607cd2634ba4f712bcfa1c4d17818e099c093584b9bcfd83a00154dd096e7cd"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_montage.png",
+   "bytes": 971120,
+   "sha256": "ca83c6035c696a305b2306a6b6105631859917e541a75e2bce129685e301ff89"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-01.png",
+   "bytes": 230968,
+   "sha256": "8e42406b898ad572a17e23f5233a76f912339f22128955708deb44f661272e7c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-02.png",
+   "bytes": 218661,
+   "sha256": "e1a9f06225c9217c5e50654c6a7d2a3b5191e2274e64b93e5ad997b804ca45c3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-03.png",
+   "bytes": 209933,
+   "sha256": "ac109e33b0dce092c39d9eefb3c28eb85a95695926ebe170c9affce492b1c3a4"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-04.png",
+   "bytes": 245857,
+   "sha256": "48ad71c46e447fe2142e89be96467b1a26803ecbb8b84f1d1e7f18c05f184d53"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-05.png",
+   "bytes": 235872,
+   "sha256": "c833e6e9861b0f27e44cba14edffbf6e58e4f60495e85f56d0fbc0bb59115f5c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-06.png",
+   "bytes": 193663,
+   "sha256": "c387f17c04f41c6192eadcf6d1a6638ef7c06b15ab55872760047ed634133998"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-07.png",
+   "bytes": 199442,
+   "sha256": "fbdd6d1acb887b650c9cceae61746b6914ccbb477de40344b0cb82d799963383"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-08.png",
+   "bytes": 234007,
+   "sha256": "68fba2c14666be6cb316b63acfc9165a3832b36480f7fd8748fd3295e44d2ef9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-09.png",
+   "bytes": 287314,
+   "sha256": "607c891a5d1f7f9ab4a79fa02d24fe63db0946b5ca93be5b16a2c90d9d1ad901"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-10.png",
+   "bytes": 210046,
+   "sha256": "0cb5f0f065b1ed3db3c59dd54d9e311b7b6afd7992153721bc38f7946a610e1d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3_render/page-11.png",
+   "bytes": 23811,
+   "sha256": "977f3edb8aa0995b08bf3196d85017296a054302633d0b4f823e49ad9375b5ba"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3compile1.log",
+   "bytes": 7714,
+   "sha256": "48195fb0abdcd0c6d4be8a2cd1fd265e1e655de71bb5da535b4d53688c0fa588"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v3compile2.log",
+   "bytes": 7632,
+   "sha256": "339b99eeac2a943be539bfbdc3c448e0e5b8ece0c435c420b84e55dceb09d580"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_compile1.log",
+   "bytes": 8449,
+   "sha256": "038f03d73d191a191c49d4a019d87164d4dfa81443f6b56773e941966143308a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_compile2.log",
+   "bytes": 8242,
+   "sha256": "cb153342b84fa0145a87b38f92ccf9f51aadd8c05a3a3acae52f8444e85b141a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_montage.png",
+   "bytes": 1153950,
+   "sha256": "65de371d540c656ad27ffa29b116769768daa540e8423604fc1d0eac22697eec"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-01.png",
+   "bytes": 184849,
+   "sha256": "1bc1df43aa338ec4d96a1d14279377e8b856b2024c02179aea7d140a71412968"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-02.png",
+   "bytes": 199684,
+   "sha256": "1f0ddd1084350b467d4e0eb3373c6245d7c9c21280dcb164f56fee3b061475d3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-03.png",
+   "bytes": 170863,
+   "sha256": "4635072fa4e9261e755e7e0e3ddd3f78570a411f46f9353a63bde96fa1a07c28"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-04.png",
+   "bytes": 213959,
+   "sha256": "423b14b7a801f97aaa60e527b20c17e069f01410dd79fdf8acf658be02a22ba5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-05.png",
+   "bytes": 181182,
+   "sha256": "3d1b5e6090eabfd3e17b0db420141eae23029e3de0be98e2f1a894b6b859f0be"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-06.png",
+   "bytes": 204040,
+   "sha256": "25b6ef9193ca3c95fca41a765a1356fbea8d8ebe2012f353a89ab6134743de38"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-07.png",
+   "bytes": 196481,
+   "sha256": "e27d6c0ff071efc3c50c730fe75a3a974d254e1f15a31eb31770dfabe991a5c9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-08.png",
+   "bytes": 163287,
+   "sha256": "33460a90d42eb6b0e67c06ec46c009e967a6454e63109c1966b8c4b88f2a3b5a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-09.png",
+   "bytes": 170081,
+   "sha256": "c1eca427d608ef5019fd593ac47e5928e7f15b33586956f63a86b377cbb09a98"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/renders/v5-10.png",
+   "bytes": 191928,
+   "sha256": "5c4a42bcf17606570fdad47790e8f404e093908187f3d44198822ba0dbe68581"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-11.png",
+   "bytes": 226587,
+   "sha256": "13e1b424615de7045096dd4d157810c09271e6f1ccfb0a4fc2306ce84d7fa4bd"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-12.png",
+   "bytes": 144600,
+   "sha256": "2d5c5daeab7cb21981643cafcc420947da2231c2e07e5de08b705c0b22cc4f3e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-13.png",
+   "bytes": 149540,
+   "sha256": "b5be2041fba3eb38b4e04bdd1048a73dbf6fb51b3ec4a376e5efff5ef3042efc"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render/page-14.png",
+   "bytes": 32560,
+   "sha256": "3526b7ebc3461d82854cc8e4b507b9bbc704233262477f766643807522643931"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-01.png",
+   "bytes": 207898,
+   "sha256": "eeaa6f1652aee3ebb77002b8bce614595c3d9dabf9e4d098e46a18fef98c2428"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-02.png",
+   "bytes": 229058,
+   "sha256": "6a54cebe1e00002e22e6cb5f938125dd880a819024b6206e0299c442fa625be0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-03.png",
+   "bytes": 193129,
+   "sha256": "0c2f9b5cecc7b75331afa734bcf44a4feb5450c19af753465a2ac926523e5bae"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-04.png",
+   "bytes": 247350,
+   "sha256": "26c816d96f1a59c4b4c1d866519ec28b04ef78ec915dc6ad38f0189785105324"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-05.png",
+   "bytes": 212213,
+   "sha256": "b0c6b0ad4fb5586f9a476b081aa70fbc45a24095a0e71643ad0a35298661fc85"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-06.png",
+   "bytes": 235019,
+   "sha256": "1bac9f19a1f3b662b1b6c221832881ee6cc745896ea72c364fe62aecaed5934c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-07.png",
+   "bytes": 223279,
+   "sha256": "9efa6720819cd8940c9681c01dd851413c30ed5b9a82d45898fb9baa0ef303bb"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-08.png",
+   "bytes": 184843,
+   "sha256": "03f201c5bd92a802a093c06e3859ca527a6d49b4dfafb1b730a94413a94ef849"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-09.png",
+   "bytes": 194154,
+   "sha256": "67d9bdc8a5a481964f8851b16f6adb7b6713b8146010171c5721b5fc4312e556"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-10.png",
+   "bytes": 219966,
+   "sha256": "54320bcdeba8acaa9a21907d746c1dddddd662c451c9e2af6c528ca680eef861"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-11.png",
+   "bytes": 262446,
+   "sha256": "394e5200e942e627a0f37a22f644218a6d48a94a1b0bc887ce35c97a22adfdb9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-12.png",
+   "bytes": 163906,
+   "sha256": "13314ac25865bf00c97e95b4ab158464f5f149135cea3dd7ce7f21d49032313a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-13.png",
+   "bytes": 178823,
+   "sha256": "08c019387a9e968d8acf7deee41b72bc07425b4a12b2481dc284a5c0fc5064cc"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/v4_render_final/page-14.png",
+   "bytes": 37298,
+   "sha256": "7dcb99236631d080938f86865b9343e7c252eed24b351ea9a8bc7625c738c536"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.log",
+   "bytes": 24212,
+   "sha256": "affe51a5afde7bcbd6b1e808de5ff152f12320edcd153ef82bdbb5bbc8d5b079"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/build_pass1.log",
+   "bytes": 8137,
+   "sha256": "bf0843bea132663b39e313e0ad0194594fec3041d751c8df68197f8e4d2f733b"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/build_v5.py",
+   "bytes": 9600,
+   "sha256": "926753306799ce4457794a49fe6959dfb11a75ee46b7f85259b08fc6cc23895e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/renders/science-12.png",
+   "bytes": 276469,
+   "sha256": "b9e75147433283c16abd329e4916b777d923728764d0ea222648d5548ff07705"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/renders/science-13.png",
+   "bytes": 251447,
+   "sha256": "df24ece8a869c2f94c378c61dd8498a5860354e2f577001dfaf6971bab21c2d1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/renders/v5-11.png",
+   "bytes": 226110,
+   "sha256": "dc641f89f00673194a1b85f65366ae0e59d5de4f62769e7b4c7fb3aacfa60acc"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/science_resource_audit.py",
+   "bytes": 2383,
+   "sha256": "005bd05f8d8f28be115991bbd24395bc4be33afa41137479b934ccaa638b5847"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/v5_text_check.txt",
+   "bytes": 59710,
+   "sha256": "62babad9949a820916934efb4431b4af2675a424ac567b733f5300b9c2aed755"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.log",
+   "bytes": 23563,
+   "sha256": "1be581341efd00cb6a0b19f359dfd001f53ffabfb8b571a2f6efcd66026436cf"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.pdf",
+   "bytes": 479668,
+   "sha256": "ab352dd71485d08a254f81d8829ee5ff28bd8831fcf616d07bc565fc91312454"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/build1.log",
+   "bytes": 7205,
+   "sha256": "012ed720a1e19342f5cb5ac4dd5e085450f279c0c83ff1df19d0875cc235389f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/build2.log",
+   "bytes": 6997,
+   "sha256": "adda06653b87d3eaf81ecb4952ad28eb490f582720e041e302dfa9193be8bd78"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/build_fixed_dimension.py",
+   "bytes": 680,
+   "sha256": "6de03a43db7935c2a8723a82da3d560af1814359e17d4defa3b154abaad2dc0e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/opt_rank.py",
+   "bytes": 1094,
+   "sha256": "457e39e1d63a1906689143f594a24147b19cead8abfb7771d16f55af62460012"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/prototype.py",
+   "bytes": 881,
+   "sha256": "82c6c6eb5024923bb4fa6443415e84bbb79ce00229a5e389d25924d1a73923c9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n13.npz",
+   "bytes": 1234,
+   "sha256": "9e9699f0a46cd5fc8e587ba8c2f266ef395c0212be2f6ad9381ac3ba61dbb5e9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n14.npz",
+   "bytes": 1290,
+   "sha256": "865f23fdfd12516d7f44fa6a662dcd5beacf5824d284e7313bca8ecdc6e21422"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n15.npz",
+   "bytes": 1346,
+   "sha256": "60739699557711bfbb1da6ee292c5112fcd5c0bff4c287ce056c0e81cfa51df2"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n16.npz",
+   "bytes": 1402,
+   "sha256": "95b565ca4c57ebc432c0008daa9fac9bff502bc781b9561d640270b9eb72827f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n17.npz",
+   "bytes": 1458,
+   "sha256": "880514c6a8e0232350b49fb6fd0549b44b34b67dc9e85d8eccdeae76ad7d7b73"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n18.npz",
+   "bytes": 1514,
+   "sha256": "dd3d979da837392785384fdfba14d0af328c7930b51802db74151710d4e2c0ed"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n19.npz",
+   "bytes": 1570,
+   "sha256": "aa34d147c7b35d269cdfe889f29a992b2fdb3d214aea09d304486ed6696f812f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rank7_n20.npz",
+   "bytes": 1626,
+   "sha256": "4928639f06e45104569aac368fbdaa6fbc623423923df69a6a38069565932b1b"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered/page-1.png",
+   "bytes": 273985,
+   "sha256": "37475a6cc740728baf7c2a735b2b00d0298d5a880edb59147fcfe954e1205326"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered/page-2.png",
+   "bytes": 246051,
+   "sha256": "20d9b15bc1851e6167bd08560c17184690b6cbcc79c3dbd6f72cd0484281bf29"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered/page-3.png",
+   "bytes": 207902,
+   "sha256": "29f7ba3bbafec85361b52405e23c4e57ba36220312eb99cbf650c32706b06d3a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered/page-4.png",
+   "bytes": 336934,
+   "sha256": "ca44773ad1b0e9050aa2e4aa2b381939d017cbd36bf6aad7d3d12acbf5449e82"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered/page-5.png",
+   "bytes": 201099,
+   "sha256": "e6e4af63c543d4f366493a3ab53a7a36cac1aa3a476805e259b13bffdf2ae279"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered_v6final/page-1.png",
+   "bytes": 263738,
+   "sha256": "4e1297c009279d822870f239fd2039ed91520814dd993ad3ae6bbfd7ecffa4b7"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered_v6final/page-2.png",
+   "bytes": 239076,
+   "sha256": "5a2ec92454c3ea4f6e9a28501772a4a011873da42088142ec47b27956e709842"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered_v6final/page-3.png",
+   "bytes": 211473,
+   "sha256": "6fa5ddefb69c0c9944dc428c284821e21274100e2386a1ad93d0d0914d80dc6f"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered_v6final/page-4.png",
+   "bytes": 286747,
+   "sha256": "efed2170e93ab55e827a8851b0ed15a80eeb67ca01ec755aa0dbfd47f72fd6d7"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/rendered_v6final/page-5.png",
+   "bytes": 255650,
+   "sha256": "d5cbbaab4080a167911f0bb46960deb6580a48cdcf193ea76b94256f2458bad6"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/search_small.py",
+   "bytes": 849,
+   "sha256": "2b7a37d935cb903e383584e6019c5344547c99108596e3a4000f8938b1470e9e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/test_eta.py",
+   "bytes": 2880,
+   "sha256": "768c2ef275aadf4e36c6c9ff6d0ac3db9dca56b64aebf2ed6e388b6222745f5d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/test_infinite.py",
+   "bytes": 1101,
+   "sha256": "695d34081148fc475180b2d8190b61de2a1dd7837459de37674bc75e10522d31"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.log",
+   "bytes": 22943,
+   "sha256": "cc3b7697767981a06bc36811b1fd19db9854649f8c747478a890535315c29a9a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/final_montage.png",
+   "bytes": 408474,
+   "sha256": "32300487b806d2e0f762d39cb9553753e2194c70432d2d5cfd37c5beef714bc2"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/montage.png",
+   "bytes": 570684,
+   "sha256": "583c391090606fad8bb8ef624adce47e68d65460f846d9a396210e8fe3a05cc8"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/optimize_k6.py",
+   "bytes": 1446,
+   "sha256": "7f2711618afc2e3b329e5fc14ae57eff5b3dc3df079dd4de908e2d869a563482"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered/page-1.png",
+   "bytes": 248545,
+   "sha256": "0341cc2bfac202ba5928a221bee85e05d91bb934eaa32069dad0ba83dd3541fb"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered/page-2.png",
+   "bytes": 225799,
+   "sha256": "3fdf3e9762e1649e64a4d823337a02c2dddeaebd21d37692506084ef0ba48151"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered/page-3.png",
+   "bytes": 241200,
+   "sha256": "542ebf47dd16878a64e97781d3a3f176958d1f5be924ac52d60c4408b2bfbd61"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered/page-4.png",
+   "bytes": 280221,
+   "sha256": "7d080947e8deb58c1356d1e0728e0e26e7ffb4463eb4dfd51b7573e3b2f94078"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered_final/page-1.png",
+   "bytes": 210116,
+   "sha256": "65e58a8f66c0e67d20cc1fa49d5da8c26f386241450f95fdfbbe8964de7df358"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered_final/page-2.png",
+   "bytes": 194273,
+   "sha256": "ee18687dadbbf2bb108dd30b61e8899f7968511395b1672347f0f6d45b20d760"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered_final/page-3.png",
+   "bytes": 203237,
+   "sha256": "9abf76a724371a70eee0ee0826ddde29b929833ab9511a01ccd73b4418d1b97c"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered_final/page-4.png",
+   "bytes": 258469,
+   "sha256": "ae709acf8508de9c710590b9acabe82c546bd8d3c906e80e067a72706d1dccac"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/rendered_final/page-5.png",
+   "bytes": 122572,
+   "sha256": "c6f6a0eb4a49e3ec175fbbdf2dd2f8b3ae316993625e288f0e083725fd0f26b8"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/scan_physical_ququart.py",
+   "bytes": 2700,
+   "sha256": "6be7de4e6dd51aff00617f688befbbbe5da9508cb17e618ebbd2659ff405725a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.log",
+   "bytes": 22327,
+   "sha256": "38f464f4fb8460ddf096d45d754719745b134347eda676c93efeb3cfbc7b41bb"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.pdf",
+   "bytes": 306132,
+   "sha256": "0ecc6bcec4096c2a817efb1fc0589282bbd1d6729f6051b8f7d5d4ce0f91bf66"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n18_candidate.npz",
+   "bytes": 1370,
+   "sha256": "b66a49532b9d836c7ba01e3b59a35649dd2d944848af9dead944f9e2e3dafb7a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_candidate.npz",
+   "bytes": 1418,
+   "sha256": "15d644425e14d1c3acb17159bfeae1290b69217f846be0ee9ff4677fa59cfe52"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n20_candidate.npz",
+   "bytes": 1466,
+   "sha256": "8327c7a236b09012ad8df4db42b054cdd62273a65ee7210884bdda991a1724a5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rendered/page-1.png",
+   "bytes": 198461,
+   "sha256": "823c6069c789f768bec1e49c6908d05c5dc6f2cf4ec48fdbe829d7429a43e674"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rendered/page-2.png",
+   "bytes": 188609,
+   "sha256": "e2ff6d60f1af2443fdc094daa1de5d4579ee90d7b4ce07b8e46e6b8af84bca67"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rendered/page-3.png",
+   "bytes": 265419,
+   "sha256": "eec82ce7786e1fa332ad4bb65d7b3ca149c90e01d5836482c26d3126e94a9258"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rendered/page-4.png",
+   "bytes": 195819,
+   "sha256": "f772162b87db3096c51b986796d163092356ec7426c0d4660a9f9831344d249a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/search_rank6_n19.py",
+   "bytes": 1364,
+   "sha256": "3be96b9a3ce345499a384c6751d6ca466023037773bcaef3d5ef9ab2f0ee5f28"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/d4_opt.py",
+   "bytes": 1948,
+   "sha256": "70a91ed52588792c662250ed259125d4245610a42ab2c583cdd924d6fbbb48ac"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n10.npz",
+   "bytes": 3066,
+   "sha256": "0b325d299f67b7b70d8ed8314e33057ebff25ed43d690b252ecf3437c7242ab8"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n13.npz",
+   "bytes": 3834,
+   "sha256": "b4861a27dbdefcae7dc133a8a7243c872f6d95ec03009fe090251c928d86f8cb"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n16.npz",
+   "bytes": 4602,
+   "sha256": "eee718c1ac1fde7484e6a632e7a289e7e8819e332ad6ea0e3644f8503264e8b5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n20.npz",
+   "bytes": 5626,
+   "sha256": "50b9a3d912af9dedf5d0e48840d1c42112ab44ad261abf449ecbbf4501f90517"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n24.npz",
+   "bytes": 6650,
+   "sha256": "2e57ce8b10956a63449fe35f248c15f6e97b7df695d29437c78238876ea26bf1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n32.npz",
+   "bytes": 8698,
+   "sha256": "14b06a48eb0f8a9dbb68dbc6cf52e6a2b44386d80b53e5ae2b2e06e24c578e68"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/q4_d4_n40.npz",
+   "bytes": 10746,
+   "sha256": "9a5d2d8b0ad3069b0a4dd9f95a5a5adcb4cc3b4273f5e78b12dda81e06aec5ad"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n20.npz",
+   "bytes": 1466,
+   "sha256": "cc907adb4138abf94292b5768be7f0f1a8b1e0fec17b79c3cfa79415183da65d"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n21.npz",
+   "bytes": 1514,
+   "sha256": "6f350b1e154f0a7c087e1fb496fa0aadc253689b05f0722ed9e81af1cbdc24e9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n22.npz",
+   "bytes": 1562,
+   "sha256": "3096ad880d2f1dc75ee3e93572700be5e0c1722aaea51cd967ef4dddb3aa6347"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n23.npz",
+   "bytes": 1610,
+   "sha256": "c638039e2e3cfd28e5e1eeb5498cb18488b2ce33909381231d76f45f090c4cec"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n24.npz",
+   "bytes": 1658,
+   "sha256": "0742dcbe8f2d3e3710eafdfbd5575672b2d809af7dcc43bd2d03474c20b72afe"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n25.npz",
+   "bytes": 1706,
+   "sha256": "6465adcaaf9e007c44c52c9fc02798bc370a1de7d3a77e7fbc37bb4dc5baf8de"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n26.npz",
+   "bytes": 1754,
+   "sha256": "1de951691f0b352019d289936308808aafde7b0edd2abe953b9aa549f8f15b95"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n27.npz",
+   "bytes": 1802,
+   "sha256": "8bc318b1e683f71e92128c06b9ebeb23ee8e1e3ebb29682c972ba071c821f4a3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n28.npz",
+   "bytes": 1850,
+   "sha256": "903ce3ed13fddadb98d49358abdce3c5ec4164d8f07de8de5bb8535d5e45beb1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n30.npz",
+   "bytes": 1946,
+   "sha256": "c5c626a279b8d8210502195e9d372db47d94ccb53769954ef18a8d50c67bef77"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n32.npz",
+   "bytes": 2042,
+   "sha256": "3f1614cbe7deff0445e94a3ececb30ebf33bfdb066b169ca7fa93df22daf1520"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n36.npz",
+   "bytes": 2234,
+   "sha256": "adda7431a892e1d53344ff882ce65fb302520c96e59db0de93f369f5430a45ea"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n40.npz",
+   "bytes": 2426,
+   "sha256": "50addc5e5edfd47f7340fa339d3878a6e2599a1081791e802c3a94cb9bfb6145"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n48.npz",
+   "bytes": 2810,
+   "sha256": "4fe0b0f25a093c172cd3bbfb7693e398cb6ab1244fc920508c805c7ecbf2c1ca"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank6_n54.npz",
+   "bytes": 3098,
+   "sha256": "4b3bbebc43e0c518868b472320a406df26fa6cf17159317e32eaf6bf15150b82"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/rank_scan.py",
+   "bytes": 1473,
+   "sha256": "6f2d4b55fd97839e1c3f02690c9f3dfe1e12ed079111cc608f489fafba1328b5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/review_20261127/chemical_trees_20261127/log_endpoint.txt",
+   "bytes": 3020,
+   "sha256": "35d87ddf15f11313c437d662b461803ba8f9cf99a425d91568aac92bc6257e7e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/review_20261127/chemical_trees_20261127/paper.txt",
+   "bytes": 13545,
+   "sha256": "e25f052aec964cac1a111d47bdc5b528b26c3bde15093eab58772cf8e8364b0e"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/review_20261127/crossfield_20261127/跨领域猜想研究笔记.txt",
+   "bytes": 11619,
+   "sha256": "9c947c7c6522550d8bd7b5a50720b44956146d7484d9b4511920e42c14b13524"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/scan_k6.py",
+   "bytes": 432,
+   "sha256": "312b0407f4963921cec19507bed80525ea05eb5626efaa3ee532918e179208a9"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/ARCHIVE_STATS.json",
+   "bytes": 576,
+   "sha256": "d6972bd0bb5645fe76a7e58da0694abe5bf6cd1069fc742ca483fe0076dddfc5"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/DUPLICATE_CONTENT_GROUPS.json",
+   "bytes": 4879,
+   "sha256": "105a59764cde44a910840ee11219b810f8b31c0ad48d165d1bf066848bc4b1b0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/FILE_MANIFEST_SHA256.csv",
+   "bytes": 61082,
+   "sha256": "0248bda03704e0f82cc3aaaa6d4fb1f6f9962b2d732dea1fe3ed2d00fd575f91"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/README_开始这里.md",
+   "bytes": 2917,
+   "sha256": "376fc3fcb00bc8ca5b2e0aa9f3ea80ba704d79ef7fc080d709f6cde4560df186"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/SHA256SUMS.txt",
+   "bytes": 40975,
+   "sha256": "ae600505ea9a9b75af110a9b7f101b60b1ea4ae79cbfd6b1a4a7b106628afead"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/build_archive.py",
+   "bytes": 13339,
+   "sha256": "b43cd63f8efc7b26189c56f92bba731fa3be404289b33435b5c62a7f35d71809"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/研究脉络_发现与未解问题.md",
+   "bytes": 3646,
+   "sha256": "5dcec86bc417217fd537afc3b4cb505c15c62f567901dab8090527c5700a05d4"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/03_目录与研究记录/验证方法和边界.md",
+   "bytes": 1921,
+   "sha256": "3885fa47edfb2422d42f54e1926de4e9c86255891c51bcac3bdbeeade9bb42d0"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/STATUS.csv",
+   "bytes": 334,
+   "sha256": "ae88c80594ead185c3433801ebab3b9f8fdb6b8b1a817ec6759d1a28fb39491a"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_advance_verify_dn.log",
+   "bytes": 1070,
+   "sha256": "97fbcc412243aca11165bbc2fcf5763b6138d6b26fe8b3396ce556c9cd8e9fdd"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_advance_verify_dn_open.log",
+   "bytes": 195,
+   "sha256": "4cd9e8af00a88749c25709563b85ca8dc0d9d99d6ecc82d662df3a990c780194"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_advance_verify_dn_v4.log",
+   "bytes": 935,
+   "sha256": "b2030f6f9f51b8f115a2a07b88a232f73a182cb35b58188008555fb68b4fa5e3"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_advance_verify_typeA.log",
+   "bytes": 1000,
+   "sha256": "a9489e1e465ca44cb829fc9b5047d302b4daff98f72bef28f7d5a9ba671700da"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_advance_verify_typeB10.log",
+   "bytes": 894,
+   "sha256": "b11752f49c950b737ca60611752940e75c783c45a16ecb18d3e9d9caa2db1d90"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_v5_verify_science_v5.log",
+   "bytes": 1425,
+   "sha256": "d9d7846259a178755de89f8457ad8a0a8abd6e37d8688ac48e85afa50ae86702"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_v6_verify_fixed_dim.log",
+   "bytes": 1285,
+   "sha256": "e7e3712ca026039ec34c7590d383714df6ebbfe1b852d8143099f6f4a8350165"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_v6_verify_infinite_d8.log",
+   "bytes": 2937,
+   "sha256": "4d63838b20d69c5f61782bdf078c1703b00e144b578f19a66e33c4a241cf37ba"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_v7_verify_analytic_bounds.log",
+   "bytes": 256,
+   "sha256": "a52fc5ac6680dffc0a8d36cacf4aa54b25202ccc1b8474656f6eb8a3d6feff58"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/V7_RANK6_DEPENDENCY_RECHECK.log",
+   "bytes": 2899,
+   "sha256": "6fb79fe2098d61ef8101102b5ac08e9aca847a2e33ed17f232bacd8d5045ecf1"
+  },
+  {
+   "path": "v1-v8/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/04_本次复跑日志/bell_v8_verify_v8.log",
+   "bytes": 540,
+   "sha256": "181c1aa664faf401d110682065bd53f7be2ad29011bcd8cba0dac1c7f5fcfacf"
+  },
+  {
+   "path": "_archive-meta/Bell_A_Master_20261128/ARCHIVES_MANIFEST.json",
+   "bytes": 7430,
+   "sha256": "c42241914a7311acf062bee3da26271c3e321d6f8e7fef071b7042ef1d221ac5"
+  },
+  {
+   "path": "_archive-meta/Bell_A_Master_20261128/README_总索引.md",
+   "bytes": 3075,
+   "sha256": "4fb5b40b7313bdf83b31949a6e8b6355bbb74e3c978c110aa7a3223b0e57daeb"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D13_D14_Tangent_Deficit.pdf",
+   "bytes": 243339,
+   "sha256": "7cbe411f291beccc675f09638f03fa3ccb3c0311fe01eb83e40f12501a30b0a7"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D15_Spectral_Quartic_Certificate.pdf",
+   "bytes": 299990,
+   "sha256": "0917753f657b053855253a8bb04f2f6219321f53a3390989a7d5f6c923a72c1b"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D15_Spectral_Quartic_Certificate.tex",
+   "bytes": 7585,
+   "sha256": "c18e4a5ff69ca402145354255cf662ba93c82c36b1ee295880643779c916083e"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_d15.py",
+   "bytes": 5187,
+   "sha256": "ca2619a441c5870ffd423db6ed7357260bfe6ebc5f91d5616c4f32a31ec8ce6b"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_d15_independent.py",
+   "bytes": 1136,
+   "sha256": "0822780ef5b73e33bdfd1a507c1bc22eff5aa84a3bf8cb3881f9d7eeea2f111d"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/stress_checks.py",
+   "bytes": 1011,
+   "sha256": "a71fd92673c46ffa861997839d1617e2824bc626306e096c522c2e108cd65e8d"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_RATIONAL_CERTIFICATES.json",
+   "bytes": 5111,
+   "sha256": "7be046635f0051cc82a3b1fed4ea0a424e45b9cf3b314f91a332343f24f25fc8"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D15_RECTANGLE_CERTIFICATE.json",
+   "bytes": 143622,
+   "sha256": "be52d8bbd15d64457baf77430c2198a02c237be2cd77734d7d190176e9ea5a51"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/README_中文.md",
+   "bytes": 2619,
+   "sha256": "3b1229f36c98851d501686f6fad70759b1b924f4941a0bb6e704e5c8adde0306"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_v15.log",
+   "bytes": 230,
+   "sha256": "bf4c6029891bfe8d981e44e975e019c3b967ef61156b819285f6caac276e22d4"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_d15.log",
+   "bytes": 254,
+   "sha256": "b7790135ac966e94c2da56d15e83d288f563175e3932b4a1f5564aa944d1eb64"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/independent.log",
+   "bytes": 88,
+   "sha256": "fdcf3e3e2a959496dd8c990bfa6d69b84a3266a55cd87f6f5f5ccec0873f3c32"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V13_Schmidt_Number_Witness_DEPENDENCY.pdf",
+   "bytes": 406901,
+   "sha256": "29a58922dade8d9f3103d8e7e63251222939b440cd0ecead4866518dcddc9c32"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V14_D12_rank5_DEPENDENCY.pdf",
+   "bytes": 262025,
+   "sha256": "9a33f30a781c9d37356ee9922d12d1a8e76e2e238dc42e585914ec714f163190"
+  },
+  {
+   "path": "v15/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/SHA256_MANIFEST.csv",
+   "bytes": 1678,
+   "sha256": "79563e7949165d5008f14147178285f7649518428b7f800c5fb225b2594643b8"
+  },
+  {
+   "path": "v19/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/RUN_ALL.log",
+   "bytes": 828,
+   "sha256": "3278160181a361417e4406aa7f96c8d7dba4dac52a463b3a0dd2d5df00e8f71e"
+  },
+  {
+   "path": "v20/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/README_中文.md",
+   "bytes": 2295,
+   "sha256": "c887be4be9233c0a0745f658500691584cd043f7435eb1e8242e721c89e80972"
+  },
+  {
+   "path": "v20/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/VERIFICATION.log",
+   "bytes": 786,
+   "sha256": "ce8948af1814d6ae247872ef500501210ec6640d3decbe36cdad96b4d0366a86"
+  },
+  {
+   "path": "v20/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/INDEPENDENT_GROUP.log",
+   "bytes": 803,
+   "sha256": "64347a1135bdabf117a909b114dd4b903cbea6391ff59e8b0469f1b4308ff937"
+  },
+  {
+   "path": "v20/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/SAMPLE_PROTOCOL.log",
+   "bytes": 362,
+   "sha256": "bc84a284720f4b4cbc17f0fc082a18d878bc168704fd5f40deae4d5a2ca48e5b"
+  },
+  {
+   "path": "v20/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/CORE_SHA256.txt",
+   "bytes": 517,
+   "sha256": "8ece5d5eb824b33c526400f7956781fadf78f8f9751c4c96661b1a2f72dd8dca"
+  },
+  {
+   "path": "v20/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/exact_check.py",
+   "bytes": 802,
+   "sha256": "dc0bf8f518ea2e1870496d05d32bd311b87df72e8467730c2d973878162e84a5"
+  },
+  {
+   "path": "v21/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/README_中文.md",
+   "bytes": 1832,
+   "sha256": "501c4a7bf00c5a9b079c45763191fa65c35763c1fc22e4b5408b2547b57ee450"
+  },
+  {
+   "path": "v21/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/VERIFICATION.log",
+   "bytes": 624,
+   "sha256": "298daaf3071223be3cd7d32ee05fe30d2612849e719143dc4837ca94ea2ff67e"
+  },
+  {
+   "path": "v21/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/CORE_SHA256.txt",
+   "bytes": 299,
+   "sha256": "f479c37e65074990afbd2bd4759c8c3721d035b38244034b00e61c55224667cf"
+  },
+  {
+   "path": "v21/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/full_group_orbits.json",
+   "bytes": 202,
+   "sha256": "09a96ea14c7980ae34de363da1c68736d59262ba8c6963d6459599e76be2a699"
+  },
+  {
+   "path": "v21/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/check_extension.py",
+   "bytes": 923,
+   "sha256": "618e825fc8d4aff92ae1eeec786544db43ae16c289f65ae74de07c2dd5e900c0"
+  },
+  {
+   "path": "v22-v25/Bell_A_本轮高影响力候选_V22-V25.md/Bell_A_本轮高影响力候选_V22-V25.md",
+   "bytes": 2670,
+   "sha256": "6a4871cc0e4157c2939333eb799ff5b596f89a3eca1c2cb82c79dd2c9b055091"
+  },
+  {
+   "path": "v22-v25/Bell_A_本轮研究总览_V22-V25.md/Bell_A_本轮研究总览_V22-V25.md",
+   "bytes": 4563,
+   "sha256": "600355f0ce39fe48fb224e776dd5bfaef949ac180dddaa7b8b08a357d4c6fb01"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/CORE_SHA256.txt",
+   "bytes": 822,
+   "sha256": "dd4d9f95183a30c201c66ce0351efd23e9c750fb4e4895a5382e38f0c1a5d023"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22_New_Results/HIGH_IMPACT_BRANCH.md",
+   "bytes": 3107,
+   "sha256": "484c581d7756b4577acd3f90e681723fad16200a0713fd71fbf37ca515bab2c6"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22_New_Results/README_中文.md",
+   "bytes": 2002,
+   "sha256": "46ef1062d0eeab933c7518b82fc7d40dd21ad3c158fd70c29ba4f9e99ae3677e"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/SAMPLE_LOCAL.log",
+   "bytes": 341,
+   "sha256": "f2f5cd1f3f7894e3abd2c4ec8704e84ce3468d8cd7634134ed9c6072f12679a6"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/SAMPLE_ONEBIT.log",
+   "bytes": 342,
+   "sha256": "d0cfb2f93e60b1fef6c1906ce2f7915e14cad9e39864c0652968325b0a8dfab4"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22_New_Results/V22_PROOF.md",
+   "bytes": 12162,
+   "sha256": "1eeed1d55dc4a57c995c79f0e635ab6b9df7539d25f52c41a5a96d937323999f"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/VERIFICATION.log",
+   "bytes": 1190,
+   "sha256": "c9496ec72858819e39a0195a84e81d486f4e0bd9b12f60d24dd0cabff580ca2c"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/orbit_scan.py",
+   "bytes": 1982,
+   "sha256": "e8fbb8214c3a0239b81a445e530198a43f419564e19da42df725f67965e90351"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/sample_v22.py",
+   "bytes": 4723,
+   "sha256": "3e5c0cada69435668842ad9e422f888dbc3a8ed51c88bfbacf382133b5eb841e"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/strategy_A.json",
+   "bytes": 2753,
+   "sha256": "8ebe4493cf911e9126ac83f07f089bad295a8adb4c0d03ad052e76d81957a642"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V22/verify_v22.py",
+   "bytes": 8108,
+   "sha256": "8f1ef7052019c2d69f84ab042e5fd137b77e85239dad75649ef157e52c31bdd1"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/ADE_LOCAL.log",
+   "bytes": 1912,
+   "sha256": "3084304329c0f601f499c2f08be317bbd65fbd88e0ecd5449d7e0b82f210656c"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/CORE_SHA256.txt",
+   "bytes": 751,
+   "sha256": "305614cc22602cddc067d09b15fd20005abedb652472a8eb820fe8d2580ac6af"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/E6_EXHAUSTIVE.json",
+   "bytes": 1657,
+   "sha256": "f636a27af36967dd159724f55a48d9359467487d1a9562e7dcde4435bb99bdd8"
+  },
+  {
+   "path": "v22-v25/Bell_A_V23_ADERoot_Communication/README_中文.md",
+   "bytes": 762,
+   "sha256": "ee21b05fb6c563d6803cb5693dfa18db3824dda1f96680a6324c52cb4bef04b3"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/V23_DN_THRESHOLDS.json",
+   "bytes": 4774,
+   "sha256": "010dde23511c924429d26b99a1879e75b18dd004eb1a43bceb525cb3be12ff4d"
+  },
+  {
+   "path": "v22-v25/Bell_A_V23_ADERoot_Communication/V23_PROOF.md",
+   "bytes": 7015,
+   "sha256": "a3170f98d7be83fe54e5d6f5349d35a481567edc40986dbd997ec5ea7ba206db"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/VERIFICATION.log",
+   "bytes": 1464,
+   "sha256": "1dd8ee3aa5755d7c7ccf8b887b0a9cbaf3cd4a457b36dd0b34b5191075b204fe"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/search_E6_onebit.py",
+   "bytes": 1941,
+   "sha256": "d699cebe926942577b523591571223234fdb1eef281a8ba84013042a1154e78e"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/verify_ade_local.py",
+   "bytes": 4411,
+   "sha256": "97d4768f84118df135f44e3b21f419943c02f0039641f9f988b6cbcdc82004ef"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V23/verify_v23.py",
+   "bytes": 5464,
+   "sha256": "ccdf7cd42908a9222c6fe6d85dfcda729aa127930941e996513c05fa73bdf91a"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V24/CORE_SHA256.txt",
+   "bytes": 507,
+   "sha256": "ca0ac7f4970ff10d3586846b9f2fe5e1c15d140081f470f2aa3b60eb27ad7618"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V24/FINITE_CHECK.log",
+   "bytes": 537,
+   "sha256": "00ded8a243fa7fac115089634d023c393c948ddefec45dc85f4f167f0c19116b"
+  },
+  {
+   "path": "v22-v25/Bell_A_V24_Asymptotic_Proof/README_中文.md",
+   "bytes": 1030,
+   "sha256": "6b46c0333cef3c6d8d7ec159344a6e3f8131bf0f108b7f2a37a0ded06a797ab2"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V24/SPHERE_WITNESSES.log",
+   "bytes": 739,
+   "sha256": "711421da6e4804083bc03c323c5fe1a56fb4055c857aea499b3e5237b05b91e5"
+  },
+  {
+   "path": "v22-v25/Bell_A_V24_Asymptotic_Proof/V24_PROOF.md",
+   "bytes": 7034,
+   "sha256": "3a1d67da31c8066a91cbffc6d9b20051ea8116434b09941eb949c4e05da0c2bd"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V24/spherical_quantile.py",
+   "bytes": 1362,
+   "sha256": "136ab71478744969ca96a3ceef35a00fbf957fbfce317b107d53d092bc4fa5af"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V24/verify_v24_finite.py",
+   "bytes": 1488,
+   "sha256": "906a46060dafad61a3585ad6b73435a908b414f2d7e1065f82802244df263b60"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V25/CORE_SHA256.txt",
+   "bytes": 582,
+   "sha256": "36910fc33cd5f4425e203ba92f6a5337b7e29825da96c9f660797dfed491509b"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V25/E6_EXHAUSTIVE.log",
+   "bytes": 344,
+   "sha256": "935eec685a08380c150ea448132eb44244c06e5fe7f517eb2b923d35774e807f"
+  },
+  {
+   "path": "v22-v25/Bell_A_V25_ADE_Complete_Communication/README_中文.md",
+   "bytes": 1316,
+   "sha256": "bb1a30f2c0640a1de560ae10808c7a9ea12d8d14144c42b42a935d996e2712c5"
+  },
+  {
+   "path": "v22-v25/Bell_A_V25_ADE_Complete_Communication/V25_THEOREM.md",
+   "bytes": 8768,
+   "sha256": "2727db70f9f523d8b9668fd0c7213d8e0f76de7d7ab36b56a2066fb38b8933f3"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V25/VERIFICATION.log",
+   "bytes": 556,
+   "sha256": "4c6d0ec2034af684e874162d88c032000f20cc9e63679aeee4e5540002b22643"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V25/search_E6_onebit.py",
+   "bytes": 1857,
+   "sha256": "76445531546706ea441a30d1f8fd478e073efb082ef368cf875158d268b12f07"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/V25/verify_v25.py",
+   "bytes": 5158,
+   "sha256": "b0947132143bdd296852899ade614deefe7b4c40c75393220daa297f35e2164b"
+  },
+  {
+   "path": "v22-v25/Bell_A_V22-V25_新增理论与精确证书_20261128/run_all.sh",
+   "bytes": 681,
+   "sha256": "061c9b587f35ac2ee2a763d172123dba1cb27cfdb25badba34718180e988a916"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增理论与证书_20261128/Bell_A_V26-V29_新增研究_20261128/CORE_SHA256.txt",
+   "bytes": 503,
+   "sha256": "dff9eb69d02960c55e7908328e30077347879250f13af829e9e328a895f4a212"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增理论与证书_20261128/Bell_A_V26-V29_新增研究_20261128/D_FINITE_GAPS.json",
+   "bytes": 720,
+   "sha256": "2d570c51c793e7b2b1ee4f34a35b8669868ce7b59825b5343578900a19098d92"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增研究_20261128/PUBLICATION_AND_D4.md",
+   "bytes": 5189,
+   "sha256": "3c2c24dba34dc83273afd969bd51a537592189204f96e53dbbb6d7206924caf5"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增研究_20261128/README_中文.md",
+   "bytes": 1881,
+   "sha256": "8abfcad99a80cc1e03ee2bcca58a4b41aad99df91e07017be803d79f53aa4e78"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增理论与证书_20261128/Bell_A_V26-V29_新增研究_20261128/SYMBOLIC_VERIFICATION.log",
+   "bytes": 289,
+   "sha256": "e9e966cf2857c6d87934b6c9f3748693c770ae637ae09d662efa3c42bc3c5274"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增研究_20261128/V26_V29_THEOREMS.md",
+   "bytes": 12105,
+   "sha256": "7cd25c07e777fcf2084e034385e858f6c423b5ad2de21ff1dd8875e3ee907d09"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增研究_20261128/VERIFICATION.log",
+   "bytes": 1748,
+   "sha256": "5b97bb850a9c91f15f796a3241466b57f6538e8bfc3775f901cdc975deb382d5"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增研究_20261128/WITNESSES.json",
+   "bytes": 804,
+   "sha256": "767ed37a9face3634d4cf94c3f22b9df29e635d88fb9bdbd49de44d4bf61f72a"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增研究_20261128/verify_new.py",
+   "bytes": 7827,
+   "sha256": "ed9fe0c7e866babf1a9654e13010ced827034c7c50c0da3d3b96ba9890c3e0ba"
+  },
+  {
+   "path": "v26-v29/Bell_A_V26-V29_新增理论与证书_20261128/Bell_A_V26-V29_新增研究_20261128/verify_symbolic.py",
+   "bytes": 912,
+   "sha256": "7d5393730f68c180a17d548cea3b76677a323b6850276771d651bc5474cafe41"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30_V32_20261128/README_中文.md",
+   "bytes": 3731,
+   "sha256": "2854056789ce0203023e4d552d0a2f8268852d22947abf853cc60dcbfcb990eb"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30_V32_20261128/HIGH_IMPACT_AND_D4_NEXT.md",
+   "bytes": 3364,
+   "sha256": "f00d46f3c7f6e4278d3e0b1e331642f931f8055a2b71656f7e9543390fae4aab"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30_V32_20261128/V30_VECTOR_RANK_SPECTRUM.md",
+   "bytes": 4608,
+   "sha256": "4aa8c34dbb180095a76252840e868d0b82cc451267a3e05329ae4b58416668eb"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30_V32_20261128/V31_PHYSICAL_DIMENSION_CONSTANT.md",
+   "bytes": 3947,
+   "sha256": "6674ddd8d780cb7701d62609a4d39a4fb0c79fc4a408f1b0b3917e29a8778325"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30_V32_20261128/V32_RANK6_ALL_N_GE20.md",
+   "bytes": 4234,
+   "sha256": "8ffeaf5d7ecb4c6f43066e70d6c43447cfe58b9376635d9922ef19bc0ca5283a"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/RANK5_20_189_WITNESSES.json",
+   "bytes": 146427,
+   "sha256": "65a674fa337013a88c72da6bc303b091b3f208ce0a6e6ccf75d151bc74ac1086"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/verify_rank5_20plus.py",
+   "bytes": 2005,
+   "sha256": "374120f7eebc850c768916955b02b468ef538fea4e6830797ad25b5fc58e8cdd"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/verify_v30_v31.py",
+   "bytes": 3501,
+   "sha256": "eddb0b3c97df1b2bd7a156fb4befd969bb6ad55da4d0f459286e4419f361b820"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/search_rank5_threshold.py",
+   "bytes": 2158,
+   "sha256": "bb5d9330c91bd979bd7de8c1246ee68c05e1ac27816760374e26ce419b94e079"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/VERIFY_V32.log",
+   "bytes": 1469,
+   "sha256": "4ff31f99c33a37f244679eba0af9089b5589572aea45ca769686536c69168f9a"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/VERIFY_V30_V31.log",
+   "bytes": 927,
+   "sha256": "b847b3c728fe2bb3cab36f7fd41131c2e758e8636b56923ea7d2eaff2af80e14"
+  },
+  {
+   "path": "v30-v32/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/SHA256SUMS.txt",
+   "bytes": 2429,
+   "sha256": "d533cd4b0710bf5d35159717116794fa33ad6a49c6e73e342f932256c87990b4"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/HIGH_IMPACT_NEXT.md",
+   "bytes": 4144,
+   "sha256": "3af199b27f2f1e22d50e8324feb36f88c4dc95a1ed4d527223bda2c85ad12edf"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/README_中文.md",
+   "bytes": 2669,
+   "sha256": "9baf4b33082b474bb1d1790723399365d8c9c9a122eb895f61ff6adc42c525dd"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/V33_FINITE_LOW_RANK.md",
+   "bytes": 3362,
+   "sha256": "f754aa027786a249dc5013990e51eb26bdc356370076d7d5d704f9e456af51f0"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/V34_SCHMIDT_FLAT_SPECTRUM.md",
+   "bytes": 3080,
+   "sha256": "87cf6d87e7e81397505bf41edfbb895b4e95f238d52f514841c8ac52eb8968c8"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/V35_CLIFFORD_POTENTIAL.md",
+   "bytes": 6108,
+   "sha256": "09ded6ff272cce1868aca1f98ec8bddb73a2892188bd9a886bd51e0edf046f76"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/V36_NEGATIVE_TYPE_COUNTEREXAMPLE.md",
+   "bytes": 3143,
+   "sha256": "83f9937955032e7711a0d82435ebc1a39a8b4afc97e2a21aa3b387aeab2c7964"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_New_20261128/VERIFY_ALL.log",
+   "bytes": 1388,
+   "sha256": "5636133dc8ec04e9320e686829cf2971be0eab0abe9ef981744473d8fdc176f7"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/CLASSICAL_DEPENDENCY_10_19.json",
+   "bytes": 1672,
+   "sha256": "7862e3b997e06a41a6902791cebba6128af35ea44ca0077b025d731d892e6f7a"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37_V39_Work/CND_DISCOVERY_V36.json",
+   "bytes": 1601,
+   "sha256": "74dd33ff01aed1d6ed213c0705b69fed53dd06035d27787de4ed06694694d268"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/FINITERANK_WITNESSES_10_19.json",
+   "bytes": 20206,
+   "sha256": "ab2952394d84d842d8d7716e1dbe3287550d152d462fb68bc3bbf3c243fec6a8"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/search_candidate.py",
+   "bytes": 1200,
+   "sha256": "f69ee01c58c4007ce900a754fb6586182cc689618ce364114ffe477732e5b740"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/verify_CND.py",
+   "bytes": 2527,
+   "sha256": "4096296833cb1005f6da8dfd7e2de427f8baded9327685f77b1901745562f84a"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/verify_clifford.py",
+   "bytes": 770,
+   "sha256": "be87d6add3fe7eb045269df949659b8ee3435be617028ef78ff6f030e8cd75ef"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/verify_new.py",
+   "bytes": 1823,
+   "sha256": "4522b4f5eab2ffaa5c8e1a722f078374c9fb0e97c81281cb0b0c1e0b879d8b6a"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/verify_symbolic.py",
+   "bytes": 1247,
+   "sha256": "e0787df283ee2a7ad50fdc0fc0dbea98317e6861852aca4dd6edbe1100138616"
+  },
+  {
+   "path": "v33-v36/Bell_A_V33-V36_新增证明与整数证书_20261128/Bell_A_V33-V36_New_20261128/SHA256SUMS.txt",
+   "bytes": 1325,
+   "sha256": "5f7ed77dc406dbca2846a9fdb54e73cb64bf22da0872b6a45b982bf08d3f7df3"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V40_20261128/V37_SCALAR_CLIFFORD_STABILITY.md",
+   "bytes": 3104,
+   "sha256": "2e3635d676b388aebe1426bd3957b341f414bd59050d21e26ba6f13780e1ec3f"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V40_20261128/V38_ALL_INVOLUTIONS_POTENTIAL.md",
+   "bytes": 3511,
+   "sha256": "fdb0a5e080b0caa01d30e9e74cfc9feacb16604529150792c85cc5ccabb1df96"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V40_20261128/V39_FIVE_POINT_MINIMAL_SCHATTEN_COUNTEREXAMPLE.md",
+   "bytes": 3369,
+   "sha256": "2e3cd297769712a447e846bcd14250a9be56aaf2f36cc3d3b789c1881ed82833"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V40_20261128/V40_QUANTUM_ENERGY_NONCONCAVITY.md",
+   "bytes": 2922,
+   "sha256": "4c54fdfe3c96a0ace22cf44cde6164a8fe7d9e3c2e1e578735a2dba589cc701c"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V40_20261128/V41_UNIVERSAL_SPIN_FACTOR_SCALAR_BARRIER.md",
+   "bytes": 3498,
+   "sha256": "14b687a9cd0fe208a9d1ce5e5b6ac55d7e80eb4f02bcb3f64eae969b1b6b77e3"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/HIGH_IMPACT_AND_NEXT.md",
+   "bytes": 2430,
+   "sha256": "ff36c76fc521d239bc91ebb7dedc764362c88536fc1131475826f8c42409c3a3"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/README_中文.md",
+   "bytes": 3575,
+   "sha256": "de6f6651c37650555cd0bb20efcdc2fee2bfcfe097cafac71e69af32fb88a03f"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/SHA256SUMS.txt",
+   "bytes": 1064,
+   "sha256": "de3cf4b1a349ba439bf58cd467bd3a4541f719d7e3756f4c51ad0cb96923f825"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/VERIFY.log",
+   "bytes": 1148,
+   "sha256": "1e6616e1e964d69d84b927f18dc85137559aa4d26cfffdca1dc15f2fba0694af"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/verify_rational_five_points.py",
+   "bytes": 4369,
+   "sha256": "8a2d6e7cf499e41758d310155939eb4ef04e326f125c6333fb86778e7916d543"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/verify_symbolic_potentials.py",
+   "bytes": 2261,
+   "sha256": "495e2df2ff63ebd57e3cfa493d98d03e03039f1a9c960ff06556c1b3777f95d0"
+  },
+  {
+   "path": "v37-v41/Bell_A_V37-V41_20261128/verify_universal_constants.py",
+   "bytes": 999,
+   "sha256": "e94ad985636bdab564b709a47bef082446cfacc0bab5888553825c041a34ad47"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/HIGH_IMPACT_STATUS.md",
+   "bytes": 1331,
+   "sha256": "562b59c41cd285d9c17f3dc33a658d4a34dbe0ccae5e4fa5e76d39908833c256"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/README_研究推进总结.md",
+   "bytes": 4144,
+   "sha256": "cdbb5539bb78554b49eedf03fd8791b1abf6ea7da1771a8b880ab820383feb6c"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/RUN_ALL.sh",
+   "bytes": 254,
+   "sha256": "2c9c1fcaa7134652ffd864f02479e97a781a65db5de46ce3983ef5057dd3a709"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/SEARCH_QMC_16384.log",
+   "bytes": 869,
+   "sha256": "ed18d0504dac16207846525ba8544b186a1ad3deacced073450fdd87182848b9"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/SEARCH_QMC_4096.log",
+   "bytes": 825,
+   "sha256": "900c2234c93ee39cacf79fed574daf638f4976cf7fa310d15d6b1b572d6cbad0"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/V42_FULL_HERMITIAN_LOCAL_HESSIAN.md",
+   "bytes": 3765,
+   "sha256": "c3cb9c1e883e7e46408c874c5b8eee8115835d148991fe450209b5d383dba086"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/V43_SIX_PARAMETER_ORBIT_REDUCTION.md",
+   "bytes": 2466,
+   "sha256": "90c1e29e60680f6201c4bbcd00114d36b55ceedcf20d4dd1fe3fdc8589ef1c59"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/V44_GLOBAL_SPECTRAL_VARIANCE_BOUND.md",
+   "bytes": 3733,
+   "sha256": "60c96b5fbfa85f83e7395f6be761af569626c978014a3a57516e9e9998024f11"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/V45_GLOBAL_BIVECTOR_SECTOR.md",
+   "bytes": 3399,
+   "sha256": "89df48602a4b3964a22762f213df259afabc728bc03543c1755b80f5aee64f9c"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/V46_UNIVERSAL_SPECTRAL_GAP_UPGRADE.md",
+   "bytes": 2954,
+   "sha256": "bbf0d52ad6e0ba3fb32340efa988b52ba7fa82b8ec33c330bfe6521bd78a5b96"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/V47_SPECTRAL_GAP_1_14_AND_UNIFORM_1_60.md",
+   "bytes": 3082,
+   "sha256": "64e4f61acc601a1b42ac811573bee421de29fef3442d04e7d8b44a9e72e780e9"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/VERIFY_ALL_FINAL.log",
+   "bytes": 2555,
+   "sha256": "669b9028660358f1d9da6bc46d863410dced380021a0852c71c007c6bf1f1a32"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/VERIFY_V42_V43.log",
+   "bytes": 647,
+   "sha256": "811019eb6cff9741e358b859048e72efcab50c6cedca47fcd7bfe44d16dbc277"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/VERIFY_V44.log",
+   "bytes": 278,
+   "sha256": "7be22dc82b1f122b5c01f96f67dd1bfafb363148ede155e3558b9a99d555210f"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/VERIFY_V45.log",
+   "bytes": 569,
+   "sha256": "0290370e92644691d59c5650e20701ff28875474f04f06d291b3ee06d9ececf3"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/search_six_parameter_tangent.py",
+   "bytes": 2435,
+   "sha256": "f4523988cc4ba92e38fb67fe734771cbbf3f8c69169275526473c0a30e873434"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/verify_v42_numeric_full_hessian.py",
+   "bytes": 987,
+   "sha256": "5627205a346e1b75e58038f71d8a1fd7fb50eb2a053c8a50fb3d4cbb0e741e9e"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/verify_v42_v43.py",
+   "bytes": 2545,
+   "sha256": "b9b85e6e953e1ae2b883fb900c8d6782cc8d6386f7678b9626572c878de974e5"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/verify_v44_variance.py",
+   "bytes": 2540,
+   "sha256": "ac1edd8441002a89d03fc7d69fc5e95a167daea5206f5e00eb5c9b97bf7f5ebb"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/verify_v45_bivector_sector.py",
+   "bytes": 1130,
+   "sha256": "2fcb547e54ccb5aa03672cfa623cab294b740fd4061a9b83406f8c3d456c50d3"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/verify_v46_sharpener.py",
+   "bytes": 1438,
+   "sha256": "31f42c51be1a4c32ebb04b20725ed4f0c5ea6f8e658eea7f610adfd830de5936"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/verify_v47_14th_gap.py",
+   "bytes": 1482,
+   "sha256": "c7f693a6be85a56aeccb137642b59c42fb46a802bcd12045f769471cdc94f692"
+  },
+  {
+   "path": "v42-v47/Bell_A_V42_V44_Research/SHA256_NEW.json",
+   "bytes": 2187,
+   "sha256": "c1636372b79d6e0279c5ebdc97f15f56efd8f05b70692c0397db6ddc859a551c"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/HIGH_IMPACT_RESEARCH_NEXT.md",
+   "bytes": 2126,
+   "sha256": "b3b50e4c016d0b1273bc3015750d541d969fa5d980dd7216897967957c9054c6"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/README_中文.md",
+   "bytes": 1826,
+   "sha256": "ec658879be09545d5e89bb4806f44810dc55d51fab5ede98183c242757656d96"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/SHA256SUMS.txt",
+   "bytes": 1200,
+   "sha256": "250ad3d5aaa4b9c54b0f6780028c6a0f9b02d228f60be02d30e205e7ed891352"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/V48_SHARP_SCHATTEN_SPECTRAL_STABILITY.md",
+   "bytes": 4321,
+   "sha256": "c0310871a8dde852b1f5a1c52c5080d962ec51b014d5cb484f01e8d50f4a6589"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/V49_SHARP_GLOBAL_11D_GAP.md",
+   "bytes": 3873,
+   "sha256": "617b27eb1ce96bfb1a84b52837335fbbb1f6146e9729fb89872d9d99e658d576"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/V50_GENERAL_DIMENSION_ASYMPTOTICS.md",
+   "bytes": 2301,
+   "sha256": "8fc23c062e080ccd798f28ae4cea1bbb98eeef2d3fefa278f306850c33ba63f1"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/V51_UNIFORM_QUQUART_FIRST_VARIATION.md",
+   "bytes": 2090,
+   "sha256": "396cc5f75f2b932fd4197d35d5e8b59cae2357e825679213c0290d74ba3baed3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/V52_SIX_PARAMETER_SUM_OF_SQUARES_ENVELOPE.md",
+   "bytes": 3831,
+   "sha256": "99faeec1e21ef65aead4df3f5133fa68b6b09e34cbf1d6fbaf746c96d4baf6c5"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/VERIFY.log",
+   "bytes": 1263,
+   "sha256": "987e520016fa367f1af31cf010178c75db0996edff38182404f5736b652d1f68"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/VERIFY_MATRIX.log",
+   "bytes": 270,
+   "sha256": "4dfedabdc6d14843110fabdcc163eff444e8491ccdae78108f13997b056ab7bf"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/VERIFY_V52.log",
+   "bytes": 401,
+   "sha256": "692b336dd8024a4cc6c44670656147e7c73ae53b0b9947931413be69557d39cb"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/verify_v48_v50.py",
+   "bytes": 3844,
+   "sha256": "9159b6831f82fc55c3b0035296d3702e44d87b63c7cb7c72ac8c77bda5b85197"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/verify_v49_matrix.py",
+   "bytes": 1890,
+   "sha256": "fc965d42b39ede5a6f6599afa6375e09a27f7eb4cba46992d21917f0285ae465"
+  },
+  {
+   "path": "v48-v76/Bell_A_V48-V50_Sharp_Spectral_20261128/verify_v52_explicit.py",
+   "bytes": 1553,
+   "sha256": "a7821cb9a8655e7f75d5c861706d12c9c0e1ff865801d3577065bebc5c4f1116"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/HIGH_IMPACT_NEXT.md",
+   "bytes": 1829,
+   "sha256": "6938dacedc3e958c279af56c3521277501ff658f8e75a5bd9814ea6ef74d4aba"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/README_中文.md",
+   "bytes": 2555,
+   "sha256": "8620d35afcf20198a857f3dcff1cea48c3dc0b2e1841da22efa29d3be1fc37cc"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/SHA256SUMS.txt",
+   "bytes": 762,
+   "sha256": "b1ea11de5d68fe51ec5d36b642fcf9137350b558899a3fa926f9d142f329fa23"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/V53_EXACT_WEIGHTED_ANGULAR_SPECTRAL_ENVELOPE.md",
+   "bytes": 3237,
+   "sha256": "eb11716ce06c2f3881090a6acecb4db5234ff7b188a333c21f4ce9574cdcb406"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/V54_SIMPLE_GLOBAL_TUBE_9_25.md",
+   "bytes": 1700,
+   "sha256": "d40031ec07df2cbf165cf947b4e22ac5bf247c6f61a82e19912b784cff2164ec"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/V55_STRONG_GLOBAL_TUBE_19_40.md",
+   "bytes": 4285,
+   "sha256": "860ffaad89385fecde0be6c0482e7ec9f826fd48933e8dabec6a8e479d18d637"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/V56_ARBITRARY_CLIFFORD_CASIMIR_LAW.md",
+   "bytes": 2464,
+   "sha256": "6bf4be257cf88658201cd32f397e46df3ac0fdd5cb11d7360bf4946f72bddf9a"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/RECHECK_V55.log",
+   "bytes": 1161,
+   "sha256": "bc5062485251530cfbb46fffa08ba013ff374899bbcc674311427ec8d5145e88"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/VERIFY_NUMERIC.log",
+   "bytes": 714,
+   "sha256": "3f2293bad2884ea0693f423efb9d227b843b265057f329ffc5ce8893e50841e2"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/verify_numeric_independent.py",
+   "bytes": 3251,
+   "sha256": "b9f58fc8107ee4afed17d804c94c2dca8a64185811d528825079d3e1cb452264"
+  },
+  {
+   "path": "v48-v76/Bell_A_V53-V56_20261128/verify_v53_v56.py",
+   "bytes": 4248,
+   "sha256": "de5ac92ec7d9a123d0e87b628a510973488fc0271d2709f378990f55b373717e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/HIGH_IMPACT_AND_OPEN.md",
+   "bytes": 1964,
+   "sha256": "a9333a371b2f0b1de50cdeff561fa705e29969342d1a24b222733c8bb2f759cb"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/README_中文.md",
+   "bytes": 3877,
+   "sha256": "f020d2558b2998bfa9ac4474f85f5eb30d42aa1c7d14a5378482caf6cc30e290"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/V57_UNIVERSAL_CLIFFORD_HESSIAN_PARITY.md",
+   "bytes": 4659,
+   "sha256": "c1298e0987bfc648f318d8a43fac475502084fec2ac2136a68c3e4bf019ee38e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/V58_EVEN_CLIFFORD_EXPLICIT_COUNTEREXAMPLE.md",
+   "bytes": 1975,
+   "sha256": "1b45ff60908972741ed52f10a7a5fb5fc3699cf03a396a1e7f39712a577e8d22"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/V59_EXPLICIT_ENERGY_IMPROVEMENT.md",
+   "bytes": 1884,
+   "sha256": "407fdc383aa57c6ce955f3766125dc35b3dec959f5360430bd22e03b22f533ad"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/V60_FULL_INVOLUTION_ANTICOMMUTATOR_SPECTRAL_LAW.md",
+   "bytes": 4483,
+   "sha256": "aea8ea231b4898a8e5c3c6bb939c7c36e54e694c2b6ff17fb66664afdfe48429"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/VERIFY_NEW.log",
+   "bytes": 1275,
+   "sha256": "a02919f18b44e8648f4a0fcaa0519451bce1545271eae99bc47abc00e00e1964"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/VERIFY_NUMERIC.log",
+   "bytes": 616,
+   "sha256": "a65c3e5d2b8252275dcdf397ed7cb8393b47fbb6ce9fce690517991559fdfd78"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/verify_independent_numerics.py",
+   "bytes": 1139,
+   "sha256": "afa305334bbb48a7774ac1b978fdb9671444cb037032d25095757f261c9efd10"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/verify_v57_v60.py",
+   "bytes": 6856,
+   "sha256": "32c7101ab224489c8211cd912ba47c908b64350b50cccd4d4db71007884a5a14"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/SHA256SUMS.txt",
+   "bytes": 1038,
+   "sha256": "269dc1becf5a51dde0cd0cfb45b3e4a102526ca899997741acf70ee7a7d008b5"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/check_envelope.py",
+   "bytes": 649,
+   "sha256": "347bde599a120610f07dcc69e11cd05697410785cfc2e9a8c263b0569962b2ce"
+  },
+  {
+   "path": "v48-v76/Bell_A_V57plus_20261128/search_global.py",
+   "bytes": 1162,
+   "sha256": "f61b9a2d1a65cbd329a7cde9027286a419ace845a47f607783129f1556477411"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/HIGH_IMPACT_NEXT.md",
+   "bytes": 1810,
+   "sha256": "ed4bc5cd93b360a2e0a8005b8ba289ee82e1dbab83095294ca2d445441b1c00e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/README_中文.md",
+   "bytes": 3580,
+   "sha256": "4e9780760ef3f0bc96be82259ebab1f9f9d58756352b1156d4169c4b468bf961"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V61_GRADED_BETA_SPECTRAL_THEOREM.md",
+   "bytes": 2143,
+   "sha256": "8540e342870a69e90b8335dff128dd3cfb40ebdf7740d5ff4911a67b786a533d"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V62_UNIFORM_CHIRAL_DOPING.md",
+   "bytes": 1840,
+   "sha256": "53e74e8d69aaa3e062d8d857f4659462f981a52819113986020444c86552ae5c"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V63_REPRESENTATION_EXTENSION_CRITERION.md",
+   "bytes": 1479,
+   "sha256": "3aa52faf252da4d26d692a95abea12a3c9a0c0e59a6b7809570943a757492b11"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V64_EXACT_SPHERE_CHIRAL_MIXTURE_OPTIMUM.md",
+   "bytes": 1514,
+   "sha256": "e9732a1ea908776db7009405abeff4adc125ad29e10f27be32973039ef4d5087"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V65_TWENTY_POINT_RANK6_CERTIFICATE.md",
+   "bytes": 2097,
+   "sha256": "d2c54f3dbd59e3ab847e923894387b91e407514e1f8af80add1aa67fae4f66d8"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V66_THIRTEEN_POINT_RANK5_CERTIFICATE.md",
+   "bytes": 1410,
+   "sha256": "6ed0873f23e092711000e9f46661407594b8875503fb48ddc0474201eb63df65"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/V67_QUADRATIC_FINITE_RANK_SEPARATION.md",
+   "bytes": 3670,
+   "sha256": "bca6b361abf3e6619931057896fa17ea2e20931840f5d75ca141f238cb1ff83e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/VERIFY.log",
+   "bytes": 2109,
+   "sha256": "4c535214d3d1fbd38b08ad6b3c72cebd43a22bf63d23c90155ff19a58e6e6ba3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_10_witness.json",
+   "bytes": 603,
+   "sha256": "e470fb8de2a308af73f34e5dfd841dc56b282580a1765a03f69569e4f116a680"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_11_witness.json",
+   "bytes": 661,
+   "sha256": "cb4bbb0b5ec07676514bc77da07f9f04b3fb5d061734cd00c9b79478b419c12e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_12_witness.json",
+   "bytes": 711,
+   "sha256": "cf1e03812d6f7a9050b52d920e4ad9cf8ffc4236fbb80e27e03727e815c898ce"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_13_witness.json",
+   "bytes": 767,
+   "sha256": "eac0eda5e9e203d172e6d907e460d2f621336828b4ab404778c5b9ec19614f05"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_14_witness.json",
+   "bytes": 810,
+   "sha256": "b14e4450a44f35800023a96b9828ffb31949833f9c72066cd7a3d656ddce9346"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_15_witness.json",
+   "bytes": 877,
+   "sha256": "0c3b5b003a236f186a2b49b2b994430b00dfdb1a01cd4f956c8d8a89074acd91"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_16_witness.json",
+   "bytes": 934,
+   "sha256": "eab86529d67c3d1482b93bbe4d0af2caf604d0554cf5bc7ea1ee9db9b559fe93"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_17_witness.json",
+   "bytes": 977,
+   "sha256": "d50b11361f84224251eedec014b4eff698aca0fcada921e22252745ca5987e72"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_18_witness.json",
+   "bytes": 1029,
+   "sha256": "c4723be9ddb0b70376bf56d60b430ff8cdc7088c22ed5bc2768ca141814e191b"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_28_witness.json",
+   "bytes": 1873,
+   "sha256": "5559628feb0c4bdae8073b02b37a4c33d692b718243d3f2bc253d9d052a8a208"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_19.json",
+   "bytes": 1273,
+   "sha256": "47560be0b557fb91ac5b05a4e8376e0a0b1c7d73774c4bd823a0faec4b8d3ab3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_20.json",
+   "bytes": 1350,
+   "sha256": "e646d04889a5c5655f03dd4ec78e978ea7247c4b35ca95bcbd0a6ab03b153877"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_21.json",
+   "bytes": 1418,
+   "sha256": "543e3db234d69da90a0dae985bb3b9853523d75efd6dd075c7eecde2a8c1286b"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_22.json",
+   "bytes": 1482,
+   "sha256": "3b5f608a50941875b42c1e757039412397b8fc4c4df2c9a6e591bd2f7a0cd4d7"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_23.json",
+   "bytes": 1537,
+   "sha256": "9275a86c0c73ee5da05225640bacbcfdd2fda74cd93497cee2d950f633bfeeb5"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_24.json",
+   "bytes": 1600,
+   "sha256": "52c39803acb4bf8cd995e3c2f116d0ca8da0fdf37679fa7ba0cfdd22a76c9e93"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_25.json",
+   "bytes": 1658,
+   "sha256": "4040df32b8f9c9a496455af525addb53eaa13a7101a2469968d1468a1f4a889a"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/finite_rank6_26.json",
+   "bytes": 1727,
+   "sha256": "55d33a96018d55c22e23e2c932baf90d0320ce81cf85e6884714060b659e4a57"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/search_finite_witness.py",
+   "bytes": 1383,
+   "sha256": "9e54ded5e7cb7f5bfe39f4288e7fd630df2f2627fbcc96c668c44cb4e34e0567"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/search_minimal_witness.py",
+   "bytes": 1321,
+   "sha256": "47da3519f52843c6e51a58d0ea4d2e1835da4a321fe02051efd6ad90dd02c80e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/search_rank6_witness.py",
+   "bytes": 1098,
+   "sha256": "8f0721ca4c366c65b735ee06d5a20c55452e8793f42d3f0998cca0349d99b26c"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/small_rank5_13.json",
+   "bytes": 840,
+   "sha256": "7de3e0fef7f0207330d17fd427600ba097fc9d62a76bac77406842078960c521"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/small_rank6_20.json",
+   "bytes": 1448,
+   "sha256": "adeeb29c7af37fe19aa87c2517d72ebc21b993373f0e089417590a47c94ca7bb"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_finite_13_exact.py",
+   "bytes": 1661,
+   "sha256": "e6f4c32f2acf5bdf95bc605d831e5bece0fee30dad4de181285eb1177ae41333"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_lower_cardinality.py",
+   "bytes": 1063,
+   "sha256": "26d12f74d1f39689e776f0da2361459c59f77e8be81f224ce0171d2058565f16"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_rank6_20_exact.py",
+   "bytes": 1404,
+   "sha256": "58147bb7582ac40aa4f50b2a0b7289dc7ef1e35f88f0e3aff9c34348fc9a8ee3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_rank6_lower_cardinality.py",
+   "bytes": 641,
+   "sha256": "328b5ff33db0afd701b0cb6f539ad58974829e91c7ff484246aed1cf5491d63f"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_small_integer_witnesses.py",
+   "bytes": 1487,
+   "sha256": "a2871883df78a59ddb05c29801fb2432d42be281955140b9e1ec8396daa73c11"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_v61_v64.py",
+   "bytes": 4787,
+   "sha256": "d3a86bee3ed11efe207a71eb131ee8551443d17b22bc548de74a7ad901290744"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_v64_optimum.py",
+   "bytes": 824,
+   "sha256": "07877d139044fc9b076f974eba9ccab4bbc1fd7ba1ab2965b0c8886edfe8b545"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V64_20261128/verify_v67_scaling.py",
+   "bytes": 1708,
+   "sha256": "c526257a4e7ceecce9563362a03279077ce8a2a38d2473f392274c2b0ba7e651"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V67_20261128/RUN_ALL.sh",
+   "bytes": 340,
+   "sha256": "8f4d6c8395924ad2078b65fd5993bdf2b09b38aa95c1603d372d63ef51d10042"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V67_20261128/SHA256SUMS.txt",
+   "bytes": 2324,
+   "sha256": "755e3ce975b640009d628b12d2ccee4e57cac8ff84a64dde6791057079ef6ab3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V61-V67_20261128/VERIFY_ALL.log",
+   "bytes": 6083,
+   "sha256": "034bf68f0f2e9b8201b46d4e311865f2fe943323f2a9e2e8855b943d4c9780d9"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/ARCHIVE_MANIFEST.json",
+   "bytes": 3880,
+   "sha256": "a57966dcc891a369e910bd9eb591175ee14dc6f44a6bcfea490a34aa41308c6d"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/HIGH_IMPACT_NEXT.md",
+   "bytes": 1626,
+   "sha256": "7537734566b526a25564588c997dbdfec1e58ea12d39ef3e5395ad70a90f72c5"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/README_中文.md",
+   "bytes": 2096,
+   "sha256": "43921ecd6beccac682c157f869eaef5e5c02dc5efb6bd9702abadfcac87c57e9"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/SHA256SUMS.txt",
+   "bytes": 2168,
+   "sha256": "434dd12d545a4da328b6740aef96761e3ad98fc5a92fd191784cc78c46a03166"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/V68_ORTHOGONAL_BLOCKS.md",
+   "bytes": 1860,
+   "sha256": "af5ad876bd0b19f4b98c1151161ca02acf80a98d7f50269aca1c5fb532c50a5c"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/V69_REAL_MUB_BUNDLES.md",
+   "bytes": 2824,
+   "sha256": "6abc3f13aebe3ffa216337f0be54d72fa4f75e9bb9cce80496c0e0cc07f4cb56"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/V70_EXACT_SEVEN_POINT_RANK4.md",
+   "bytes": 2749,
+   "sha256": "cf922fb09ac2975fc8decfad5c4174c06aa667b23548ddd85409f34e92ceab0b"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/V71_PROJECTIVE_DESIGN_THRESHOLD.md",
+   "bytes": 1682,
+   "sha256": "2f4a8bd4972a52151b3bf1d111aad2df4f33bad6d900754b42daaf698f613e21"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/VERIFY_V68_V69.log",
+   "bytes": 657,
+   "sha256": "04d5e80517800c8f6a0fb5aeceb6fdb0de1c401b88cbbc76d43d193cfa6da120"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/VERIFY_V70.log",
+   "bytes": 480,
+   "sha256": "ebbbd22e5513a48ff96fc409410ae618da9e013dfcea9809c658ef4ab492a809"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/VERIFY_V70_SMALL.log",
+   "bytes": 131,
+   "sha256": "699205399f40a007fe15c46269f2116ba85f9a34334224151f69229615e60f30"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/VERIFY_V71.log",
+   "bytes": 129,
+   "sha256": "1a60e69fc9e798f63d5ce72e2c2c4bc235f8c8eb20ea7285e48e1cf1a5329e97"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_N12_d5_best.npy",
+   "bytes": 608,
+   "sha256": "93fd08ea8f2a166b54f7fb6cee24c70d33c07043e190abd2926ed86b724e5507"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_N13_d5_best.npy",
+   "bytes": 648,
+   "sha256": "d1c243f1843a6fadd3b1f08d98a0e78789e2b05f02e399a0317edf6b5a34c612"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_N19_d6_best.npy",
+   "bytes": 1040,
+   "sha256": "f22743dd140ba60313d089f973f219e6a5aa5e4e494ec16bd2532b56e2260fd8"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_N20_d6_best.npy",
+   "bytes": 1088,
+   "sha256": "141cf44a2c25a5361b680f7bc44d1ed1149b7173cccf55608bdf7e9fc318db8f"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_N7_d4_best.npy",
+   "bytes": 352,
+   "sha256": "4ed731e272a4d77342f129b6977166d875339bab460721ee2db35f146b1c8af8"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_optimization.json",
+   "bytes": 1639,
+   "sha256": "59cf293ebe299a94cb7ad12d64a4a002be3f48feb54c0693269c25e7660203c6"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/critical_search.log",
+   "bytes": 2457,
+   "sha256": "406358b0869ceb16d5bff0c52ec07d1735b4bf2daadb2ca50d4958a5c2da67f3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/optimize_critical.py",
+   "bytes": 2030,
+   "sha256": "fefda90ef6ff1c330668de112c904052642aef0ec6c5a35218d9005b143a7539"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/verify_v68_v69_analytic.py",
+   "bytes": 2115,
+   "sha256": "293d3ae5bf9ebc4a78061fa15ed705d4b85571350b746f949f287102e6441cff"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/verify_v70_7_exact.py",
+   "bytes": 1954,
+   "sha256": "30c57da478d3dfc2f215769230507d6ab65234b61cfa508fecd4cd29b7712c3e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/verify_v70_low_dims.py",
+   "bytes": 1100,
+   "sha256": "c654bac2158eb5a152e8b0fb9c0be2ee3a87a6fd491772962bcfce711c3a6994"
+  },
+  {
+   "path": "v48-v76/Bell_A_V68plus_20261128/verify_v71_design_moments.py",
+   "bytes": 1090,
+   "sha256": "36d6bbb27427d1d832b9b45947d0ac1495b96c9297b21675d2f0ee928cb733b3"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_20261128/HIGH_IMPACT_BRANCH.md",
+   "bytes": 1536,
+   "sha256": "53572d41c79bd61e74cfc01b7b2fda8501f94df402ec657e2273ef406a610860"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_20261128/README_中文.md",
+   "bytes": 2710,
+   "sha256": "ef21916725f9987ec4df3a58392141b8a81cadea99cedbf1ffd77f687fdae42a"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_20261128/V72_WEIGHTED_SUPPORT_COMPLEXITY.md",
+   "bytes": 2454,
+   "sha256": "dbe3dca4ec0c28f5945f1ef890ae9b53c056b05bfc89865bbdbd2e2fc956699f"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_20261128/V73_NEAR_ETF_STABILITY_AND_PARITY.md",
+   "bytes": 2444,
+   "sha256": "f449c122aaf14c97ab8af78f2596e3b15ea56f808f5c0d636eb344d5866e2ea1"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_20261128/V74_WEIGHT_OPTIMIZED_REAL_MUB.md",
+   "bytes": 3065,
+   "sha256": "76bdc058dce2717f73ae157bcecbe092ae8d48d873cff8a71c7f8eb98d5b052b"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_20261128/V75_SHARP_LIMINF_BINARY_SIDON.md",
+   "bytes": 6028,
+   "sha256": "fd89c975fd601750168eb9b3fdf07dad693356abab99c4e82c88cd820876a2d2"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V74_非等权二次定理_临界ETF障碍_实MUB改进_20261128/Bell_A_V72-V74_20261128/SHA256SUMS.txt",
+   "bytes": 635,
+   "sha256": "13487021eeb991d0ecc3ed70a97d460fbeed53eb2dea8bfb57570fef41ccbae9"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/VERIFY.log",
+   "bytes": 860,
+   "sha256": "37092e98e8fe6432715fc069767e977453525de57578eabdb72c3c78081248b7"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/verify_v72_v74.py",
+   "bytes": 2851,
+   "sha256": "35c0da38d860eaa03d1cb55d234534ac09b6bac0535deb76b07dc919bb097884"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V75_20261128/HIGH_IMPACT_BRANCH.md",
+   "bytes": 2354,
+   "sha256": "ed0b50c9fec2af9436e33c124d61e03a08a632f659fd2d14a49ab4ad3743ad8c"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V75_20261128/README_中文.md",
+   "bytes": 2880,
+   "sha256": "2b332c927de334ed07b1d2f573a5ec4bc15e6fb79bdda9af26e76c824a6153a5"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V75_20261128/V75_FINITE_CERTIFICATES.md",
+   "bytes": 1780,
+   "sha256": "453824daeaf41004bac8a90d560073b356caecd6184d1b1bff2f6e49993ebd09"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V75_20261128/V76_UNIVERSAL_PROJECTIVE_KERNEL_LIMINF.md",
+   "bytes": 4145,
+   "sha256": "c5567c7dcfdc07ff1c286aa7efa4e88d55c155f0d95554b8ad1008f3056d8684"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V75_精确下极限_Sidon_Walsh_数学证明与证书_20261128/Bell_A_V72-V75_20261128/SHA256SUMS.txt",
+   "bytes": 1000,
+   "sha256": "91b8ff34c75c68c716a065df52754bc14eaa1da47cdd4e88bc8649ad856f2765"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/VERIFY_V75.log",
+   "bytes": 820,
+   "sha256": "59aa8896d4e54f2323b50d7775b26d4ebf5873a65cc70ed2595d1e3c75bf4d16"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/verify_v75_sidon_walsh.py",
+   "bytes": 3415,
+   "sha256": "374fecb87e6610c974c600389dce347a9680ae7428fd307621dc21c221e0de75"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/HIGH_IMPACT_BRANCH.md",
+   "bytes": 2075,
+   "sha256": "cf9654b84b1834832859d6aa62e7e2a74884412d202b69f52c5320fedb5f6005"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/README_中文.md",
+   "bytes": 3691,
+   "sha256": "6e377cef80a5da531494c595cabdf88438f205009daf3a19e862619cc3276b21"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/SHA256SUMS.txt",
+   "bytes": 1289,
+   "sha256": "0b292a721b5ee84fd21e8e556077e9ed0f93f026b8a4c6f343ad52efe4031b6e"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/VERIFY_V76.log",
+   "bytes": 478,
+   "sha256": "6c59ac6c385bd0572d3674d274849121e039391c52e9b1e9c6de966975bd3749"
+  },
+  {
+   "path": "v48-v76/Bell_A_V72-V76_20261128/verify_v76_kernel_universality.py",
+   "bytes": 971,
+   "sha256": "0e9279aa0132ef6738d99204b5f3ab633b69d2e2a83daa28faf3d315960bf5ce"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/HIGH_IMPACT_NEXT.md",
+   "bytes": 1987,
+   "sha256": "ba102abb0e2898eb55a5ed64030bfee32639198090ad3fe5d5d5a2d80d4c6515"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/MANIFEST_SHA256.json",
+   "bytes": 1415,
+   "sha256": "a57c08b48a309dfea8637a9ea0d7ae1d88b01d7a1aa067de0130d7fe6b269363"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/README_中文.md",
+   "bytes": 1635,
+   "sha256": "12042265ad1a57b8a01cf92d8867c40386edfa033e394e5b951d5b297a6aa2d6"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/V77_DETERMINISTIC_SHARP_LIMINF.md",
+   "bytes": 3730,
+   "sha256": "d0e06fd39bdc941e1d5c9537e53dd34c84dd510c87a6a69f3c76c94a994d2328"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/V78_FINITE_EXPLICIT_CERTIFICATES.md",
+   "bytes": 2339,
+   "sha256": "54c57dba66c542e85d5ff5d8af5e23a5508db68b88dbdf5a75140c498a6316c9"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/V79_FOUR_WISE_INDEPENDENCE_AND_KERNELS.md",
+   "bytes": 2272,
+   "sha256": "5b7f361c69420664a679eaffaac9bd0a1a559e03d53eda98395a63f9bc58b5da"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/VERIFY.log",
+   "bytes": 870,
+   "sha256": "e2dc42cfdfc9871184e3f119bcd6f205f41ce65e4189e896a3eb2536f3fb06bb"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/verify_v77.py",
+   "bytes": 2075,
+   "sha256": "95639105d5295ca6bc23599debe8e14368fa122575666a51133b755f2dfd18fd"
+  },
+  {
+   "path": "v77-v79/Bell_A_V77_V79_20261128/verify_v77_v79.py",
+   "bytes": 3785,
+   "sha256": "bef2e1a81fc56ffe559fff6fbfc61d50183ca0d58294c8b27c95623f87aa27bf"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V82_20261128/README_中文.md",
+   "bytes": 2288,
+   "sha256": "c3cec9b5c38242f141e29879c518c927c4878b0315cd4c65776a4c9a72c61e0e"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V82_20261128/V80_EFFECTIVE_SHARP_LIMINF_RATE.md",
+   "bytes": 5248,
+   "sha256": "6034d150faf73f973b3ce486c884aab0de7b073695026fce3c94b24f3aa0d24d"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V82_20261128/V81_ORTHOGONAL_ARRAY_ENERGY_TRANSFER.md",
+   "bytes": 2830,
+   "sha256": "c369d19500f6f892295095cf010972952ad429702becd61924446b25886e25e0"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V82_20261128/V82_GENERAL_PROJECTIVE_KERNEL_EFFECTIVE_TRANSFER.md",
+   "bytes": 2433,
+   "sha256": "82f8b32a0606f38225ee3d71756d3b2053da59cccf5104e0e1a66897faf450c0"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V82_20261128/V83_FOUR_MOMENT_FINITE_CERTIFICATES.md",
+   "bytes": 2648,
+   "sha256": "37fb92a8778f7527c457b0e4fc3d1e6cf94e26652dcfb462d59be56bae365ae2"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/HIGH_IMPACT_NEXT_AND_PRIOR_ART.md",
+   "bytes": 3722,
+   "sha256": "0a8aef2290dea602bf05fd4657d3b95d719a3ec878831b323d2cc702553c021a"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/README_中文.md",
+   "bytes": 2288,
+   "sha256": "94718f10f23adfa09320a810f5c3197b0f42314bdd8014cde0a88b07d099a0cf"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/SHA256_MANIFEST.json",
+   "bytes": 1529,
+   "sha256": "31543e8cb08b6a958bf81fc24184b3bcef22600e2fe50aec32c305d6af9de8ac"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/VERIFY_V80.log",
+   "bytes": 2752,
+   "sha256": "b6bda88ad9794be15e91e35e58edf355ebd206b9741cea78318ed8ac6449d8fe"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/VERIFY_V83.log",
+   "bytes": 953,
+   "sha256": "6c949d7a45bd62be129c384d85e75311bf9ff174e85987b6e4cc683e8f106e3b"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/verify_v80.py",
+   "bytes": 2829,
+   "sha256": "535d4658106ece73ed3a29cd4e20807646687c0f1f5bc486a4d8a8890dfe9bef"
+  },
+  {
+   "path": "v80-v83/Bell_A_V80-V83_20261128/verify_v83_four_moments.py",
+   "bytes": 1334,
+   "sha256": "e8d5487534ab1bb3dbd2e2244daa2a3134dff21d7bf6624d16c443b6386d829b"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/HIGH_IMPACT_AND_OPEN.md",
+   "bytes": 2085,
+   "sha256": "9dfa1c3a85fff6d51d04690323cb7561bec7cfc84fe6414771a5130609b921bc"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/README_中文.md",
+   "bytes": 2292,
+   "sha256": "3017ef624e5b538d82ca72139de8d33c66f38a3f8176822082104e4c7804cb18"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/SHA256_MANIFEST.json",
+   "bytes": 1674,
+   "sha256": "9b88c426b37627bd495128146a785587bc8d330edbfab5c1ead8c748b575e12d"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/V84_RIGIDITY_AT_SHARP_SUPPORT_CONSTANT.md",
+   "bytes": 3788,
+   "sha256": "fe2b5837216846a1443dbabf234733ac92c25a7675b89fb35bb898b54aac63d0"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/V85_EXACT_GOLD_COSET_ENERGY_LAW.md",
+   "bytes": 3943,
+   "sha256": "6254088070aa15062c68dee82c68034d3ba27565332fbb63ae13f7fa0e248535"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/V86_FINITE_SUPPORT_SECOND_ORDER_BOUND.md",
+   "bytes": 1638,
+   "sha256": "399b5df4fbb197a4b1ea6a9d8af5c594d63e3921dc95f03b11fc85555accfacd"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/V87_EXACT_48_992_GOLD_FINITE_WITNESSES.md",
+   "bytes": 2562,
+   "sha256": "eaafc9bf80ca7f79f7901f5b1538a88a81fa2600074c4e9f37a42e0945f77a9c"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/V88_UNIVERSAL_KERNEL_SHARP_RIGIDITY.md",
+   "bytes": 3035,
+   "sha256": "2575ac653d6b02cc49885246873da6617e09895a1c99bbedc5ae1fa95b835c7e"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/VERIFY.log",
+   "bytes": 2173,
+   "sha256": "d6c388982ff9c4d3925dfcdd950132a0bfd9125184f3ff37cc93f02be30a6e88"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/verify_v84_v86.py",
+   "bytes": 4914,
+   "sha256": "a85d2b308a082d8678c3df0dc1ae1a8b68abfcc96a1003454acbf204144048c2"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/verify_v87_finite.py",
+   "bytes": 1322,
+   "sha256": "8bbe46de9524446608a9c8f86452fa62a660390b2442b8616d70f10496f3cef3"
+  },
+  {
+   "path": "v84-v88/Bell_A_V84-V86_20261128/verify_v88_general_kernel.py",
+   "bytes": 1150,
+   "sha256": "e14aab20acd419076dac5b102c5902a9a0ec00d7257c33e4526f0768c1afdf6f"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/BASELINE_V84_RERUN.log",
+   "bytes": 818,
+   "sha256": "61bcfaacd385dfa6835fbd628fded0ff6c26e610aac3c433432ea1dff813626f"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/BASELINE_V88_RERUN.log",
+   "bytes": 144,
+   "sha256": "0404f8b2e8c2744fc2acd830082a28eba1dd6c2c563832ab002b4d806de0fb23"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/HIGH_IMPACT_NEXT.md",
+   "bytes": 1956,
+   "sha256": "ce451c7fd87b75eb79d7cc9833e5cb182c759dab4bcf9226c1b87d19e9d0d833"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/README_中文.md",
+   "bytes": 3234,
+   "sha256": "bdfbec1b92dbbafb126f5410d6d919a23dcd7896c270a0dc8cb68cbc1428d3a8"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/SHA256_MANIFEST.json",
+   "bytes": 2586,
+   "sha256": "d5aa787374c8b7403c289890c0ac3e381e4e28e5d7e3821f4680e5f5aa3383ec"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/V89_SUBSPACE_FRAGMENTATION.md",
+   "bytes": 4070,
+   "sha256": "62acac4dfb9f84b7d1b5f7b36d82802ccb1795e36bd992aae35151a4d1cc3a0a"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/V90_UNIVERSAL_KERNEL_OVERLAP_PHASE.md",
+   "bytes": 3514,
+   "sha256": "1d87d8dec7649325d742d61df648f7c9f64e836f2cd6f9f70f0be9c9c7a8d73a"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/V91_FINITE_CRITICAL_INDECOMPOSABILITY.md",
+   "bytes": 2694,
+   "sha256": "7df02589ed565fecfab9ec92ead720fbf5b3cd385efac6102900133a5b928769"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/V92_FINITE_D20_UNLIMITED_SUPPORT_NOGO.md",
+   "bytes": 1416,
+   "sha256": "77d0e0c171c395c014ab487356debbd292c025ed458118f37dee7d0d7928beee"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/VERIFY_V89.log",
+   "bytes": 1757,
+   "sha256": "5b8f4c7fef52997c2ed2bb9c0d45fb93eb890f245a6e55ddce60c7c0cd5a3db4"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/VERIFY_V90.log",
+   "bytes": 798,
+   "sha256": "89c76c8a705e905df03d8dcd3199ae06068496a53b326b17fc17de34cc68a082"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/VERIFY_V91.log",
+   "bytes": 831,
+   "sha256": "f6c9c4c815f7c83b50566477a8e8ab6fe9cbfcfd18de8dee03ecdbacb2eefa76"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/VERIFY_V92.log",
+   "bytes": 168,
+   "sha256": "59ea98f4851b66177ee506d95b1481c09e0df4a876468b714abd8fa433c68f24"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/verify_v89.py",
+   "bytes": 2259,
+   "sha256": "bdc373111636d1997b5333373a2e9cefa62568629a81b7cb03beba1b5b7f1314"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/verify_v90.py",
+   "bytes": 2253,
+   "sha256": "2c6403da20ce2c7128652ff1468aa41fa9e5bb307013f265c471ee72f1058efc"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/verify_v91_finite.py",
+   "bytes": 1580,
+   "sha256": "1bb9688ccc71c7f70b597c4383dd07a97cf6ff5a6f95f573f13e2b3bb5148bef"
+  },
+  {
+   "path": "v89-v92/Bell_A_V89_V90_20261128/verify_v92.py",
+   "bytes": 547,
+   "sha256": "21d01cbf77a9b0772f8c87693e1c14ae183c697e9481bd41c953959de2ce12c8"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/HIGH_IMPACT_AND_OPEN.md",
+   "bytes": 2353,
+   "sha256": "66e576f5040c4c0e672dd5330f4305524103f466734abae8505c500621962d74"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/README_中文.md",
+   "bytes": 4139,
+   "sha256": "629e0f51686ca5f27151a011632a09ea3c6e6b522aae1bdb266354676c67ca8c"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/SHA256SUMS.txt",
+   "bytes": 1183,
+   "sha256": "aad16e9fe454fd4ab53f0100eece54b55a57da09c719ebde8f4c2b7e80242f87"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/V93_EXACT_ORTHOGONAL_BLOCK_PHASE.md",
+   "bytes": 4760,
+   "sha256": "a5f3da83ea8728b9810c4d3cb19d0611580eb8c87c245402baa2d6427b25d479"
+  },
+  {
+   "path": "v93-v95/V94_5copy_params.json/V94_5copy_params.json",
+   "bytes": 1106,
+   "sha256": "89255b9c547df80497daac133755964ec33563a4e9f1153e3ab6333ff2ef568d"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/V94_EXPLICIT_120_POINT_TWO_BLOCK_WITNESS.md",
+   "bytes": 2528,
+   "sha256": "1e17802bfd39cc25eadc1dd5649d9606938fb1ec57f6c8def235070fae80451e"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/V94_VERIFIED_ENERGY.json",
+   "bytes": 259,
+   "sha256": "8c90c0ccdea47e0de67704194e5508bd32f4286b76b55426227e70cddda2ba94"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/V95_SHARP_65_66_REAL_MUB_COPY_PHASE.md",
+   "bytes": 4404,
+   "sha256": "7e11913fe1fb84794a803fa2e251a06ff8f6058cf558ef853670bf1eb725969a"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/VERIFY_ALL.log",
+   "bytes": 1398,
+   "sha256": "957c44a78d9dd9b7367de3ac7a2779677f636e9ac926b1ee534f362b3d996d94"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/search_v94_heuristic.py",
+   "bytes": 1416,
+   "sha256": "2e47de04241167a31fd0acb540d14611dbc083e3ba680556405cd8673d00ef2d"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/verify_all.sh",
+   "bytes": 145,
+   "sha256": "c863de8c8ac1d36ae0c6aeb933ce243e2df2663e37ba2a022fa156ca43038bee"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/verify_v93_exact_blocks.py",
+   "bytes": 1098,
+   "sha256": "768cfc808108868c7dde8fafdf631e2d70782a06a5fa0d9ec90183a7558c89a0"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/verify_v94_120.py",
+   "bytes": 3040,
+   "sha256": "8f2b4ef550b1992b4691d86e2d22672c0914189db713817cea02df641d55fb54"
+  },
+  {
+   "path": "v93-v95/Bell_A_V93-V95_20261128/verify_v95_phase.py",
+   "bytes": 2681,
+   "sha256": "f137b66c2bac2f46748fcec67a211e2016fe72a0370e7fb45086c7fa20f480ba"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/README_中文.md",
+   "bytes": 2945,
+   "sha256": "24dc324dcaae0ee941c34d8f011ebcdda02a4f494275b300cbbf68f1db140dd2"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/V96_SHARP_TWO_FERMION_PURITY.md",
+   "bytes": 4359,
+   "sha256": "000200022fc4b99ccc5dafcb8e17cd5e61c0499dccab87aed41424768cd8bb2d"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/V97_QUQUART_MAJORANA_COMMUTATOR.md",
+   "bytes": 4358,
+   "sha256": "d78dc70aa1d957789be218be78be5375085bc772d1ddecdccd2339eebe037ad9"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/V98_PAIRWISE_TRACE_NORM_DEFECT.md",
+   "bytes": 3282,
+   "sha256": "64ed7cded197bb16723ce4f48f0941e0e5606616791088441b9eb409fa183c46"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/HIGH_IMPACT_NEXT.md",
+   "bytes": 1572,
+   "sha256": "de76c2fbeacd0a9c0ace9c1fd0ddcf31dbd2eb8492b8be3dabc2539ca658b757"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/verify_v96_v98.py",
+   "bytes": 5038,
+   "sha256": "8fea2470b3f4dddb7b755594d52f2e75bcf3aad5aa4d56035880789f25abdb85"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/verify_majorana_general.py",
+   "bytes": 2628,
+   "sha256": "4db473413713ded4e3fe6768aedbd0856638f7923eb6105f863f676638645d83"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/VERIFY.log",
+   "bytes": 727,
+   "sha256": "04cd51dc413e005286850e06a2ee673edfb3da6947982b2fbc0c3459b38af0e8"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/VERIFY_MAJORANA.log",
+   "bytes": 544,
+   "sha256": "2b37f1a7f49b7629a2dc45da091e8ae22ad4114e309328afc1a6140ebb765b1b"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/MANIFEST_SHA256.json",
+   "bytes": 873,
+   "sha256": "6e1f2a61a156e598416d67039029d9c5ff73f2cb99b5c8f776a9fb79830eb1a1"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/explore_antico.py",
+   "bytes": 1200,
+   "sha256": "68e897184306f1edb83172a894b9a6cca247efd041b49a04a6e63e1f77783c3f"
+  },
+  {
+   "path": "v96-v98/Bell_A_V96_Research/verify_spin6_core.py",
+   "bytes": 1811,
+   "sha256": "c51c5a8c108d03fed2cc03e0466999e27a19b5516b2349e71a0db747009db78c"
+  },
+  {
+   "path": "_archive-meta/Bell_A_本轮全部验证_20261128.log",
+   "bytes": 6352,
+   "sha256": "b0710d86da83a089cd4c916d8c2430d78c9cd1ed848bc221f51a67da3ac0a8ae"
+  },
+  {
+   "path": "v42-v47/Bell_A_全部研究成果总归档_截至V47_20261128/LATEST_README_截至V47.txt",
+   "bytes": 390,
+   "sha256": "1a4593d6b1b318ce0a39b13ec6c271fd2f6160452350a7fa801984e6110b478f"
+  },
+  {
+   "path": "v48-v76/Bell_A_增量归档_V48-V71_manifest.json/Bell_A_增量归档_V48-V71_manifest.json",
+   "bytes": 1209,
+   "sha256": "f2d6faff6327c344b93e8f76be5188d5b79e78699eac8285b294977d9d3a15d6"
+  },
+  {
+   "path": "v48-v76/Bell_A_增量归档_V48-V71_清单.md/Bell_A_增量归档_V48-V71_清单.md",
+   "bytes": 1351,
+   "sha256": "4a55b728ef315e837b93a3d99709407695f852619902e06ae320a4df08a8cf7b"
+  },
+  {
+   "path": "v48-v76/Bell_A_增量归档_V48-V75_manifest.json/Bell_A_增量归档_V48-V75_manifest.json",
+   "bytes": 1342,
+   "sha256": "3f626f0ceb36a8dafb9c9bc9f124408a7ecd76278b2d901c5abfbe1d6c54574b"
+  },
+  {
+   "path": "v48-v76/Bell_A_增量归档_V48-V75_总索引.md/Bell_A_增量归档_V48-V75_总索引.md",
+   "bytes": 2130,
+   "sha256": "170bfd1d98e9ba98f4ec89577c2d09a474b6f808e58d73ef682c5502044618cb"
+  },
+  {
+   "path": "v48-v76/Bell_A_增量归档_V48-V76_manifest.json/Bell_A_增量归档_V48-V76_manifest.json",
+   "bytes": 1564,
+   "sha256": "2a7972ea2866a25601715857a64f19df06ef0bfbd8c26d559ec8dc365278ffc6"
+  },
+  {
+   "path": "v48-v76/Bell_A_大总包之后增量研究索引_V48-V76.md/Bell_A_大总包之后增量研究索引_V48-V76.md",
+   "bytes": 2026,
+   "sha256": "01556fd23ef183dffd8ff19c7c6aa321d00c27f11ae20089d499f682397a95d2"
+  },
+  {
+   "path": "_archive-meta/bernstein_cert.py",
+   "bytes": 1077,
+   "sha256": "691d9ac26a25e6a1f5c5738afec17ac90c351d4edadbfd94240e4f0fdc964d9d"
+  },
+  {
+   "path": "v48-v76/derive_V53.py/derive_V53.py",
+   "bytes": 713,
+   "sha256": "35bcc493b9d90de7ce86f43dc4a58703c0c711412586b4d73bfeecb8272bd0c2"
+  },
+  {
+   "path": "_archive-meta/mub_block_witness.npz",
+   "bytes": 988,
+   "sha256": "a7f049a5a53e207bb097356395c1ea79b14a9c5c1856a0b7527d9910dd11a112"
+  },
+  {
+   "path": "_archive-meta/search_5copy.py",
+   "bytes": 1179,
+   "sha256": "2da3064905416c845808f0e8b2a95e50b800aff4832c8253701bd14efc1036f2"
+  },
+  {
+   "path": "v48-v76/search_V53_envelope.py/search_V53_envelope.py",
+   "bytes": 1213,
+   "sha256": "f0d5f46d971d0779ad8ad24ea8002393ab2c0b9e69401db05581836f72189ee5"
+  },
+  {
+   "path": "_archive-meta/search_block_mub.py",
+   "bytes": 1194,
+   "sha256": "9e004a6e00dea82504413fe411a8049d245ff430a0cc08846e34625975cdf2a5"
+  },
+  {
+   "path": "_archive-meta/search_coarse_qt.py",
+   "bytes": 660,
+   "sha256": "9ec897dd8a0fe6cf5df8adfcd0c28b6e9e89388591e4007f56fe01ec64b05291"
+  },
+  {
+   "path": "_archive-meta/test_radial.py",
+   "bytes": 1214,
+   "sha256": "5ffde2fb5811fc5aa12109fcc29ccf80436bcc11b46af31330785e82e86b64e2"
+  },
+  {
+   "path": "_archive-meta/test_radial_cv.py",
+   "bytes": 1314,
+   "sha256": "463122c9dc264b87a36665f8dc5c8b437311d4d9bb5312bbed6997aa10dd4eea"
+  },
+  {
+   "path": "_archive-meta/README_中文_总索引.md",
+   "bytes": 1893,
+   "sha256": "2d965741e120c765624991e540e3ff5946ef474156d0bb2fa011114548db204e"
+  },
+  {
+   "path": "_archive-meta/MANIFEST_SHA256.json",
+   "bytes": 79467,
+   "sha256": "fa67a8f0b80119ade6c50f0bd01bda9bf5b33a833b3a5bbd0228da82bfbc3fba"
+  }
+ ]
+}

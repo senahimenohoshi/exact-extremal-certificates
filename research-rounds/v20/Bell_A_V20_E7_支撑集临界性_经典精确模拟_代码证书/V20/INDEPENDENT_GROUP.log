@@ -1,0 +1,15 @@
+PASS direct enumeration of 23040 signed root-line transformations
+PASS orbit partition independently generated: [32, 480, 32, 480, 480, 480, 480, 480, 30, 480, 360, 30]
+PASS representative 0 0 size 32 value 1
+PASS representative 0 1 size 480 value 1/2
+PASS representative 0 6 size 32 value 1/2
+PASS representative 0 7 size 480 value 0
+PASS representative 0 12 size 480 value -1/2
+PASS representative 0 17 size 480 value 0
+PASS representative 12 0 size 480 value -1/2
+PASS representative 12 2 size 480 value 0
+PASS representative 12 12 size 30 value 1
+PASS representative 12 13 size 480 value 1/2
+PASS representative 12 21 size 360 value 0
+PASS representative 12 61 size 30 value 0
+CERTIFIED: exact 23040-element group average of seven one-bit strategies matches E7 Gram table in all 12 orbital classes.

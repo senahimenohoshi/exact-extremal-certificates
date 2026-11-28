@@ -1,0 +1,17 @@
+The main manuscript is paper.tex. Compile with Tectonic or XeLaTeX.
+The independent logarithmic-chain calculation is in log_endpoint.tex.
+
+For the finite rational interval proof run
+  python3 check.py
+For the independent enumeration through 13 carbons run
+  python3 isomers.py
+Both use only the Python standard library. Run with assertions enabled.
+
+Use Lean 4.19.0 and mathlib4 tag v4.19.0 (commit c44e0c8ee63ca166450922a373c7409c5d26b00b).
+From a Mathlib checkout with the appropriate cache, run
+  lake env lean /absolute/path/to/Carbon.lean
+  lake env lean /absolute/path/to/Cells.lean
+Carbon.lean checks the tree score diagonalization and strict Voronoi implication.
+Cells.lean kernel-checks the 13 concrete rational interval tests. The bounds
+for real exponentials and logarithms, graphical realizability, the sharp
+general-graph threshold and the logarithmic-chain limit are proved in prose.

@@ -1,0 +1,3 @@
+PASS: for all n >= 762, L_1bit(D_n) > (1152/1225) n^3 >= rank-5 vector quantum score.
+PASS: for all n >= 54, the rank-6 random-sphere strategy exceeds classical Cauchy upper bound.
+PASS: all comparisons exact over rational numbers; no floating point used.

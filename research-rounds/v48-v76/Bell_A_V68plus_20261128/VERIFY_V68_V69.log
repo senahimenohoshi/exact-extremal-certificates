@@ -1,0 +1,11 @@
+d=4 real MUB check, energy 1.3475703264495662
+d=4, g=3, min m from formula=2, N=8, m/d=0.500000000000
+d=16, g=9, min m from formula=14, N=224, m/d=0.875000000000
+d=64, g=33, min m from formula=63, N=4032, m/d=0.984375000000
+d=256, g=129, min m from formula=261, N=66816, m/d=1.019531250000
+d=1024, g=513, min m from formula=1062, N=1087488, m/d=1.037109375000
+d=4096, g=2049, min m from formula=4263, N=17461248, m/d=1.040771484375
+V68 universal coefficient (7-4sqrt2): 1.343145750507619804793245
+V69 MUB-subsequence coefficient: 1.042241099822979057304966
+V67 original lower coefficient: 1.030645750507619804793245
+V68/V69 symbolic asymptotic check PASSED

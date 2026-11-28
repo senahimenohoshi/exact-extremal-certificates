@@ -1,0 +1,19 @@
+PASS n= 20 L_1bit >= 6985 rank5 upper= 342250/49 strict gap= 15/49
+PASS n= 21 L_1bit >= 8116 rank5 upper= 405741/50 strict gap= 59/50
+PASS n= 27 L_1bit >= 17537 rank5 upper= 42933267/2450 strict gap= 32383/2450
+PASS n= 28 L_1bit >= 19598 rank5 upper= 489566/25 strict gap= 384/25
+PASS n= 29 L_1bit >= 21816 rank5 upper= 53402021/2450 strict gap= 47179/2450
+PASS n= 30 L_1bit >= 24175 rank5 upper= 1184415/49 strict gap= 160/49
+PASS n= 31 L_1bit >= 26740 rank5 upper= 65447479/2450 strict gap= 65521/2450
+PASS n= 32 L_1bit >= 29459 rank5 upper= 36048016/1225 strict gap= 39259/1225
+PASS n= 33 L_1bit >= 32320 rank5 upper= 79180233/2450 strict gap= 3767/2450
+PASS n= 34 L_1bit >= 35402 rank5 upper= 43356953/1225 strict gap= 10497/1225
+PASS n= 35 L_1bit >= 38666 rank5 upper= 77315/2 strict gap= 17/2
+PASS n= 50 L_1bit >= 114159 rank5 upper= 5593225/49 strict gap= 566/49
+PASS n= 100 L_1bit >= 927674 rank5 upper= 45410450/49 strict gap= 45576/49
+PASS n= 150 L_1bit >= 3148390 rank5 upper= 154011675/49 strict gap= 259435/49
+PASS n= 189 L_1bit >= 6305605 rank5 upper= 315002709/50 strict gap= 277541/50
+PASS 170 finite integer witnesses n=20..189; smallest positive numerator and its n= (750, 20)
+PASS all n>=190 by upward quadratic F(n) using sqrt2 lower rational bound
+   leading coeff a= 58821518759/24500000000000 F(190)= 1394051136197/6125000000000 Fprime(190)= 11155712572143/24500000000000
+THEOREM PROVED: Q_real_rank<=5(D_n) < L_1bit(D_n) for EVERY integer n>=20

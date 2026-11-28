@@ -1,0 +1,5 @@
+root indices (1,1): Monte Carlo E[ab]=1.0000; E[a]=-0.0118, E[b]=-0.0118
+root indices (1,2): Monte Carlo E[ab]=0.4980; E[a]=-0.0082, E[b]=-0.0114
+root indices (13,14): Monte Carlo E[ab]=0.5220; E[a]=0.0044, E[b]=-0.0088
+root indices (13,21): Monte Carlo E[ab]=-0.4896; E[a]=0.0068, E[b]=-0.0164
+Samples are illustrative; the exact proof is verify_v20_stdlib.py.

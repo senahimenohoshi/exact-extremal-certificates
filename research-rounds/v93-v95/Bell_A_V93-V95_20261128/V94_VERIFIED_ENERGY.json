@@ -1,0 +1,9 @@
+{
+  "N": 120,
+  "d": 8,
+  "distinct_squared_overlaps": 1432,
+  "energy_block_lower": "162783185987003/120000000000000",
+  "energy_full_lower": "332488813471763/240000000000000",
+  "reference": "320/231",
+  "strict_gap_lower": "546212441917/6160000000000000"
+}

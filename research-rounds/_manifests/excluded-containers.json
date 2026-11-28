@@ -1,0 +1,745 @@
+{
+ "note": "Zip containers and build artifacts. Every member was expanded and is present in this tree; the original containers ship in the release asset.",
+ "dropped": [
+  {
+   "sha256": "fd3c52e19a968ee8f067412b54337ea027a8716ad9e120a04732fdd29e11ae12",
+   "bytes": 28330698,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "7634837d0a572418691f784f97eb7ac90ad8d5bdf2b2072e82120072331bfca0",
+   "bytes": 524432,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "972cd3a4d825d771e4c7705c1b7d2116d3a928cad92c46b0e1bb96b5a3397150",
+   "bytes": 457480,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "e08a871aa1317e5e2ddd503872ba3e712e661e002324b3ab5ae319fb0619ca67",
+   "bytes": 270227,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "b706623e1cd50ebf2b483db77f66a5f0fbbdf52a9b2414902e775e5eedc58aa4",
+   "bytes": 296591,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "adac99751a8ac436042ce4148bf59c9c2a12baba7b5e0bf4c729389cef1b2f68",
+   "bytes": 468624,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "dc8c66eec0a3b594f273aeffc34dfd7a8c3587550c24becb3d736c260432904b",
+   "bytes": 505114,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "9e26867f9528334660e30bf763697e97f203a0ca734d9c6ddd02a2a548dd6696",
+   "bytes": 374975,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学迁移_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学迁移_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学迁移_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "66492fb58a5053d80c45bf9f0794149f0ed29d022291f03772a218f957959cf1",
+   "bytes": 3607,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/__pycache__/rank_scan.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/__pycache__/rank_scan.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/__pycache__/rank_scan.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "fd93e05b1aae805d44847abb2daa1cae70d24623eff2c43b73e58a9fd1526c9d",
+   "bytes": 3352,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.aux"
+   ]
+  },
+  {
+   "sha256": "35ecaa123d0f4c813068b8f9f77702f364d5bb3b10d15eb429772c2ddd5d1c7e",
+   "bytes": 2233,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.out"
+   ]
+  },
+  {
+   "sha256": "b0d350536c3def64e3f88731758cdd77de66ecf6ef69204deeff9cfc13e44ee3",
+   "bytes": 5364,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.aux"
+   ]
+  },
+  {
+   "sha256": "0286b7b1bc6399b110e345469afdbb3bdce4d2c71e3fd783b1f845b232cb7443",
+   "bytes": 2827,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V2.out"
+   ]
+  },
+  {
+   "sha256": "d94e7f2e829f17f704fbb1d01bac5ec9b7c3a873ccbe687f04165ff3833c8b37",
+   "bytes": 6267,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.aux"
+   ]
+  },
+  {
+   "sha256": "251f012b06d33a377d13248369cfa15558d1b5e9d53d30e591bcc1cf962f712f",
+   "bytes": 3079,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V3.out"
+   ]
+  },
+  {
+   "sha256": "9fd82e4e23fc8b3202274cda5efcc856323765cc4996bef5cedefac7579c418b",
+   "bytes": 7857,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.aux"
+   ]
+  },
+  {
+   "sha256": "9a4f554e69cc2e676e251b8ab17345662a6d7f05f89cae52a85584ce33f9cf8d",
+   "bytes": 3897,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.out"
+   ]
+  },
+  {
+   "sha256": "c8634be2e661d17813a00aeaae24667926c007029d7d0b810b43d3c30739f386",
+   "bytes": 3937,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_lower.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_lower.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_lower.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "73f7b378d396f617e2d190ecbc37706e7ca8a93a633b53e5868f9be2a604f845",
+   "bytes": 3236,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_typeA.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_typeA.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_typeA.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "9514bcde8f425cac8e649707be878e97f55a04ef6f864c6d264d0dc54a2c205c",
+   "bytes": 3300,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_typeB.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_typeB.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/spherical_typeB.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "c538a9becbaee5ce5f404c0fd5f1d79db7d91e10b910501f7d6f05906def47fa",
+   "bytes": 5598,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/transfer_Dn.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/transfer_Dn.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/transfer_Dn.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "4f7b683ba49e59ab786f6729c9310474945f956c3cf5a910bbcdf45a90b727bf",
+   "bytes": 5198,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "519cc2fbe272e1fdd225bdacbd55b2044c5b4197c5b56cf3251e94930e909ff2",
+   "bytes": 1339,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn_open.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn_open.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn_open.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "58416cd130a2d3beca5e0da12d8c25f42ebb8c0711f6a007f070becf81ea2b7a",
+   "bytes": 4554,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn_v4.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn_v4.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/__pycache__/verify_dn_v4.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "2852260e25ed1f753c0d0abbbe484394ffcce4e8e7b31255a64039f4fd3ba0c2",
+   "bytes": 8979,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.aux"
+   ]
+  },
+  {
+   "sha256": "6fb5fb458ac959fdff2cb34173bb489661d4b6b600e80bcb344400c231c0af40",
+   "bytes": 4259,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/Root_Bell_Three_Families_V5.out"
+   ]
+  },
+  {
+   "sha256": "2bbd27bd86400f6192ed209a42303d8234d27e0a9fb240ccf27247aa95130d88",
+   "bytes": 4549,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/__pycache__/verify_dn_v4.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/__pycache__/verify_dn_v4.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/__pycache__/verify_dn_v4.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "5c229ecd1216d2a2301bfd9dc33450501f6e72fcda98b02300f0bd704d4738ff",
+   "bytes": 3129,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.aux"
+   ]
+  },
+  {
+   "sha256": "30897115c4dd1e3306f2847f496705d976ebce5975f0f6bfae9110631eaf7cdd",
+   "bytes": 1791,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.out"
+   ]
+  },
+  {
+   "sha256": "54e4e53a48f1ec3241d81cf0d90b8468f30195741fd01230f47ed2e096b025a0",
+   "bytes": 3374,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/__pycache__/opt_rank.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/__pycache__/opt_rank.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/__pycache__/opt_rank.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "d08a75ba19165080adc5c691401f73420a210d79d77251e867e0f32db6508f65",
+   "bytes": 2445,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.aux"
+   ]
+  },
+  {
+   "sha256": "98078f16eb2819249a590faf33cf8465956ca161609c374a3c08d3640edd39d5",
+   "bytes": 1601,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.out"
+   ]
+  },
+  {
+   "sha256": "1b47babf206d825ba0e9a261f08c79ea035b4f633da668eb874b56185ab6542b",
+   "bytes": 4012,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/__pycache__/optimize_k6.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/__pycache__/optimize_k6.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/__pycache__/optimize_k6.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "75da03ca0a94d19844e77152d088002594d78dec293ab29a4155e0b0a6cb9bfb",
+   "bytes": 9679,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/__pycache__/verify_rank6.cpython-313.pyc",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/__pycache__/verify_rank6.cpython-313.pyc",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/__pycache__/verify_rank6.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "f21a787738cbd7e74c5e879fe2056fd569c97e4e184fbfcfb576850c49f3aab0",
+   "bytes": 1879,
+   "reason": ".aux",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.aux",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.aux",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.aux"
+   ]
+  },
+  {
+   "sha256": "965ee3e632e8a92ad51186eb7a06bad06edb8e4f4dfdec429f72e25df7f701c7",
+   "bytes": 1291,
+   "reason": ".out",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.out",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.out",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.out"
+   ]
+  },
+  {
+   "sha256": "b7455254c0a7ad069e9951c7d5023d99fa3852fbf494c03958dfb80b747044b5",
+   "bytes": 268297,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/两轮研究成果.zip"
+   ]
+  },
+  {
+   "sha256": "d6412763bc6b6dd039b35ae96a061d84592247d233fb825d48938cc3b31932ff",
+   "bytes": 4055356,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127.zip"
+   ]
+  },
+  {
+   "sha256": "a978c144ff51e1cad903530b83e33e46b325f585f9255cdfc14be0641185fb8d",
+   "bytes": 1121811,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "5da3f156b129860dc8087a2c5ed7993a5d24c9f93d3e732bf7241587c458770e",
+   "bytes": 9553,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书.zip"
+   ]
+  },
+  {
+   "sha256": "90161f32fb8a1fb3447159be3abfb03037fb1a49245ba3bfb23c805b1a79481b",
+   "bytes": 24729,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书.zip"
+   ]
+  },
+  {
+   "sha256": "13d34054f1f6bd7546502dbc7a5bbe546bee24790b971c052100c8c7b2760491",
+   "bytes": 14088,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书.zip"
+   ]
+  },
+  {
+   "sha256": "d6e20d0c215976335c21dcc16ca1ecc4e2166d98d47e80190766f3ed79cf334f",
+   "bytes": 54354,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V22-V25_新增理论与精确证书_20261128.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V22-V25_新增理论与精确证书_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V22-V25_新增理论与精确证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "48b2989434f1c7ea1ccc989d2e0cc5d443a2b5363e59c936585904c15f01f53d",
+   "bytes": 17681,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V26-V29_新增理论与证书_20261128.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V26-V29_新增理论与证书_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V26-V29_新增理论与证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "0bad21c9cd056257932cc156fc0874507e31f799ed9f10875fc29299736e9c24",
+   "bytes": 94166,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "4574f443a4574ec73e3f7cd626c8792c6ef914ba4741f47bdd703935af6bf614",
+   "bytes": 29643,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V33-V36_新增证明与整数证书_20261128.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V33-V36_新增证明与整数证书_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V33-V36_新增证明与整数证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "904555f2869a1a3ee1cda2cfc613c9a1f3619fc52d0edb877d8196141412f5f7",
+   "bytes": 21919,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V37-V41_新定理_最小反例_精确证书_20261128.zip",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V37-V41_新定理_最小反例_精确证书_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V37-V41_新定理_最小反例_精确证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "056309c9a9165c3820455a906b95254953fe5eed155ce4e7ff4935514b014a5c",
+   "bytes": 29646,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V42-V47_全维局部稳定_全局11维严格证书_20261128.zip",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/new_research_20261128/Bell_A_V42-V47_全维局部稳定_全局11维严格证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "48fb87a38d3e895eca0f80aff4e2f6beba1a91a42e2fdc4dd339db04e638f137",
+   "bytes": 6087,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/search_six_parameter_tangent.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "0e66453d9ce6a5c3c23709c3839f01b817a1a041a305733d6a43f8e024efad2a",
+   "bytes": 2775,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/verify_v42_numeric_full_hessian.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "e47dc977bf0536f055f9505f346f459080cce56f270c243fb023789972a47d4b",
+   "bytes": 4519,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/verify_v42_v43.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "8987f53f07ec1c99898e48edbe8a776fa73630b5e5507fcff2fc4b89a2b852d7",
+   "bytes": 6214,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/verify_v44_variance.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "781c8cd0fdbfe5c0de1d12926a0b9d26661e68fd7bc304e464226299a671c8a1",
+   "bytes": 3346,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/verify_v45_bivector_sector.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "29d92c7e74380a708114560ffc867756438b3ca5aa7edae26c0bdcd967c78bdc",
+   "bytes": 3043,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/verify_v46_sharpener.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "e7b34555d7674225f35a2c0692c15833d98e09032314b8d015ebdee220614814",
+   "bytes": 3669,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V42_V44_Research/__pycache__/verify_v47_14th_gap.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "976402f554aa15a393bbf63a0aecaf698b29d6f11900edb3cbf3aa70d7b13235",
+   "bytes": 18858,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V48-V52_新增锐定理_最优谱常数_量子稳定性证书_20261128.zip",
+    "sources/Bell_A_增量归档_V48-V71_截至20261128/Bell_A_V48-V52_新增锐定理_最优谱常数_量子稳定性证书_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V48-V52_新增锐定理_最优谱常数_量子稳定性证书_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V48-V52_新增锐定理_最优谱常数_量子稳定性证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "aa3ff71e0e45236c43c2f878a2cc4738de943542d4ee686f57076babd30443cc",
+   "bytes": 17017,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V53-V56_新增全维稳定区_跨维Clifford定理_20261128.zip",
+    "sources/Bell_A_增量归档_V48-V71_截至20261128/Bell_A_V53-V56_新增全维稳定区_跨维Clifford定理_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V53-V56_新增全维稳定区_跨维Clifford定理_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V53-V56_新增全维稳定区_跨维Clifford定理_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "b9280eef8defb097327f0620ca159d3b6603d123a87a3d152492186c7f966c70",
+   "bytes": 19190,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V57-V60_奇偶Hessian定理_显式能量反例_完整谱测度_20261128.zip",
+    "sources/Bell_A_增量归档_V48-V71_截至20261128/Bell_A_V57-V60_奇偶Hessian定理_显式能量反例_完整谱测度_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V57-V60_奇偶Hessian定理_显式能量反例_完整谱测度_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V57-V60_奇偶Hessian定理_显式能量反例_完整谱测度_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "4b0b81e357c467264469281afdee03fac003410f4f39bc74190c75f04a1d5faf",
+   "bytes": 30849,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V61-V67_谱分布_手征能量_有限维数见证_二次定理_20261128.zip",
+    "sources/Bell_A_增量归档_V48-V71_截至20261128/Bell_A_V61-V67_谱分布_手征能量_有限维数见证_二次定理_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V61-V67_谱分布_手征能量_有限维数见证_二次定理_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V61-V67_谱分布_手征能量_有限维数见证_二次定理_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "ec6d419a34c03d2a87840607b52c22a3ff9230cb767345db98ba73493c470aaf",
+   "bytes": 30152,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128.zip",
+    "sources/Bell_A_增量归档_V48-V71_截至20261128/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "1f2bdbf939392f35c695f80b97e3a63a132df716e293e245d78524452888ff8d",
+   "bytes": 4641,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V68plus_20261128/__pycache__/optimize_critical.cpython-313.pyc",
+    "sources/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128/Bell_A_V68plus_20261128/__pycache__/optimize_critical.cpython-313.pyc",
+    "sources/Bell_A_增量归档_V48-V71_截至20261128/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128/Bell_A_V68plus_20261128/__pycache__/optimize_critical.cpython-313.pyc",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128/Bell_A_V68plus_20261128/__pycache__/optimize_critical.cpython-313.pyc",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128/Bell_A_V68plus_20261128/__pycache__/optimize_critical.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "f5e59e2403eb60713404d8e131b4b8d6bfa06d69c6c003b081e0acc78bbf08d6",
+   "bytes": 11682,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V72-V74_非等权二次定理_临界ETF障碍_实MUB改进_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "da728f845c34e2247180f5ee5fdafb3551b1478fa63e904caaa877028455dab4",
+   "bytes": 19942,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V72-V75_精确下极限_Sidon_Walsh_数学证明与证书_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128/Bell_A_V72-V75_精确下极限_Sidon_Walsh_数学证明与证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "889e12e9df08a50adddfe1cf3bc6f38a0f6024396af5026c3ba7264f06a42a7f",
+   "bytes": 7814,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V72-V76_20261128/__pycache__/verify_v75_sidon_walsh.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "2ddd1cef1cffa4584830dd29279849c5bcc2d884544d2ce669e0be750b1b0e3e",
+   "bytes": 23778,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V72-V76_锐渐近定理_通用核_Sidon_Walsh验证_20261128.zip",
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128/阶段原始成果包/Bell_A_V72-V76_锐渐近定理_通用核_Sidon_Walsh验证_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "c808f2124fc6ffcc654ec0624de95ce790d1d289761184b3ee7c1c5429eb986b",
+   "bytes": 13498,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V77-V79_显式去随机化_四重独立码_严格证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "632b593cc0d22e65410d33d748ba5ab1f1dcbb4f757f2f2355855a801a3e4218",
+   "bytes": 5431,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V77_V79_20261128/__pycache__/verify_v77.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "e4d6268b7627f2398a18b79872089d7e3489586499aeb60bb0ec74ee9658f402",
+   "bytes": 8429,
+   "reason": ".pyc",
+   "paths": [
+    "sources/Bell_A_V77_V79_20261128/__pycache__/verify_v77_v79.cpython-313.pyc"
+   ]
+  },
+  {
+   "sha256": "17b89b09da72d5bc67220ff287a3a452de68f5a36870c3882bb6a1199dba4d3a",
+   "bytes": 17898,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V80-V83_有效锐收敛_编码能量转换_四矩短证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "e526cd7a1ae627cd0f84dcbd26dae1368f4ac85fa9fcc972d715f6c1b89781ec",
+   "bytes": 19128,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V84-V88_临界设计刚性_Gold三值谱_48与992点严格证书_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "171f7363ebc3e847abbf2af7357ada91ce70572bb73485dd41b77fcdb7663691",
+   "bytes": 19582,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V89-V92_子空间碎片化相变_临界点严格禁阻_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "60bcb37d0a2ec56bd1e5628933fe7942f8cf03bbb64a223b193fb2a900edc110",
+   "bytes": 19927,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V93-V95_双向相变_120点有理见证_65_66锐整数门槛_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "5317a0086e1d7bd40020061e1776ccd8c2140f903abbfb8b4f287a1c81bdfce3",
+   "bytes": 15311,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_V96-V98_双费米子锐纯度_四维反对易容量_主角迹范数定理_20261129.zip"
+   ]
+  },
+  {
+   "sha256": "0ec4cf402cf1a9355afac34ce4c384cb5b1f8010b4643e760e900f263b3c6a34",
+   "bytes": 33801486,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全成果统一归档_截至V41_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "d494140ea0d28d74e856558ea96e37f09bfebe7e580b88a1c958b98f158105d9",
+   "bytes": 33831912,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "ca883f8dc6d460616254f9de942d60717bb20d514bc4138990fbf24d2f0247a5",
+   "bytes": 109724,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_增量归档_V48-V71_截至20261128.zip"
+   ]
+  },
+  {
+   "sha256": "da6bc1d5a2ed28c3385bb892a5373c15a0883f565792e9d3eaac9929560e26cd",
+   "bytes": 129217,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_大总包后全部新增_V48-V75_20261128.zip"
+   ]
+  },
+  {
+   "sha256": "aaa86a5a713cca72fb1f23c0902279bbac2db5bb533b73d176b51ff3229f2ccf",
+   "bytes": 145322,
+   "reason": ".zip",
+   "paths": [
+    "sources/Bell_A_大总包后全部新增_V48-V76_20261128.zip"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+V53 sample 0 U53= 1.293216502 U52= 1.342386271 improvement= 0.04916977
+V53 sample 30 U53= 1.019083495 U52= 1.02009362 improvement= 0.001010125
+V53 sample 60 U53= 1.717143428 U52= 1.785935765 improvement= 0.068792338
+V53 sample 90 U53= 1.97707288 U52= 2.037688531 improvement= 0.060615651
+V53 sample 120 U53= 1.130288541 U52= 1.152806331 improvement= 0.022517791
+V53: 150 independent 4x4 matrix/sphere-design checks passed; sharpened envelope <= V52
+V56: Clifford k= 5  d= 4  12 independent 2-design and Casimir tests passed
+V56: Clifford k= 7  d= 8  12 independent 2-design and Casimir tests passed
+V56: Clifford k= 9  d= 16  12 independent 2-design and Casimir tests passed
+ALL INDEPENDENT NUMERICAL TESTS PASSED

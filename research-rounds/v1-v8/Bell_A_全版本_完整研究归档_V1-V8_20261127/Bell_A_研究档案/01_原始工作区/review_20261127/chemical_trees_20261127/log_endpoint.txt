@@ -1,0 +1,48 @@
+       The logarithmic endpoint of an alternating particle chain
+
+
+                          Companion calculation, 27 November 2026
+
+
+    Consider
+       ∑k−1 positive periodic gaps di , an even number N of sites per period, mean spacing ℓ, and
+Dik = j=0 di+j . Write ⟨·⟩ for the mean over the starting site. For the potential − log r define
+the energy relative to the uniformly spaced chain of the same density by averaging within a period
+before summing:                                         ⟨         ⟩
+                                            ∑                 Dik
+                                 ∆log = −2     (−1) k+1
+                                                          log       .
+                                                              kℓ
+                                           k≥1
+
+Then
+                                   ∆log ≥ log ℓ − ⟨log di ⟩ ≥ 0,
+strictly for nonuniform gaps. This formulation specifies the normalization needed in the logarithmic
+clause of Remark 2.6 of Bétermin, Knüpfer and Nolte.
+    Indeed Dik = kℓ + eik , where the errors are uniformly bounded by periodicity and have zero site
+average for each k. Taylor expansion therefore bounds the absolute value of the averaged logarithm
+by C/k 2 . Likewise, for 0 < p ≤ 1 the second derivative of r−p /p is (p + 1)r−p−2 . At large k
+                                                                         −p
+the relevant radii are at least kℓ/2 ≥ 1, so the averaged difference (⟨Dik  ⟩ − (kℓ)−p )/p is bounded
+by C ′ /k 2 , uniformly in p. Finitely many small radii pose no problem. Dominated convergence
+identifies ∆log with the right-hand limit of (Ep (X) − Ep (uniform))/p.
+    The Riesz block bound gives the latter ratio a lower bound 2η(p)(⟨d−p
+                                            ∫ ∞ p−1
+                                                                              −p
+                                                                       i ⟩−ℓ )/p. Here 2η(p) → 1:
+by the Mellin representation, Γ(p)η(p) = 0 t /(et + 1) dt = 1/(2p) + O(1) as p ↓ 0. The error
+follows by splitting at one and using (et + 1)−1 = 1/2 + O(t) near zero; pΓ(p) → 1. Taking the limit
+and applying strict concavity of log proves the claim. The uniform chain attains zero directly.
+
+Priority. The all-positive-exponent Riesz result and a Gaussian disproof of Conjecture 2.7 are
+explicitly given in the public Jiang research draft and repository. Our earlier bibliography missed
+this direct precedent. Its Riesz conclusion and Gaussian counterexample should be credited as prior
+public work. The stronger block estimate used above also follows from the earlier spin-interface
+chessboard inequality, e.g. Goldman–Runa, Lemma 6.7. This endpoint calculation is a consequence
+under the normalization displayed above; priority for that consequence is unestablished.
+
+
+
+
+                                                 1
+

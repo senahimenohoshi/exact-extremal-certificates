@@ -1,0 +1,5 @@
+kernel 5−x−x²−2x³: q=32 d=22 N=1024 c=2.1157024793 rational strictly positive gap=0.00126607318626
+kernel 5−x−x²−2x³: q=64 d=44 N=4096 c=2.1157024793 rational strictly positive gap=0.000168480875346
+kernel 5−x−x²−2x³: q=128 d=88 N=16384 c=2.1157024793 rational strictly positive gap=2.71292487953e-05
+kernel 5−x−x²−2x³: q=256 d=176 N=65536 c=2.1157024793 rational strictly positive gap=4.02821172688e-06
+V76 EXACT POLYNOMIAL-KERNEL CHECKS PASSED

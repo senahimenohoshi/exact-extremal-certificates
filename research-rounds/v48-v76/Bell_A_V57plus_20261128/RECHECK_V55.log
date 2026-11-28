@@ -1,0 +1,15 @@
+V53: exact conditional angular spectral variance established for all six-parameter 4x4 Hermitian canonical matrices
+   t=0 endpoint on 1 .. 4/3 min Bernstein coefficient: 20066825167/243
+   t=0 endpoint on 4/3 .. 11/8 min Bernstein coefficient: 59659416646/729
+   t=0 endpoint on 11/8 .. 3/2 min Bernstein coefficient: 11872173507/128
+   t=0 endpoint on 3/2..infinity: all shifted power coefficients strictly positive
+  independent exact Sturm check: no roots in [1, infinity)
+   t=T endpoint on 1 .. 4/3 min Bernstein coefficient: 624627611759/6561
+   t=T endpoint on 4/3 .. 11/8 min Bernstein coefficient: 82842566719463/5225472
+   t=T endpoint on 11/8 .. 3/2 min Bernstein coefficient: 907269269177/8192
+   t=T endpoint on 3/2..infinity: all shifted power coefficients strictly positive
+  independent exact Sturm check: no roots in [1, infinity)
+V54: global 16D t<=9/25 quantitative tangent bound with gap >=1/3000 EXACTLY CERTIFIED
+V55: global 16D t<=19/40 quantitative tangent bound with gap >=1/10000 EXACTLY CERTIFIED
+V56: universal Clifford-Casimir coefficient 4(k-2)/k follows from grade-3 monomial orthogonality for k>=5
+ALL EXACT CERTIFICATES PASSED

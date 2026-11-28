@@ -1,0 +1,23 @@
+D10 rank9  classical=805  strict_margin_numerator_digits=42 PASS
+D11 rank8  classical=1088  strict_margin_numerator_digits=42 PASS
+D12 rank8  classical=1430  strict_margin_numerator_digits=43 PASS
+D13 rank7  classical=1837  strict_margin_numerator_digits=42 PASS
+D14 rank7  classical=2315  strict_margin_numerator_digits=43 PASS
+D15 rank7  classical=2870  strict_margin_numerator_digits=43 PASS
+D16 rank7  classical=3506  strict_margin_numerator_digits=43 PASS
+D17 rank7  classical=4230  strict_margin_numerator_digits=43 PASS
+D18 rank7  classical=5047  strict_margin_numerator_digits=44 PASS
+D19 rank7  classical=5964  strict_margin_numerator_digits=44 PASS
+ALL TEN FINITE EXACT INTEGER CERTIFICATES PASS
+8 real symmetric 4x4 involutions, all exact rational matrices
+coefficients sum 0 lower integer numerator 3504860976724 denominator 20000000000
+CERTIFIED POSITIVE CND QUADRATIC LOWER 876215244181/5000000000
+CERTIFIED UPPER 1752430527747/10000000000
+PASS: Schatten-1 trace-distance kernel is not CND on these 8 matrices
+Clifford 5 exact anticommutators PASS
+canonical involution trace/flatness/projection PASS
+exact S4 potential 48/35 pure bivector cross potential 44/35
+V35 angular Fourier argument is written out in V35_CLIFFORD_POTENTIAL.md
+symbolic unit tests PASS
+Clifford 7 generators in complex dimension 8: exact PASS
+Clifford 9 generators in complex dimension 16: exact PASS

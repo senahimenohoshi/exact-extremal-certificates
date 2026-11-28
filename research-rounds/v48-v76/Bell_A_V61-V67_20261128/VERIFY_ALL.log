@@ -1,0 +1,101 @@
+================= verify_v61_v64.py =================
+V61: exact beta-law moment formula checked for k=3..11, grades j=0..k, m=1..7
+V61 k=3 d=2 grade-blade spectra all PASS
+V61 k=4 d=4 grade-blade spectra all PASS
+V61 k=5 d=4 grade-blade spectra all PASS
+V61 k=6 d=8 grade-blade spectra all PASS
+V61 k=7 d=8 grade-blade spectra all PASS
+V61 k=8 d=16 grade-blade spectra all PASS
+V61 k=9 d=16 grade-blade spectra all PASS
+V62: universal strict energy-gain lower bound exact for k=3..199; symbolic proof for all k
+V62 k=4, atoms= 1, initial=1.000000000, gain=0.025079337, certified>0.000976562
+V62 k=4, atoms= 2, initial=1.090901594, gain=0.019486758, certified>0.000976562
+V62 k=4, atoms= 4, initial=1.242700229, gain=0.010147584, certified>0.000976562
+V62 k=4, atoms=16, initial=1.331009578, gain=0.004714490, certified>0.000976562
+V62 k=4, atoms=64, initial=1.348863780, gain=0.003616038, certified>0.000976562
+V62 k=6, atoms= 1, initial=1.000000007, gain=0.016899338, certified>0.000434028
+V62 k=6, atoms= 2, initial=1.193232793, gain=0.008931840, certified>0.000434028
+V62 k=6, atoms= 4, initial=1.285145324, gain=0.005142044, certified>0.000434028
+V62 k=6, atoms=16, initial=1.344814468, gain=0.002681728, certified>0.000434028
+V62 k=6, atoms=64, initial=1.370504021, gain=0.001622480, certified>0.000434028
+V62 k=8, atoms= 1, initial=1.000000007, gain=0.012741921, certified>0.000244141
+V62 k=8, atoms= 2, initial=1.147415506, gain=0.008171177, certified>0.000244141
+V62 k=8, atoms= 4, initial=1.232550471, gain=0.005531494, certified>0.000244141
+V62 k=8, atoms=16, initial=1.365165649, gain=0.001419646, certified>0.000244141
+V62 k=8, atoms=64, initial=1.381692769, gain=0.000907209, certified>0.000244141
+V63 k=3 irreducible central volume element = 1+0j times I
+V63 k=5 irreducible central volume element = 1+0j times I
+V63 k=7 irreducible central volume element = 1+0j times I
+V63 k=9 irreducible central volume element = 1+0j times I
+V63 k=3 balanced chirality blocks permit extra generator in d=4
+V63 k=5 balanced chirality blocks permit extra generator in d=8
+V63 k=7 balanced chirality blocks permit extra generator in d=16
+ALL V61-V64 CHECKS PASSED
+================= verify_v64_optimum.py =================
+k=  3 e_k=1.3333333333 eps*=0.1633634484 deltaE*=0.013212873122
+k=  4 e_k=1.3581221811 eps*=0.1192659828 deltaE*=0.006689793720
+k=  5 e_k=1.3714285714 eps*=0.0936217208 deltaE*=0.004005604475
+k=  6 e_k=1.3796796760 eps*=0.0769561732 deltaE*=0.002657595742
+k=  8 e_k=1.3893277856 eps*=0.0566745940 deltaE*=0.001410391294
+k= 10 e_k=1.3947761299 eps*=0.0448227555 deltaE*=0.000871239284
+k= 20 e_k=1.4049475047 eps*=0.0218807640 deltaE*=0.000202748420
+k=100 e_k=1.4124291191 eps*=0.0042895477 deltaE*=0.000007654455
+V64 exact quadratic optimization verified
+================= verify_v67_scaling.py =================
+V67 lower liminf coefficient exactly 107/16 - 4*sqrt(2) ~ 1.0306457505076199
+V67 upper limsup coefficient exactly 8 - 4*sqrt(2) ~ 2.34314575050762
+Finite d=5, N<=11: E_N <= 1.357560028735 < 1.357575757576 (exact rational)
+Finite d=6, N<=18: E_N <= 1.371176212784 < 1.371428571429 (exact rational)
+V67: all exact finite and asymptotic algebraic checks PASSED
+================= verify_small_integer_witnesses.py =================
+small_rank5_13.json: energy >= 114843719773399/84500000000000 ~ 1.359097275425; benchmark upper=1.358811040340; strict gap>=0.000286235085
+small_rank6_20.json: energy >= 274342442644543/200000000000000 ~ 1.371712213223; benchmark upper=1.371428571429; strict gap>=0.000283641794
+BOTH SMALL-INTEGER CERTIFICATES PASSED
+================= verify_finite_13_exact.py =================
+N= 13 k=5, integer coordinate magnitude<= 96989067
+Strict rational energy lower bound: 11486734814617/8450000000000
+Rational lower bound decimal: 1.3593769011381065
+Conservative sphere benchmark upper 640/471: 1.3588110403397027
+Strict rational separation >= 0.0005658607984037488
+Stronger actual benchmark e4=64/(15*pi) approx 1.35812218105084
+ALL EXACT 13-POINT CERTIFICATES PASSED
+================= verify_rank6_20_exact.py =================
+V65: rank-6 witness with N=20 unit vectors; integer coordinates max 92383491
+exact rational energy lower= 68595284816799/50000000000000
+decimal lower= 1.37190569633598
+rank-5 unrestricted moment-constrained distance supremum=48/35= 1.3714285714285714
+strict gap >= 0.00047712490740857145
+ALL EXACT 20-POINT CERTIFICATES PASSED
+================= verify_lower_cardinality.py =================
+N= 1 upper<=1.000000000000 <224/165=1.357575757576
+N= 2 upper<=1.207106781187 <224/165=1.357575757576
+N= 3 upper<=1.276142374916 <224/165=1.357575757576
+N= 4 upper<=1.310660171780 <224/165=1.357575757576
+N= 5 upper<=1.331370849899 <224/165=1.357575757576
+N= 6 upper<=1.339210167730 <224/165=1.357575757576
+N= 7 upper<=1.344720527661 <224/165=1.357575757576
+N= 8 upper<=1.348806570998 <224/165=1.357575757576
+N= 9 upper<=1.351957750969 <224/165=1.357575757576
+N=10 upper<=1.354462165106 <224/165=1.357575757576
+N=11 upper<=1.356500499380 <224/165=1.357575757576
+ALL N<=11 RATIONAL CARDINALITY EXCLUSIONS PASSED
+================= verify_rank6_lower_cardinality.py =================
+N= 1 upper=1.000000000000 < 48/35=1.371428571429
+N= 2 upper=1.207106781187 < 48/35=1.371428571429
+N= 3 upper=1.276142374915 < 48/35=1.371428571429
+N= 4 upper=1.310660171780 < 48/35=1.371428571429
+N= 5 upper=1.331370849898 < 48/35=1.371428571429
+N= 6 upper=1.345177968644 < 48/35=1.371428571429
+N= 7 upper=1.350794148738 < 48/35=1.371428571429
+N= 8 upper=1.354958736443 < 48/35=1.371428571429
+N= 9 upper=1.358170533989 < 48/35=1.371428571429
+N=10 upper=1.360723150976 < 48/35=1.371428571429
+N=11 upper=1.362800734689 < 48/35=1.371428571429
+N=12 upper=1.364524655293 < 48/35=1.371428571429
+N=13 upper=1.365978166413 < 48/35=1.371428571429
+N=14 upper=1.367220283854 < 48/35=1.371428571429
+N=15 upper=1.368294010118 < 48/35=1.371428571429
+N=16 upper=1.369231421985 < 48/35=1.371428571429
+N=17 upper=1.370056933906 < 48/35=1.371428571429
+N=18 upper=1.370789457423 < 48/35=1.371428571429
+ALL N<=18 IMPOSSIBILITY CERTIFICATES PASSED

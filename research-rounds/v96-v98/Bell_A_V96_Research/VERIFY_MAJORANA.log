@@ -1,0 +1,7 @@
+[MAJORANA] n=6, spinor_dim=8, max_pair_error=8.35e-16, sharp_Q=-0.600000000000
+[MAJORANA] n=8, spinor_dim=16, max_pair_error=1.05e-15, sharp_Q=-0.714285714286
+[MAJORANA] n=10, spinor_dim=32, max_pair_error=8.33e-16, sharp_Q=-0.777777777778
+[JENSEN SHARPNESS] theta=0.1, variance=0.00997, ratio=0.177330182926, limit=0.176776695297
+[JENSEN SHARPNESS] theta=0.01, variance=0.0001, ratio=0.176782219674, limit=0.176776695297
+[JENSEN SHARPNESS] theta=0.001, variance=1e-06, ratio=0.176776750433, limit=0.176776695297
+GENERAL MAJORANA CHECKS PASSED

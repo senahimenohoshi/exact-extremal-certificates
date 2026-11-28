@@ -1,0 +1,5 @@
+PASS E6: norm H=156, Bell integer upper=floor(sqrt(2)*H)=220, explicit L1=220; Weyl orbit model simulates all 1296 entries exactly
+PASS E6: 51,840-chamber exhaustive file is additional independent verification; beta_onebit=46/45 (>1), full Gram one-bit simulation
+E6 signed Weyl orbit classes: [(36, False, '1', '1'), (540, True, '0', '0'), (720, False, '1/2', '23/45')]
+PASS E8: m=120, H=1240, Q=1800, exact rigorous one-bit upper <= 1753 < Q, beta <= 1633/1680
+SUCCESS: exact E6 and E8 one-bit classification under full projective root Gram correlations

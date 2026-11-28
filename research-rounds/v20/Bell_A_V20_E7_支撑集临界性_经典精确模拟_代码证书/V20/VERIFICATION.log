@@ -1,0 +1,8 @@
+PASS: signed Weyl stabilizer, 8 valid orbitals + 4 forced-zero orbitals, 3844 matrix entries
+PASS: quantum Gram table lies in the 8-dimensional invariant subspace
+PASS: seven explicit deterministic one-bit protocols, exact positive rational weights
+PROVEN: H-twirl of seven weighted protocols = 62x62 E7 Gram correlation matrix
+PROVEN: global shared output flip gives zero marginals, hence the full ideal binary-output joint distribution
+COROLLARY: no Bell linear functional on these 62x62 root correlations can separate quantum from one-bit classical communication
+COROLLARY: the same holds on ANY common proper subset of the original 63 root measurements
+certificate weights: 46779/530066, 78135/2120264, 1847835/4240528, 308715/2120264, 429379/4240528, 334765/2120264, 36463/1060132

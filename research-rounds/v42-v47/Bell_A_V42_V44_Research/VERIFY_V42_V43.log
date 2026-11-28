@@ -1,0 +1,5 @@
+Exact hessians U: {'scalar': Fraction(0, 1), 'spin_radial': Fraction(16, 35), 'spin_tangent': Fraction(24, 35), 'bivector_tangent': Fraction(8, 35), 'bivector_radial': Fraction(16, 35)}
+Exact Hessians F=U−(36+12q)/35: {'scalar': Fraction(-24, 35), 'spin_radial': Fraction(-8, 35), 'spin_tangent': Fraction(0, 1), 'bivector_tangent': Fraction(-16, 35), 'bivector_radial': Fraction(-8, 35)}
+Orthonormal Clifford basis: I + 5 vectors + 10 bivectors = 16 dimensions verified
+Angular quadrature cross-check tang, radial: 0.11428571428571425 0.34285714285714286
+Global supporting inequality is automatic for q <= 0.215138433729 or q >= 2.291806010716

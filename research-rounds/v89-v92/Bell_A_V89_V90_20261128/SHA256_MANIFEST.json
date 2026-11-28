@@ -1,0 +1,86 @@
+{
+  "created": "2026-11-28",
+  "scope": "Bell A V89-V92 new results only",
+  "files": [
+    {
+      "file": "BASELINE_V84_RERUN.log",
+      "sha256": "61bcfaacd385dfa6835fbd628fded0ff6c26e610aac3c433432ea1dff813626f",
+      "bytes": 818
+    },
+    {
+      "file": "BASELINE_V88_RERUN.log",
+      "sha256": "0404f8b2e8c2744fc2acd830082a28eba1dd6c2c563832ab002b4d806de0fb23",
+      "bytes": 144
+    },
+    {
+      "file": "HIGH_IMPACT_NEXT.md",
+      "sha256": "ce451c7fd87b75eb79d7cc9833e5cb182c759dab4bcf9226c1b87d19e9d0d833",
+      "bytes": 1956
+    },
+    {
+      "file": "README_中文.md",
+      "sha256": "bdfbec1b92dbbafb126f5410d6d919a23dcd7896c270a0dc8cb68cbc1428d3a8",
+      "bytes": 3234
+    },
+    {
+      "file": "V89_SUBSPACE_FRAGMENTATION.md",
+      "sha256": "62acac4dfb9f84b7d1b5f7b36d82802ccb1795e36bd992aae35151a4d1cc3a0a",
+      "bytes": 4070
+    },
+    {
+      "file": "V90_UNIVERSAL_KERNEL_OVERLAP_PHASE.md",
+      "sha256": "1d87d8dec7649325d742d61df648f7c9f64e836f2cd6f9f70f0be9c9c7a8d73a",
+      "bytes": 3514
+    },
+    {
+      "file": "V91_FINITE_CRITICAL_INDECOMPOSABILITY.md",
+      "sha256": "7df02589ed565fecfab9ec92ead720fbf5b3cd385efac6102900133a5b928769",
+      "bytes": 2694
+    },
+    {
+      "file": "V92_FINITE_D20_UNLIMITED_SUPPORT_NOGO.md",
+      "sha256": "77d0e0c171c395c014ab487356debbd292c025ed458118f37dee7d0d7928beee",
+      "bytes": 1416
+    },
+    {
+      "file": "VERIFY_V89.log",
+      "sha256": "5b8f4c7fef52997c2ed2bb9c0d45fb93eb890f245a6e55ddce60c7c0cd5a3db4",
+      "bytes": 1757
+    },
+    {
+      "file": "VERIFY_V90.log",
+      "sha256": "89c76c8a705e905df03d8dcd3199ae06068496a53b326b17fc17de34cc68a082",
+      "bytes": 798
+    },
+    {
+      "file": "VERIFY_V91.log",
+      "sha256": "f6c9c4c815f7c83b50566477a8e8ab6fe9cbfcfd18de8dee03ecdbacb2eefa76",
+      "bytes": 831
+    },
+    {
+      "file": "VERIFY_V92.log",
+      "sha256": "59ea98f4851b66177ee506d95b1481c09e0df4a876468b714abd8fa433c68f24",
+      "bytes": 168
+    },
+    {
+      "file": "verify_v89.py",
+      "sha256": "bdc373111636d1997b5333373a2e9cefa62568629a81b7cb03beba1b5b7f1314",
+      "bytes": 2259
+    },
+    {
+      "file": "verify_v90.py",
+      "sha256": "2c6403da20ce2c7128652ff1468aa41fa9e5bb307013f265c471ee72f1058efc",
+      "bytes": 2253
+    },
+    {
+      "file": "verify_v91_finite.py",
+      "sha256": "1bb9688ccc71c7f70b597c4383dd07a97cf6ff5a6f95f573f13e2b3bb5148bef",
+      "bytes": 1580
+    },
+    {
+      "file": "verify_v92.py",
+      "sha256": "21d01cbf77a9b0772f8c87693e1c14ae183c697e9481bd41c953959de2ce12c8",
+      "bytes": 547
+    }
+  ]
+}

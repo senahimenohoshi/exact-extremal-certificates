@@ -1,0 +1,11 @@
+PASS exact Gold three-level law q=8, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Gold three-level law q=32, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Gold three-level law q=128, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Taylor coefficients: f, e_k and B_(k+1)-e_k up through k^-3
+PASS V84 exact stability budget against independent 65-digit weighted frame
+k=40    lower_threshold/k^2=0.957033397451 finite_linear_correction=-2.9444941223
+k=100   lower_threshold/k^2=0.998422900021 finite_linear_correction=-3.2222850486
+k=500   lower_threshold/k^2=1.023860282005 finite_linear_correction=-3.3927342514
+k=2000  lower_threshold/k^2=1.028932401293 finite_linear_correction=-3.4266984295
+PREDICTED finite linear correction = -3.438169808334012942552466
+ALL V84-V86 INDEPENDENT CHECKS PASSED

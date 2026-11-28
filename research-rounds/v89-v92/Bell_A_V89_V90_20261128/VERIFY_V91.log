@@ -1,0 +1,10 @@
+CERTIFIED NO-GO: total d= 5 N= 12 dims= (1, 4) reference-upper gap > 0.0009681389591875345
+CERTIFIED NO-GO: total d= 5 N= 12 dims= (2, 3) reference-upper gap > 0.0017235049247318196
+CERTIFIED NO-GO: total d= 6 N= 19 dims= (1, 5) reference-upper gap > 0.0009880094018117334
+CERTIFIED NO-GO: total d= 6 N= 19 dims= (2, 4) reference-upper gap > 0.0016047055691453419
+CERTIFIED NO-GO: total d= 6 N= 19 dims= (3, 3) reference-upper gap > 0.0017912291116862437
+CERTIFIED NO-GO: total d= 6 N= 20 dims= (1, 5) reference-upper gap > 0.0005085511128742094
+CERTIFIED NO-GO: total d= 6 N= 20 dims= (2, 4) reference-upper gap > 0.0011252472802078177
+CERTIFIED NO-GO: total d= 6 N= 20 dims= (3, 3) reference-upper gap > 0.0013117708227487197
+BONUS d5,N13 subspaces (2,3) excluded
+All finite low-dimensional complementary-split certificates PASS

@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=1in,vmargin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{A ten-carbon recurrence for the degree multiplicities of extremal alkane skeletons}
+\author{}
+\date{Research draft, 27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a hydrogen-suppressed alkane skeleton on $n\ge2$ vertices we maximize the sum of $|d(v)-d(w)|^{1/n}$ over all unordered pairs of carbon atoms. The maximizing degree multiplicity vector is unique and increasing the carbon count by ten adds exactly $(4,3,2,1)$ to it. In particular every maximizer has exactly $\lfloor n/10\rfloor$ quaternary carbons. The proof diagonalizes the objective on the plane prescribed by the handshaking identity and locates the nearest point of a parity lattice. A short rational interval certificate treats every order, including the infinite tail. For unrestricted chemical graphs we prove the reciprocal-exponent conjecture of Knor et al. for all orders. At orders divisible by four we also identify the sharp uniform constant in the reciprocal-exponent result of Dimitrov et al.
+\end{abstract}
+
+\section{The carbon skeleton}
+Write $x_i$ for the number of carbon atoms with exactly $i$ carbon neighbours. A saturated acyclic hydrocarbon with hydrogens suppressed gives a tree of maximum degree at most four; conversely each such tree is a carbon skeleton. We study an extremal property of its unlabelled connectivity. Several constitutional isomers can have the same four counts and hence the same score. No energetic or abundance model enters the definition.
+
+Knor et al.\ \cite{original} introduced the modified total sigma-irregularity
+\[
+ F_p(G)=\sum_{\{v,w\}\subset V(G)}|d(v)-d(w)|^p,\qquad p>0 .
+\]
+Their conjecture 10 concerns chemical graphs at $p=1/n$; their extremal sequences in that class are approximately balanced among four degrees. Imposing acyclicity changes the answer, because the sum of the degrees is fixed at $2n-2$. The edge-based sigma index studied for chemical trees in \cite{edge} uses a different set of pairs.
+
+\begin{theorem}\label{th:tree}
+Let $n=10q+r\ge2$, $0\le r<10$, and set
+\[
+ (k_0,\ldots,k_9)=(1,1,2,2,2,3,3,3,4,4).
+\]
+Among chemical trees of order $n$, precisely the trees with the following multiplicities maximize $F_{1/n}$:
+\[
+ (x_1,x_2,x_3,x_4)=(4q+k_r,\ 3q+r+2-2k_r,\ 2q+k_r-2,\ q).
+\]
+\end{theorem}
+For example $n=10,20,30$ give $(5,3,1,1)$, $(9,6,3,2)$, and $(13,9,5,3)$. For $n=10$ one realization is 2,2,4-trimethylheptane: carbons 2 and 4 on the heptane chain are quaternary and tertiary, respectively. The limiting fractions are $0.4,0.3,0.2,0.1$. These limits alone would not determine the residue corrections or the first appearance of a quaternary carbon at $n=10$ among maximizing trees.
+
+\section{A two-dimensional lattice}
+Write $(a,b,c,d)=(x_1,x_2,x_3,x_4)$, $u=2^p-1$, $v=3^p-1$. Counting degree differences gives
+\[
+ F_p=ab+bc+cd+(1+u)(ac+bd)+(1+v)ad .
+\]
+Reverse the four degree classes and separate the symmetric and antisymmetric coordinates $s=a+d$, $z=a-d$. The two linear constraints imply $b+c=n-s$ and $b-c=M-3z$ with $M=n+4$. Therefore an integer pair $(s,z)$ yields integer counts exactly when $s\equiv z\pmod 2$. Nonnegativity imposes $s\ge |z|$ and $n-s\ge |M-3z|$.
+Set $A=2+2u-v$, $B=10-6u+v$. Direct expansion gives
+\[
+ 4F_p=n^2-M^2+2n(1+u)s-As^2+(6-2u)Mz-Bz^2 .
+\]
+At $p=1/n$ both quadratic coefficients are positive, as is also certified below. The continuous centre is $S=n(1+u)/A$, $H=M(3-u)/B$. Maximization amounts to minimizing $A(s-S)^2+B(z-H)^2$.
+
+\begin{lemma}\label{lem:cell}
+For a proposed lattice point $(s_0,z_0)$ put $X=A(S-s_0)$, $Y=B(H-z_0)$. It is the unique closest lattice point if
+\[
+ |X|<A,\qquad |Y|<B,\qquad 2(|X|+|Y|)<A+B .
+\]
+\end{lemma}
+\begin{proof}
+A displacement $(i,j)$ changes the squared distance by
+$Ai^2-2Xi+Bj^2-2Yj$. If one component vanishes, the other's magnitude is at least two, and the change is positive. If both are nonzero, $Ai^2-2Xi\ge A-2|X|$, since $(|i|-1)(A(|i|+1)-2|X|)\ge0$. Apply the same bound to the other component.
+\end{proof}
+
+\section{A uniform certificate}
+Choose $(s_0,z_0)=(5q+k_r,3q+k_r)$. Put $t=1/n$, $U=(2^t-1)/t$, $V=(3^t-1)/t$, continuously extended at zero. The exact tests of Lemma~\ref{lem:cell} use only
+\begin{align*}
+ X &= V/2+(r/2-k_r)A,\\
+ Y &= 12-4u+4U/5-3V/10+(3r/10-k_r)B .
+\end{align*}
+These expressions avoid subtracting quantities of order $n$. The accompanying \texttt{check.py} bounds all three strict slacks below by $1/50$. For each residue it checks a single interval $0\le t\le 1/m_r$. Only $n=2,4,11$ need individual checks. The table records lower bounds rounded down to thousandths for the minimum of the three slacks.
+\[\begin{array}{c|rrrrrrrrrr} r&0&1&2&3&4&5&6&7&8&9\\ \hline m_r&10&21&12&3&14&5&6&7&8&9\\ 1000\times\text{lower bound}&289&26&334&846&1346&1154&1196&131&1263&205\end{array}\]
+ The constants in the certificate can be reproduced using the following instructions alone.
+
+For $b=2,3$, take $w=(b-1)/(b+1)$, sum the first twelve terms of $2\sum_{j\ge0}w^{2j+1}/(2j+1)$ and bound the omitted positive tail by $2w^{25}/(25(1-w^2))$. This certifies the enclosing decimal intervals $[l,h]=[0.6931,0.6932]$ for $b=2$ and $[1.0986,1.0987]$ for $b=3$. To bound $(b^t-1)/t$ on $[t_0,t_1]$, use the lower endpoint $l+l^2t_0/2$ and the upper endpoint $h+h^2t_1/[2(1-t_1h/3)]$. Indeed the positive series starts with $L+tL^2/2$, $L=\log b$, and the ratios after its second term are at most $tL/3$. Substitute these closed rational intervals into $A,B,X,Y$; upper-bound each absolute value by the larger absolute endpoint. All operations in the checker are exact. Lean 4.19.0 with Mathlib v4.19.0 verifies the polynomial diagonalization, Lemma~\ref{lem:cell}, and the thirteen rational box comparisons by kernel reduction. The real-series enclosures and the use of Pr\"ufer words are given in the text.
+
+The proposed lattice point gives exactly the four counts in Theorem~\ref{th:tree}. They are nonnegative by the displayed ten-entry table (for $r=0,1$, one has $q\ge1$). Their sum and degree sum have the required values. Prescribe $x_i$ labels of degree $i$ and place each label of degree $i$ exactly $i-1$ times in a Pr\"ufer word. Its length is $n-2$, so a tree realizes the counts, including the empty word for ethane. The strict lattice comparison proves the theorem.
+
+\section{Growth and constitutional isomers}
+The recurrence also gives a graph construction. Choose any leaf of an extremal skeleton and attach to it one end $A$ of a five-carbon path $A$--$B$--$C$--$D$--$E$. Give $C$ and $D$ one extra leaf each and $E$ three extra leaves. The ten new vertices contribute $(5,2,2,1)$, while the original leaf becomes secondary. The net increment is $(4,3,2,1)$, so the resulting skeleton is extremal at the new order. This is a graph operation; a chemical synthesis is outside the model.
+
+For decane the number of distinct maximizing constitutional isomers can be obtained without listing them. Suppress the three vertices of degree two. The remaining tree has adjacent vertices of degrees three and four, bearing two and three indistinguishable leaf branches respectively. Subdivide the central edge and the five leaf branches a total of three times. The numbers of subdivisions on a set of indistinguishable branches form a partition with at most as many parts as there are branches. The required orbit count is therefore
+\[
+ [z^3]\frac{1}{(1-z)^3(1-z^2)^2(1-z^3)}=17.
+\]
+As an independent check, leaf addition with canonical unrooted tree codes enumerates all constitutional skeletons through order 13. At orders $9,10,11,12,13$ the maximizing counts are respectively $9/35,17/75,33/159,73/355,174/802$ (number maximizing / number of skeletons). The script \texttt{isomers.py} checks scores directly from unordered vertex pairs, using integer $n$th powers to enclose both radical weights. Enumeration is independent of the proof of Theorem~\ref{th:tree}.
+
+\section{Releasing the tree constraint}
+We record a proof of Conjecture 10 in the preprint numbering of \cite{original}, including the three orders modulo four outside the scope of \cite{follow}. For $n\ge7$ the complete list of maximizing multiplicity vectors is
+\[
+\begin{array}{c|l}
+ n & (a,b,c,d)\\\hline
+4k-1 &(k,k-1,k,k)\\
+4k &(k,k,k,k)\\
+4k+1 &(k,k,k,k+1)\\
+4k+2 &(k,k+1,k,k+1)\text{ and its reversal}.
+\end{array}
+\]
+Existence of connected chemical graphs with the displayed sequences already follows from Theorem 9 of \cite{original}, which attains the same list at smaller positive exponents. Here we compare all integral count vectors directly at $p=1/n$.
+
+Put $y_i=x_i-n/4$, $Y=\sum y_i^2$, $L=y_1+y_4$, and $Q=u(y_1y_3+y_2y_4)+v y_1y_4$. Up to a constant depending only on $n$, the score is $-Y/2+nvL/4+Q$. Since $(39/35)^7>2$, $(41/35)^7>3$, concavity of the power $7/n$ gives $nu<4/5$ and $nv<6/5$. Thus $u+v<3/10$. The zero sum of the $y_i$ gives $|L|\le\sqrt Y$ by taking their inner product with $(1,-1,-1,1)/2$, while $|Q|\le(u+v)Y/2$. The centred score is consequently at most
+\[
+ -7Y/20+3\sqrt Y/10\le-Y/4+9/40.
+\]
+At a listed point write $D=Y=r(4-r)/4\le1$, $r=n\bmod4$. The terms $nvL/4+Q$ evaluate for $r=0,1,2,3$ to $0$, $nv/8-u/8-3v/16$, $(2u-v)/4$, and $nv/8-u/8+v/16$. All are nonnegative by $u<v$, $n\ge7$ and concavity of $x^{1/n}$. The centred score there is at least $-D/2$.
+
+For $t_i=x_i-\lfloor n/4\rfloor$, the exact identity $Y-D=\sum t_i(t_i-1)$ shows that any unbalanced integer vector has $Y\ge D+2$. Its score falls short by at least $1/40$. Among balanced vectors $x_1+x_3$ must be even. For $4k+1$ the extra entry is at degree two or four; choosing four gains $kv$. For $4k-1$ the deficient entry is at two or four; choosing two gains $kv$. For $4k+2$ only the two reversals survive and they have identical score. This proves the list.
+
+\section{A sharp finite-size correction for unrestricted chemical graphs}
+Dimitrov et al.\ \cite{follow} consider connected chemical graphs of order $n=4k\ge8$. Their Theorem 2.1 rounds the stationary point of a concave quadratic for $0<p\le1$. Theorem 2.2 uses its large-$n$ limit to propose a uniform threshold $4/\log3$ on $c=np$. We determine both the finite-size threshold and its infimum. Throughout this section $0<p\le1$.
+
+\begin{theorem}
+Define $h(t)=(3/2)^t-(1/2)^t$. There is a unique $t_n\in(0,1)$ satisfying $h(t_n)=4/(n+2)$. Balanced multiplicities uniquely maximize the score in multiplicity space for $c< c_n=nt_n$; at $c=c_n$ they tie with $(k+1,k-1,k-1,k+1)$, and for $c>c_n$ they lose. The sequence $c_n$ is strictly increasing towards $4/\log3$. Consequently the sharp upper endpoint of the uniform open interval starting at zero is
+\[
+ c_8=8t_8\simeq 3.05477642,\qquad h(t_8)=2/5 .
+\]
+\end{theorem}
+\begin{proof}
+The stationary displacement from the balanced vector in Theorem 2.1 of \cite{follow} is $k(3^p-1)/(1+2\cdot2^p-3^p)$. The denominator is positive for $0<p\le1$ by concavity of $x^p$. The first rounding transition at displacement $1/2$ is exactly $(n+2)h(p)=4$. The function $h$ increases strictly from zero to one on $[0,1]$. This proves the finite-size assertions, with a tie between the first two candidates at the boundary.
+
+Put $a=\log(3/2)$, $b=\log 2$ and $I(t)=\int_{-b}^a e^{tx}\,dx$. Then $h(t)=tI(t)$ and $c_n=C(t_n)$ with $C(t)=4/I(t)-2t$. For $0\le t\le1$, $I(t)\ge a+b/2>b$, as $e^{-b}=1/2$ and $a>b/2$. Further $I'(t)\ge I'(0)=(a^2-b^2)/2>-b^2/2$ by convexity of $I$. Hence
+$C'(t)=-4I'(t)/I(t)^2-2<0$.
+As $n$ grows, $t_n$ decreases strictly to zero. Thus $c_n$ increases to $C(0)=4/(a+b)$.
+\end{proof}
+The tree recurrence and the uniform threshold are two effects of integer multiplicities. The thresholds retain the rounding boundary at finite size. On trees the handshaking constraint changes both the ambient lattice and the limiting proportions.
+
+\begin{thebibliography}{9}
+\bibitem{original} M. Knor, R. \v Skrekovski, S. Filipovski, D. Dimitrov, Extremizing antiregular graphs by modifying total $\sigma$-irregularity, Applied Mathematics and Computation 490 (2025), 129199. \href{https://arxiv.org/abs/2411.01530}{arXiv:2411.01530}.
+\bibitem{follow} D. Dimitrov, S. Filipovski, M. Knor, R. \v Skrekovski, Modified total sigma-irregularity in chemical graphs, Discrete Mathematics Letters 18 (2026), 1--7. \href{https://doi.org/10.47443/dml.2026.041}{doi:10.47443/dml.2026.041}.
+\bibitem{edge} \v Z. Kovijani\'c Vuki\'cevi\'c, G. Popivoda, S. Vujo\v sevi\'c, R. \v Skrekovski, D. Dimitrov, The $\sigma$-Irregularity of Chemical Trees, MATCH Communications in Mathematical and in Computer Chemistry 91 (2024), 267--282. \href{https://doi.org/10.46793/match.91-1.267K}{doi:10.46793/match.91-1.267K}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,4 @@
+Exact 7-square identity proved by symbolic 4x4 Clifford multiplication.
+S(X)= 4*(5*a**2*b**2 + 5*a**2*c**2 + 5*a**2*h**2 + 5*a**2*r**2 + 3*a**2 + 30*a*b*c*r + 5*b**2*c**2 + 5*b**2*h**2 + 5*b**2*p**2 + 5*b**2*r**2 + 5*b**2 + 5*c**2*p**2 + 5*c**2*r**2 + 3*c**2)/5
+Closed 1D Clifford angular-integral formula checked on 100 independent cases.
+PASS V52 exact identities and external quadrature spot-check

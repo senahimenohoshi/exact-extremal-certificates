@@ -1,0 +1,14 @@
+V70 EXACT CERTIFICATE PASSED
+7 vectors (integer coordinates):
+(19, 0, 0, 0)
+(0, 19, 0, 0)
+(0, 0, 19, 0)
+(8, 8, 8, 13)
+(8, -8, -8, 13)
+(-8, 8, -8, 13)
+(-8, -8, 8, 13)
+inner-product class multiplicities: {'0': 3, '8/19': 12, '105/361': 6}
+strict 7-point rational lower bound:  32707165659053/24500000000000
+E7 greater than 4/3 by at least 121496977159/73500000000000
+numerical lower energy 1.3349863534307347 gap 0.0016530200974013605
+N<=5 and N=6 analytic strict exclusions PASSED

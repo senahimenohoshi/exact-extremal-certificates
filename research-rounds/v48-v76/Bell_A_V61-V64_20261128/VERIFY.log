@@ -1,0 +1,32 @@
+V61: exact beta-law moment formula checked for k=3..11, grades j=0..k, m=1..7
+V61 k=3 d=2 grade-blade spectra all PASS
+V61 k=4 d=4 grade-blade spectra all PASS
+V61 k=5 d=4 grade-blade spectra all PASS
+V61 k=6 d=8 grade-blade spectra all PASS
+V61 k=7 d=8 grade-blade spectra all PASS
+V61 k=8 d=16 grade-blade spectra all PASS
+V61 k=9 d=16 grade-blade spectra all PASS
+V62: universal strict energy-gain lower bound exact for k=3..199; symbolic proof for all k
+V62 k=4, atoms= 1, initial=1.000000000, gain=0.025079337, certified>0.000976562
+V62 k=4, atoms= 2, initial=1.090901594, gain=0.019486758, certified>0.000976562
+V62 k=4, atoms= 4, initial=1.242700229, gain=0.010147584, certified>0.000976562
+V62 k=4, atoms=16, initial=1.331009578, gain=0.004714490, certified>0.000976562
+V62 k=4, atoms=64, initial=1.348863780, gain=0.003616038, certified>0.000976562
+V62 k=6, atoms= 1, initial=1.000000007, gain=0.016899338, certified>0.000434028
+V62 k=6, atoms= 2, initial=1.193232793, gain=0.008931840, certified>0.000434028
+V62 k=6, atoms= 4, initial=1.285145324, gain=0.005142044, certified>0.000434028
+V62 k=6, atoms=16, initial=1.344814468, gain=0.002681728, certified>0.000434028
+V62 k=6, atoms=64, initial=1.370504021, gain=0.001622480, certified>0.000434028
+V62 k=8, atoms= 1, initial=1.000000007, gain=0.012741921, certified>0.000244141
+V62 k=8, atoms= 2, initial=1.147415506, gain=0.008171177, certified>0.000244141
+V62 k=8, atoms= 4, initial=1.232550471, gain=0.005531494, certified>0.000244141
+V62 k=8, atoms=16, initial=1.365165649, gain=0.001419646, certified>0.000244141
+V62 k=8, atoms=64, initial=1.381692769, gain=0.000907209, certified>0.000244141
+V63 k=3 irreducible central volume element = 1+0j times I
+V63 k=5 irreducible central volume element = 1+0j times I
+V63 k=7 irreducible central volume element = 1+0j times I
+V63 k=9 irreducible central volume element = 1+0j times I
+V63 k=3 balanced chirality blocks permit extra generator in d=4
+V63 k=5 balanced chirality blocks permit extra generator in d=8
+V63 k=7 balanced chirality blocks permit extra generator in d=16
+ALL V61-V64 CHECKS PASSED

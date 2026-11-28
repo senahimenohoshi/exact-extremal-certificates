@@ -1,0 +1,8 @@
+Machin rational enclosure: 3.1415926535 < pi < 3.1415926536: True True
+q=8    d=7    N=64     c=N/d²=1.306122449 max|W_nonzero|=5    certified gap >= 0.00266556001994  Walsh classes=4
+q=16   d=15   N=256    c=N/d²=1.137777778 max|W_nonzero|=9    certified gap >= 0.000243460105414  Walsh classes=6
+q=32   d=31   N=1024   c=N/d²=1.065556712 max|W_nonzero|=9    certified gap >= 2.68464405938e-05  Walsh classes=4
+q=64   d=62   N=4096   c=N/d²=1.065556712 max|W_nonzero|=18   certified gap >= 3.81022545586e-06  Walsh classes=9
+q=128  d=125  N=16384  c=N/d²=1.048576000 max|W_nonzero|=19   certified gap >= 5.01409546662e-07  Walsh classes=7
+q=256  d=251  N=65536  c=N/d²=1.040237457 max|W_nonzero|=37   certified gap >= 6.02978618719e-08  Walsh classes=16
+V75: ALL EXACT WALSH / MOMENT / ENERGY CERTIFICATES PASSED

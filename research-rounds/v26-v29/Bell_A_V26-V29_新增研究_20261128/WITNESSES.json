@@ -1,0 +1,8 @@
+{
+ "A15_two_messages": {"N":16,"permutation":[10,7,3,8,12,1,15,0,6,11,14,2,5,13,9,4],"score":960,"quantum_score":960},
+ "D9_two_messages": {"t":[4,-1,-8,5,-7,-3,6,0,2],"score":576,"quantum_score":576},
+ "E7_three_messages_exact": {"B":[[-19,-15,-11,-7,-3,1,5,49],[-7,33,1,-11,21,-19,13,-31],[25,5,21,-7,9,1,-11,-43]],"score":567,"quantum_score":567},
+ "E8_three_messages_exact": {"B":[[0,4,8,12,16,20,24,92],[20,4,68,0,8,-44,24,-48],[-28,-16,-72,20,0,44,-8,36]],"score":1800,"quantum_score":1800},
+ "E8_two_messages_optimum": {"B":[[0,4,8,12,16,20,24,92],[24,4,72,-44,12,-20,40,-8]],"score":1753,"quantum_score":1800,"diagonal_preserving_beta":"1633/1680"},
+ "E6_two_messages_V25_dependency": {"score":220,"quantum_score":216,"note":"V25 exact 1296-entry certificate; not re-invented in this package"}
+}

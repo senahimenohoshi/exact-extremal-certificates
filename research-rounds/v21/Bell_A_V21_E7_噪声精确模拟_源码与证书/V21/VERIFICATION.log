@@ -1,0 +1,6 @@
+PASS: exact E7 Weyl signed pair orbit classification (diagonal/nonorthogonal/frustrated orthogonal)
+PASS: two complete deterministic one-bit protocols: (diagonal sum, off-diagonal signed sum) = (63,1000) and (57,1000)
+PASS: Weyl orbit twirl and weights 11/12,1/12 reproduce all 3969 entries eta*G, eta=125/126 exactly
+PASS: a simultaneous shared random output flip makes both marginals zero without altering correlations
+THEOREM: the entire 63x63 ideal E7 binary behavior at uniform visibility 125/126 has an explicit one-way one-bit classical simulation
+NOT PROVEN: whether this is the optimal one-bit simulable visibility

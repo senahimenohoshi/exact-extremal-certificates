@@ -1,0 +1,219 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype,hyperref}
+\usepackage[T1]{fontenc}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Pcal}{\mathcal P}
+\newcommand{\Dcal}{\mathcal D}
+\title{Exact One-Bit Classical Bounds for a Family of Root-System Bell Inequalities\\[2mm]\large A rational lattice-defect approach and finite-dimensional certificates}
+\author{Research draft --- author information to be added}
+\date{27 November 2026 --- working manuscript, not submitted}
+\begin{document}
+\maketitle
+\begin{abstract}
+For Gram-type correlation Bell matrices associated with the type-$D_n$ root systems, we derive an exact-arithmetic upper bound on the classical value assisted by a single bit of communication. The bound uses the squared distance of a Weyl-orbit representative from a rationally rescaled integer lattice. Explicit signed-permutation strategies attain the resulting bounds for every $4\le n\le 18$, including the previously numerically conjectured $D_{10}$ value of $805$. We also prove that the quantum optimum of these Gram matrices equals $n(n-1)^2$, yielding an exact transition: $D_9$ saturates the one-bit classical bound, whereas all $n\ge10$ exhibit a strict quantum excess. The lattice-defect argument subsumes the arithmetic obstruction used for the exceptional $E_7$ construction. All new finite-dimensional claims are accompanied by a short, deterministic, integer-only verification program. This draft does not claim a complete Lean formalization or an exhaustive priority audit.
+\end{abstract}
+
+\section{Motivation and provenance}
+M\'arton, Bene, Divi\'anszky and V\'ertesi identified a one-bit classical strategy of score $805$ for the $90\times 90$ Fishburn--Reeds Gram inequality (type $D_{10}$), and a rigorous bound of $806$, leaving exact optimality unproved \cite{marton2024}. They likewise reported $563$ as a heuristic value for an $E_7$ example. The arithmetic proof of those two isolated bounds in the accompanying research notes motivates the present family-wide extension. Type-$D_n$ zonotopes and Weyl orbits are established mathematical objects; in particular, the relation between reflection root systems and vertex-transitive zonotopes is not claimed as new \cite{winter2021}. Our mathematical contribution is the explicit one-bit lattice-defect upper bound and its matching finite-dimensional certificates, not the identification of Coxeter permutahedra themselves.
+
+\section{Definition of the Bell family and exact one-bit reduction}
+Fix $n\ge4$. Let
+\begin{equation}
+\mathcal R_n=\{e_i+e_j,\ e_j-e_i:0\le i<j\le n-1\}\subset\R^n,\qquad m=|\mathcal R_n|=n(n-1).
+\end{equation}
+Each root has norm $\sqrt{2}$. The $m\times m$ real correlation Bell matrix is
+\begin{equation}\label{eq:bell}
+M_{rr'}=\frac{r\cdot r'}2\quad (r,r'\in\mathcal R_n).
+\end{equation}
+We write $L_n$ for the maximum of $\sum_{r,r'}M_{rr'}\,a(r) b(m(r),r')$ over deterministic Alice-to-Bob protocols: Alice has a binary output $a(r)$ and transmits a single bit $m(r)$; Bob chooses one binary response function for each bit. Shared randomness cannot increase this maximum, since the objective is affine in randomized mixtures. Because $M$ is symmetric, reversing the communication direction yields the same optimum.
+
+Let $\Pcal_n$ be the set of all signed permutations of $(0,1,\ldots,n-1)$, with zero's sign immaterial, and set
+\begin{equation}
+N_n=\sum_{j=0}^{n-1}j^2=\frac{n(n-1)(2n-1)}6.
+\end{equation}
+The type-$D_n$ root zonotope $Z_n=\sum_{r\in\mathcal R_n}[-r,r]$ has vertex set $2\Pcal_n$: in the chamber $0<x_0<x_1<\cdots<x_{n-1}$, the positive root sum equals $2(0,1,\ldots,n-1)$, and the Weyl group acts by even signed permutations. A zero coordinate makes the parity restriction vacuous for this orbit. This also follows from the standard root-system zonotope theory \cite{winter2021}.
+
+\begin{lemma}[Four-orbit-vertex reduction]\label{lem:four}
+For the Bell matrix \eqref{eq:bell},
+\begin{equation}\label{eq:four}
+L_n=\max_{p,q,s,t\in\Pcal_n}\bigl[p\cdot(s+t)+q\cdot(s-t)\bigr]
+=\max_{s,t\in\Pcal_n}\sum_{0\le i<j<n}\!
+\begin{bmatrix}
+\max\{|s_i+s_j|,|t_i+t_j|\}\\
+{}+\max\{|s_i-s_j|,|t_i-t_j|\}
+\end{bmatrix}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For any of Bob's two response strings, the signed root sum $B_c=\sum_{r'}b(c,r')r'$ belongs to $Z_n$. Optimizing Alice's output and transmitted bit gives $\frac12\sum_r\max\{|r\cdot B_0|,|r\cdot B_1|\}$. This function is convex in either $B_c$, so its maximum over the zonotope occurs at vertices $B_0=2s$ and $B_1=2t$. Hence $L_n=\max_{s,t\in\Pcal_n}\sum_r\max\{|r\cdot s|,|r\cdot t|\}$, yielding the second formula. For any real $A,B$, $2\max(|A|,|B|)=|A+B|+|A-B|$. The support function $\sum_r|r\cdot x|$ of $Z_n$ equals $2\max_{p\in\Pcal_n}p\cdot x$. Applying these identities independently for $x=s+t$ and $x=s-t$ yields the first formula.
+\end{proof}
+
+\section{The rational lattice-defect theorem}
+For positive integers $a,b$, define
+\begin{equation}\label{eq:defect}
+\delta_{a,b}(n)=\sum_{j=0}^{n-1}\operatorname{dist}(bj,a\Z)^2
+=\sum_{j=0}^{n-1}\min\{(bj\bmod a)^2,((-bj)\bmod a)^2\}.
+\end{equation}
+Here $z\bmod a\in\{0,\ldots,a-1\}$. Every term is a nonnegative integer.
+\begin{theorem}[Lattice-defect bound]\label{thm:bound}
+For every $n\ge4$ and positive integers $a,b$,
+\begin{equation}\label{eq:main}
+\boxed{\displaystyle L_n\le \left\lfloor\frac{(2a^2+b^2)N_n-\delta_{a,b}(n)}{ab}\right\rfloor.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Take arbitrary $p,q,s,t\in\Pcal_n$, and put $F=p\cdot(s+t)+q\cdot(s-t)$. The equality $\|p\|^2=\|q\|^2=\|s\|^2=\|t\|^2=N_n$ gives the exact integer identity
+\begin{equation}\label{eq:energy}
+\begin{split}
+&\|a(s+t)-bp\|^2+\|a(s-t)-bq\|^2\\
+&\quad=(4a^2+2b^2)N_n-2abF.
+\end{split}
+\end{equation}
+Since each coordinate of $s\pm t$ is an integer and the absolute coordinates of each of $p,q$ run through $0,\ldots,n-1$, each squared norm on the left is at least $\delta_{a,b}(n)$, regardless of the signs and permutations. Therefore $2\delta_{a,b}(n)\le(4a^2+2b^2)N_n-2abF$. Rearrangement yields the real upper bound inside \eqref{eq:main}; $F$ is an integer by \eqref{eq:four}, so taking the floor is valid.
+\end{proof}
+The familiar continuous estimate $L_n\le 2\sqrt2\,N_n$ follows from \eqref{eq:four} by Cauchy--Schwarz and the parallelogram identity. The proof of Theorem \ref{thm:bound} is stronger whenever the nonzero lattice-defect term excludes the final integer below that continuous estimate.
+
+\section{Fifteen matching exact bounds}
+With $s=(0,1,\ldots,n-1)$ fixed, let $t\in\Pcal_n$ be a signed permutation. Its objective value is
+\begin{equation}\label{eq:witnessscore}
+W_n(t)=\sum_{i<j}\left[\max\{i+j,|t_i+t_j|\}+\max\{j-i,|t_i-t_j|\}\right].
+\end{equation}
+By Lemma \ref{lem:four} every such $t$ is a feasible deterministic one-bit strategy. The table reports $L_n$ and the rational pair $(a,b)$ giving an equal upper bound using Theorem \ref{thm:bound}. All values are verified in integer arithmetic by \texttt{verify\_dn.py}, and the full list of $t$ vectors is provided in Appendix \ref{app:certs}.
+\begin{table}[h!]
+\centering\small
+\begin{tabular}{rrrrrrr}
+\toprule
+$n$ & $m=n(n-1)$ & $(a,b)$ & $\delta_{a,b}(n)$ & $L_n$ & $Q_n$ & $Q_n-L_n$\\
+\midrule
+4&12&(2,3)&2&39&36&$-3$\\
+5&20&(2,3)&2&84&80&$-4$\\
+6&30&(2,3)&3&155&150&$-5$\\
+7&42&(12,17)&91&256&252&$-4$\\
+8&56&(5,7)&15&395&392&$-3$\\
+9&72&(5,7)&16&576&576&0\\
+10&90&(5,7)&20&805&810&5\\
+11&110&(5,7)&20&1088&1100&12\\
+12&132&(5,7)&24&1430&1452&22\\
+13&156&(5,7)&25&1837&1872&35\\
+14&182&(5,7)&26&2315&2366&51\\
+15&210&(5,7)&30&2870&2940&70\\
+16&240&(5,7)&30&3506&3600&94\\
+17&272&(5,7)&34&4230&4352&122\\
+18&306&(12,17)&201&5047&5202&155\\
+\bottomrule
+\end{tabular}
+\caption{Exact Alice-to-Bob one-bit bounds for the standard $D_n$ Gram correlation Bell matrices and exact quantum optima. A negative final column means that one-bit classical communication can reproduce a larger Bell score than the optimal unassisted quantum correlation.}
+\label{tab:bounds}
+\end{table}
+
+\begin{corollary}\label{cor:exact}
+The exact values of $L_n$ for $4\le n\le18$ are those in Table \ref{tab:bounds}.
+\end{corollary}
+\begin{proof}
+For each row, the integer-only verification code checks that $t$ is a signed permutation, computes $W_n(t)$, and checks that the floor in \eqref{eq:main} equals $W_n(t)$. This is a finite collection of explicitly supplied arithmetic certificates; it does not rely on the optimality of simulated annealing or on an unchecked optimization routine.
+\end{proof}
+
+\section{Exact quantum value and transition dimension}
+\begin{proposition}\label{prop:quantum}
+For the matrix \eqref{eq:bell}, the maximal quantum correlation value is
+\begin{equation}\label{eq:quantum}
+Q_n=n(n-1)^2.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let $R$ be the $m\times n$ matrix whose rows are $r/\sqrt2$. Each unordered pair of coordinates contributes two orthogonal roots, hence $R^TR=(n-1)I_n$. Thus $M=RR^T$ is positive semidefinite, with largest eigenvalue $n-1$. By the real-unit-vector representation of quantum correlation Bell expressions, an arbitrary quantum strategy may be written as unit vectors $u_r,v_{r'}$ in a real inner-product space, and its score is $\sum_{r,r'}M_{rr'}u_r\cdot v_{r'}$. The operator-norm and Frobenius inequalities imply
+\begin{equation*}
+\sum_{r,r'}M_{rr'}u_r\cdot v_{r'}\le\|M\|_{\rm op}\,\|U\|_F\,\|V\|_F=(n-1)m.
+\end{equation*}
+Equality is attained by $u_r=v_r=r/\sqrt2$, giving $\mathrm{tr}(M^2)=m(n-1)$. The vector representation admits a finite-dimensional binary-observable quantum realization, proving \eqref{eq:quantum}.
+\end{proof}
+\begin{theorem}[Sharp root-family threshold]\label{thm:threshold}
+For the matrices \eqref{eq:bell}, $Q_n\le L_n$ for $4\le n\le9$, with $Q_9=L_9=576$. For every integer $n\ge10$, $Q_n>L_n$. Thus $n=10$ is the first dimension in this particular $D_n$ Gram family with a quantum correlation value strictly beyond one-bit classical communication.
+\end{theorem}
+\begin{proof}
+For $4\le n\le9$, the inequality follows from the explicitly verified strategy scores in Table \ref{tab:bounds}. For $n\ge10$, Cauchy--Schwarz gives $L_n\le2\sqrt2 N_n$, whereas
+\begin{equation*}
+\frac{Q_n}{2\sqrt2 N_n}=\frac{3(n-1)}{\sqrt2(2n-1)}>1
+\quad\Longleftrightarrow\quad n>\frac{3-\sqrt2}{3-2\sqrt2}\approx9.2426.
+\end{equation*}
+The inequality is satisfied by all integers $n\ge10$.
+\end{proof}
+The threshold is specific to this Gram-matrix family: it does not rule out quantum-over-one-bit separations in other Bell scenarios or lower-dimensional constructions. Also, the $D_{10}$ case and its quantum excess are previously reported \cite{marton2024}; the threshold is presented here as a family-wide characterization, not independently advertised as an unprecedented physical effect.
+
+
+\section{An orbit-lattice transfer principle}
+The preceding argument is not restricted to type $D$. The following formulation makes the transfer from reflection geometry to Diophantine approximation explicit.
+
+\begin{proposition}[Orbit-lattice transfer]\label{prop:transfer}
+Let $r_1,\ldots,r_m\in\R^d$, let $Z=\sum_i[-r_i,r_i]$, and suppose that the vertices $\mathcal V=\operatorname{vert}(Z)$ form a single orbit under a finite orthogonal group $W$. Write $\|v\|^2=H$ for their common squared norm, and let $M_{ij}=r_i\cdot r_j/\gamma$ for a positive normalization $\gamma$. For positive integers $a,b$, set
+\begin{equation}\label{eq:orbitdelta}
+\Delta_{a,b}=\min_{U\in\mathcal V+\mathcal V}\|aU-bv_0\|^2,
+\end{equation}
+where $v_0\in\mathcal V$ is any fixed representative. Then the one-bit classical value satisfies
+\begin{equation}\label{eq:orbitbound}
+\boxed{\displaystyle
+L_{1\mathrm{bit}}(M)\le\frac{(2a^2+b^2)H-\Delta_{a,b}}{2\gamma ab}.}
+\end{equation}
+Any computable lower bound on $\Delta_{a,b}$ remains valid in place of $\Delta_{a,b}$ on the right-hand side. When the Bell value is known to take values in a discrete subgroup, this real bound can also be rounded down to the appropriate discrete level.
+\end{proposition}
+\begin{proof}
+The same optimization and support-function argument as in Lemma \ref{lem:four} gives
+\[
+2\gamma L_{1\mathrm{bit}}(M)
+=\max_{P,Q,S,T\in\mathcal V}
+\bigl[P\cdot(S+T)+Q\cdot(S-T)\bigr].
+\]
+Central symmetry implies $\mathcal V-\mathcal V=\mathcal V+\mathcal V$. Given $P\in\mathcal V$, choose $w\in W$ sending $P$ to $v_0$. Because $w$ is orthogonal and preserves $\mathcal V+\mathcal V$, it follows that $\|a(S+T)-bP\|^2\ge\Delta_{a,b}$, and likewise for $\|a(S-T)-bQ\|^2$. Their sum equals $(4a^2+2b^2)H-2ab[P\cdot(S+T)+Q\cdot(S-T)]$. Applying the two lower bounds and rearranging proves \eqref{eq:orbitbound}.
+\end{proof}
+
+For $D_n$, use $\gamma=2$, $v_0=2(0,\ldots,n-1)$, and $H=4N_n$. Since $\mathcal V+\mathcal V\subseteq2\Z^n$, one has $\Delta_{a,b}\ge4\delta_{a,b}(n)$, and \eqref{eq:orbitbound} becomes Theorem \ref{thm:bound} before taking the integer floor. For $E_7$, the more informative lattice coset consists of vectors whose eight coordinates are all congruent to $0$ or all congruent to $2$ modulo $4$. This is precisely what makes the exceptional-case lattice defect strong enough to close a one-unit gap. The general proposition does not claim that the Coxeter orbit classification is new; its Bell optimization consequence and explicit arithmetic certificates are the proposed additions.
+
+\section{Connection to the exceptional $E_7$ bound}
+The same general mechanism applies when vertices lie in a nontrivial lattice coset rather than the whole integer lattice. The accompanying source notes represent the $63$ positive $E_7$ root directions by length-$\sqrt8$ integer vectors, with orbit representative
+\[
+B=(-19,-15,-11,-7,-3,1,5,49),\qquad\|B\|^2=3192.
+\]
+Each signed-root sum lies in the $E_7$ Weyl orbit of $B$ and its coordinates are uniformly congruent to $1$ or $3$ modulo $4$. Hence, after a Weyl transformation fixing one orbit representative to $B$, the coordinate vector $U$ obtained by adding or subtracting two vertices is uniformly congruent to $0$ or $2$ modulo $4$. For $a=5,b=7$, the minimum of $\|5U-7B\|^2$ over each of these two congruence classes is $248$. The analogous lower bound holds independently for both squared norms. Using the scaled $E_7$ identity $16L= P\cdot(S+T)+Q\cdot(S-T)$ gives
+\[
+496\le198\cdot3192-1120L\quad\Longrightarrow\quad L<564.
+\]
+The integer property of $L$ follows from divisibility by $8$ of all vertex-root inner products. A signed-root witness attains $563$, establishing the exact value $L(E_7)=563$. This argument is recorded in the source package's Lean arithmetic certificate and Python witness checker; a complete formal proof of the Weyl-chamber and physical-strategy reduction is a separate formalization task. The present $D_n$ theorem thus generalizes the \emph{lattice-defect mechanism}, not the already known finite-root-system geometry.
+
+\section{Scope, reproducibility, and outstanding tasks}
+The integer-bound theorem, explicit strategy vectors, and $D_n$ threshold have closed human-readable proofs. The included Python verifier needs no third-party libraries. The computational search is a discovery tool only: none of the proof statements depends on its convergence. An end-to-end Lean kernel proof of the root-zonotope vertex reduction and the $D_n$ family theorem has \emph{not} been completed. The present literature check found the $2024$ $D_{10}$ heuristic and $2026$ studies of \emph{local} Bell bounds, but does not rule out independent earlier results on individual small-$n$ one-bit optima. Before submission, the main priorities are an exhaustive priority check for the $D_4$--$D_{18}$ sequence and a genuinely transferable theorem beyond a finite table (for example, stronger orbit-lattice constraints or an infinite exact subfamily). The $D_{10}$ and $E_7$ exact bounds are part of the earlier source research notes and should not be misrepresented as first proposed numerical values.
+
+\appendix
+\section{Explicit signed-permutation certificates}\label{app:certs}
+Set $s=(0,1,\ldots,n-1)$. For each $n$, let $t$ be the vector below. In every case the absolute coordinates of $t$ are exactly $0,\ldots,n-1$, and direct evaluation of \eqref{eq:witnessscore} equals the $L_n$ in Table \ref{tab:bounds}.
+\begin{align*}
+4:&\ (1,-3,2,0),\\
+5:&\ (0,-3,4,-2,1),\\
+6:&\ (0,-3,-5,4,2,-1),\\
+7:&\ (-3,-6,2,-1,5,-4,0),\\
+8:&\ (0,7,-5,2,6,-4,1,-3),\\
+9:&\ (4,-1,-8,5,-7,-3,6,0,2),\\
+10:&\ (9,2,8,-1,7,-5,6,0,-3,-4),\\
+11:&\ (10,8,1,-9,0,-3,6,-7,5,-2,4),\\
+12:&\ (-1,-6,-10,-3,-11,-8,9,7,4,-5,0,2),\\
+13:&\ (4,2,-9,11,-10,12,3,6,-7,-8,0,5,-1),\\
+14:&\ (0,5,-9,13,6,-8,-11,12,-10,2,7,3,-4,-1),\\
+15:&\ (11,-2,1,7,14,12,-10,13,8,-9,-4,3,-5,0,-6),\\
+16:&\ (0,15,5,14,8,-10,-7,13,-12,-1,11,3,-9,6,-4,-2),\\
+17:&\ (-11,-16,-5,3,14,-4,8,13,-15,12,-10,-7,-2,0,9,-6,1),\\
+18:&\ (0,-14,-13,16,1,-12,17,-3,9,15,-11,4,8,-10,-5,6,-2,-7).
+\end{align*}
+The rational pairs $(a,b)$ and all coordinatewise lattice defects are recorded in Table \ref{tab:bounds}. To reproduce the entire table, run \texttt{python3 verify\_dn.py}.
+
+\begin{thebibliography}{9}
+\bibitem{marton2024} I. M\'arton, E. Bene, P. Divi\'anszky, and T. V\'ertesi, ``Beating one bit of communication with and without quantum pseudo-telepathy,'' \emph{npj Quantum Information} (2024), DOI: \href{https://doi.org/10.1038/s41534-024-00874-1}{10.1038/s41534-024-00874-1}.
+\bibitem{winter2021} M. Winter, ``Classification of Vertex-Transitive Zonotopes,'' \emph{Discrete \& Computational Geometry} (2021), DOI: \href{https://doi.org/10.1007/s00454-021-00303-6}{10.1007/s00454-021-00303-6}.
+\bibitem{marton2026} I. M\'arton et al., ``Exact classical bounds of bipartite correlation Bell inequalities using improved branch-and-bound,'' arXiv:2611.22893 (2026); note that this study concerns local rather than one-bit classical bounds.
+\end{thebibliography}
+\end{document}

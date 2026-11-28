@@ -1,0 +1,35 @@
+{
+  "baseline": "V47",
+  "entries": [
+    {
+      "file": "Bell_A_V48-V52_新增锐定理_最优谱常数_量子稳定性证书_20261128.zip",
+      "bytes": 18858,
+      "sha256": "976402f554aa15a393bbf63a0aecaf698b29d6f11900edb3cbf3aa70d7b13235",
+      "members": 14
+    },
+    {
+      "file": "Bell_A_V53-V56_新增全维稳定区_跨维Clifford定理_20261128.zip",
+      "bytes": 17017,
+      "sha256": "aa3ff71e0e45236c43c2f878a2cc4738de943542d4ee686f57076babd30443cc",
+      "members": 11
+    },
+    {
+      "file": "Bell_A_V57-V60_奇偶Hessian定理_显式能量反例_完整谱测度_20261128.zip",
+      "bytes": 19190,
+      "sha256": "b9280eef8defb097327f0620ca159d3b6603d123a87a3d152492186c7f966c70",
+      "members": 12
+    },
+    {
+      "file": "Bell_A_V61-V67_谱分布_手征能量_有限维数见证_二次定理_20261128.zip",
+      "bytes": 30849,
+      "sha256": "4b0b81e357c467264469281afdee03fac003410f4f39bc74190c75f04a1d5faf",
+      "members": 26
+    },
+    {
+      "file": "Bell_A_V68-V71_正交基_MUB_精确七点_设计阈值_20261128.zip",
+      "bytes": 30152,
+      "sha256": "ec6d419a34c03d2a87840607b52c22a3ff9230cb767345db98ba73493c470aaf",
+      "members": 26
+    }
+  ]
+}

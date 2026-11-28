@@ -155,6 +155,14 @@ Each package directory also carries a `verification.txt` with its captured outpu
 ./verify_all.sh /path/to/mathlib4-v4.19.0
 ```
 
+## Research Rounds V1–V98 (working trail)
+
+[`research-rounds/`](./research-rounds/) holds every round as it was produced — 627 files across 19 version buckets, with the nested ZIPs expanded, `%XX`-encoded names decoded, and byte-identical copies stored once. It is where the unfinished work lives: proofs in progress, verifiers, logs, figures, and the rounds that never made it into a manuscript.
+
+👉 Start at [`research-rounds/README.md`](./research-rounds/README.md) for the per-round index and the status caveats.
+
+> **Same warning as below, only louder.** Nothing in `research-rounds/` is peer reviewed, and unlike the curated packages it is **not exercised by CI** — a failing script there usually means a moved input or a missing optional dependency, but it also means nothing is automatically re-checked. Physical $d=4$ stays open in every round that touches it.
+
 ## Master Archive (V1–V98)
 
 Everything in this repository is curated: a claim appears here only after its certificate reproduces. The **complete working trail**, including superseded drafts, failed searches, raw logs and the per-round ZIPs as originally produced, is preserved separately as a release asset so that it does not bloat the git history:

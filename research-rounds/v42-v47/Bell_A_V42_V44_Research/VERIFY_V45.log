@@ -1,0 +1,5 @@
+interval 1 <= z <= 7/5: Bernstein coefficients: [129/50, 3499/1250, 14739/6250, 41601/31250, 5509/31250, 651/6250]
+interval 7/5 <= z <= 29/20: Bernstein coefficients: [651/6250, 11893/125000, 103047/1000000, 104187/800000, 717011/4000000, 101139/400000]
+interval z>=29/20: positive polynomial coefficients [degree 5 ... degree 0]: [36, 156, 5487/25, 98303/1000, 294379/40000, 101139/400000]
+PROVEN: for all q >=0, (36+12q)/35 - sqrt(1+q) + 2q/(15*(1+q)^(3/2)) >= 1/250
+COROLLARY: for Hermitian X=bI+Gamma(v)+bivector B with |v|<=1/250, tangent bound is globally valid.

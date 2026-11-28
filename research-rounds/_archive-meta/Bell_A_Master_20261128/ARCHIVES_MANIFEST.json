@@ -1,0 +1,167 @@
+[
+  {
+    "archive": "Bell_A_%E5%85%A8%E7%89%88%E6%9C%AC_%E5%AE%8C%E6%95%B4%E7%A0%94%E7%A9%B6%E5%BD%92%E6%A1%A3_V1-V8_20261127.zip",
+    "decoded_name": "Bell_A_全版本_完整研究归档_V1-V8_20261127.zip",
+    "bytes": 28330698,
+    "sha256": "fd3c52e19a968ee8f067412b54337ea027a8716ad9e120a04732fdd29e11ae12",
+    "inner_files": 361,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127.zip",
+      "Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127.zip",
+      "Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127.zip",
+      "Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127.zip",
+      "Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127.zip"
+    ]
+  },
+  {
+    "archive": "Bell_A_%E8%AE%BA%E6%96%87%E6%BA%90%E7%A0%81%E4%BB%A3%E7%A0%81%E8%AF%81%E4%B9%A6_%E7%B2%BE%E7%AE%80%E5%BD%92%E6%A1%A3_V1-V8_20261127.zip",
+    "decoded_name": "Bell_A_论文源码代码证书_精简归档_V1-V8_20261127.zip",
+    "bytes": 4055356,
+    "sha256": "d6412763bc6b6dd039b35ae96a061d84592247d233fb825d48938cc3b31932ff",
+    "inner_files": 212,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_研究档案/01_原始工作区/bell_advance/README_V4_20261127.md",
+      "Bell_A_研究档案/01_原始工作区/bell_advance/README_中文.md",
+      "Bell_A_研究档案/01_原始工作区/bell_advance/README_推进_V3.md",
+      "Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.pdf",
+      "Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Manuscript_Draft.tex"
+    ]
+  },
+  {
+    "archive": "Bell_A_V15_%E4%B8%89%E4%BE%8BSchmidt%E7%BB%B4%E6%95%B0%E8%AE%A4%E8%AF%81_%E5%AE%8C%E6%95%B4%E8%AF%81%E4%B9%A6_20261128.zip",
+    "decoded_name": "Bell_A_V15_三例Schmidt维数认证_完整证书_20261128.zip",
+    "bytes": 1121811,
+    "sha256": "a978c144ff51e1cad903530b83e33e46b325f585f9255cdfc14be0641185fb8d",
+    "inner_files": 18,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_V15/V15_D13_D14_Tangent_Deficit.pdf",
+      "Bell_A_V15/V15_D13_D14_Tangent_Deficit.tex",
+      "Bell_A_V15/V15_D15_Spectral_Quartic_Certificate.pdf",
+      "Bell_A_V15/V15_D15_Spectral_Quartic_Certificate.tex",
+      "Bell_A_V15/verify_v15.py"
+    ]
+  },
+  {
+    "archive": "Bell_A_V19_E7_%E5%88%A0%E9%99%A4%E6%B5%8B%E9%87%8F%E8%AE%BE%E7%BD%AE%E7%9A%84%E4%B8%A5%E6%A0%BC%E7%A6%81%E9%98%BB%E5%AE%9A%E7%90%86_%E6%BA%90%E7%A0%81%E8%AF%81%E4%B9%A6.zip",
+    "decoded_name": "Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书.zip",
+    "bytes": 9553,
+    "sha256": "5da3f156b129860dc8087a2c5ed7993a5d24c9f93d3e732bf7241587c458770e",
+    "inner_files": 4,
+    "zip_test": "passed",
+    "entries_example": [
+      "bell_v19_criticality/",
+      "bell_v19_criticality/verify_v19.py",
+      "bell_v19_criticality/HIGH_IMPACT_BRANCH.md",
+      "bell_v19_criticality/V19_PROOF.md",
+      "bell_v19_criticality/RUN_ALL.log"
+    ]
+  },
+  {
+    "archive": "Bell_A_V20_E7_%E6%94%AF%E6%92%91%E9%9B%86%E4%B8%B4%E7%95%8C%E6%80%A7_%E7%BB%8F%E5%85%B8%E7%B2%BE%E7%A1%AE%E6%A8%A1%E6%8B%9F_%E4%BB%A3%E7%A0%81%E8%AF%81%E4%B9%A6.zip",
+    "decoded_name": "Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书.zip",
+    "bytes": 24729,
+    "sha256": "90161f32fb8a1fb3447159be3abfb03037fb1a49245ba3bfb23c805b1a79481b",
+    "inner_files": 20,
+    "zip_test": "passed",
+    "entries_example": [
+      "V20/V20_PROOF.md",
+      "V20/README_中文.md",
+      "V20/verify_v20_stdlib.py",
+      "V20/verify_group_twirl_independent.py",
+      "V20/sample_protocol.py"
+    ]
+  },
+  {
+    "archive": "Bell_A_V21_E7_%E5%99%AA%E5%A3%B0%E7%B2%BE%E7%A1%AE%E6%A8%A1%E6%8B%9F_%E6%BA%90%E7%A0%81%E4%B8%8E%E8%AF%81%E4%B9%A6.zip",
+    "decoded_name": "Bell_A_V21_E7_噪声精确模拟_源码与证书.zip",
+    "bytes": 14088,
+    "sha256": "13d34054f1f6bd7546502dbc7a5bbe546bee24790b971c052100c8c7b2760491",
+    "inner_files": 12,
+    "zip_test": "passed",
+    "entries_example": [
+      "V21/V21_PROOF.md",
+      "V21/README_中文.md",
+      "V21/verify_v21.py",
+      "V21/witness_v21.json",
+      "V21/VERIFICATION.log"
+    ]
+  },
+  {
+    "archive": "Bell_A_V22-V25_新增理论与精确证书_20261128.zip",
+    "decoded_name": "Bell_A_V22-V25_新增理论与精确证书_20261128.zip",
+    "bytes": 54354,
+    "sha256": "d6e20d0c215976335c21dcc16ca1ecc4e2166d98d47e80190766f3ed79cf334f",
+    "inner_files": 39,
+    "zip_test": "passed",
+    "entries_example": [
+      "HIGH_IMPACT_CANDIDATES.md",
+      "README_本轮新增研究总览.md",
+      "V22/CORE_SHA256.txt",
+      "V22/HIGH_IMPACT_BRANCH.md",
+      "V22/README_中文.md"
+    ]
+  },
+  {
+    "archive": "Bell_A_V26-V29_新增理论与证书_20261128.zip",
+    "decoded_name": "Bell_A_V26-V29_新增理论与证书_20261128.zip",
+    "bytes": 17681,
+    "sha256": "48b2989434f1c7ea1ccc989d2e0cc5d443a2b5363e59c936585904c15f01f53d",
+    "inner_files": 10,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_V26-V29_新增研究_20261128/CORE_SHA256.txt",
+      "Bell_A_V26-V29_新增研究_20261128/D_FINITE_GAPS.json",
+      "Bell_A_V26-V29_新增研究_20261128/PUBLICATION_AND_D4.md",
+      "Bell_A_V26-V29_新增研究_20261128/README_中文.md",
+      "Bell_A_V26-V29_新增研究_20261128/SYMBOLIC_VERIFICATION.log"
+    ]
+  },
+  {
+    "archive": "Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128.zip",
+    "decoded_name": "Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128.zip",
+    "bytes": 94166,
+    "sha256": "0bad21c9cd056257932cc156fc0874507e31f799ed9f10875fc29299736e9c24",
+    "inner_files": 25,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_V30_V32_20261128/README_中文.md",
+      "Bell_A_V30_V32_20261128/HIGH_IMPACT_AND_D4_NEXT.md",
+      "Bell_A_V30_V32_20261128/V30_VECTOR_RANK_SPECTRUM.md",
+      "Bell_A_V30_V32_20261128/V31_PHYSICAL_DIMENSION_CONSTANT.md",
+      "Bell_A_V30_V32_20261128/V32_RANK6_ALL_N_GE20.md"
+    ]
+  },
+  {
+    "archive": "Bell_A_V33-V36_新增证明与整数证书_20261128.zip",
+    "decoded_name": "Bell_A_V33-V36_新增证明与整数证书_20261128.zip",
+    "bytes": 29643,
+    "sha256": "4574f443a4574ec73e3f7cd626c8792c6ef914ba4741f47bdd703935af6bf614",
+    "inner_files": 16,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_V33-V36_New_20261128/CLASSICAL_DEPENDENCY_10_19.json",
+      "Bell_A_V33-V36_New_20261128/CND_DISCOVERY.json",
+      "Bell_A_V33-V36_New_20261128/FINITERANK_WITNESSES_10_19.json",
+      "Bell_A_V33-V36_New_20261128/HIGH_IMPACT_NEXT.md",
+      "Bell_A_V33-V36_New_20261128/README_中文.md"
+    ]
+  },
+  {
+    "archive": "Bell_A_V37-V41_新定理_最小反例_精确证书_20261128.zip",
+    "decoded_name": "Bell_A_V37-V41_新定理_最小反例_精确证书_20261128.zip",
+    "bytes": 21919,
+    "sha256": "904555f2869a1a3ee1cda2cfc613c9a1f3619fc52d0edb877d8196141412f5f7",
+    "inner_files": 12,
+    "zip_test": "passed",
+    "entries_example": [
+      "Bell_A_V37-V41_20261128/",
+      "Bell_A_V37-V41_20261128/verify_rational_five_points.py",
+      "Bell_A_V37-V41_20261128/V40_QUANTUM_ENERGY_NONCONCAVITY.md",
+      "Bell_A_V37-V41_20261128/V39_FIVE_POINT_MINIMAL_SCHATTEN_COUNTEREXAMPLE.md",
+      "Bell_A_V37-V41_20261128/SHA256SUMS.txt"
+    ]
+  }
+]

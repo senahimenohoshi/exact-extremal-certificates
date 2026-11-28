@@ -1,0 +1,45 @@
+ROOT BOUND: (1414213563/1000000000)^2 > 2 : PASS
+20 source rows; 7 integer coordinates each; rational length precision 1e-10.
+CHECK VISIBILITY eta = 1/1
+  s=00: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=01: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=02: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=03: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=04: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=05: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=06: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=07: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=08: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=09: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=10: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=11: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=12: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=13: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=14: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=15: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=16: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=17: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=18: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=19: PASS, all five coefficients of P_s(1+u) strictly positive
+CHECK VISIBILITY eta = 399/400
+  s=00: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=01: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=02: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=03: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=04: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=05: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=06: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=07: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=08: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=09: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=10: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=11: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=12: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=13: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=14: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=15: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=16: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=17: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=18: PASS, all five coefficients of P_s(1+u) strictly positive
+  s=19: PASS, all five coefficients of P_s(1+u) strictly positive
+THEOREM VERIFIED: for every n>=20, an 8x8 Clifford strategy at >= 99.75% visibility beats one-bit classical D_n.

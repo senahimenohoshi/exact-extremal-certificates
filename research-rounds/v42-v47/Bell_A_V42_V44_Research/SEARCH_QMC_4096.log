@@ -1,0 +1,7 @@
+n 4096 seed 77 at Clifford gamma: -0.0
+start 0 F-max 0.0 x [0. 0. 0. 1. 0. 0.] norm 1.0 iter 0 calls 2 time 0.02
+start 1 F-max 0.0 x [-0.        0.321428  0.44128   0.837828  0.        0.      ] norm 0.9999999903456503 iter 9 calls 13 time 0.14
+start 2 F-max 0.0 x [-0.        0.974952  0.099225  0.199056 -0.       -0.      ] norm 1.0000000062631267 iter 8 calls 23 time 0.12
+start 3 F-max 2.220446049250313e-16 x [-0.        0.71872   0.569528  0.398847  0.        0.      ] norm 0.999999998393582 iter 10 calls 34 time 0.13
+start 4 F-max -1.9984014443252818e-15 x [-0.        0.645117  0.664027  0.378012  0.       -0.      ] norm 0.9999999706522893 iter 8 calls 44 time 0.12
+start 5 F-max -3.774758283725532e-14 x [0.       0.221805 0.609298 0.761287 0.       0.      ] norm 1.0000000126541855 iter 14 calls 69 time 0.29

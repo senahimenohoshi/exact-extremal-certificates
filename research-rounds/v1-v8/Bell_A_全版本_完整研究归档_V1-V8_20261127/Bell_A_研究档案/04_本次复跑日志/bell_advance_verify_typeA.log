@@ -1,0 +1,17 @@
+A_02: L=   5, 4Q=   18, certificate=grid (2,3), delta=8
+A_03: L=  14, 4Q=   48, certificate=grid (1,1), delta=4
+A_04: L=  28, 4Q=  100, certificate=grid (2,3), delta=8
+A_05: L=  49, 4Q=  180, certificate=grid (2,3), delta=6
+A_06: L=  78, 4Q=  294, certificate=grid (2,3), delta=16
+A_07: L= 118, 4Q=  448, certificate=grid (2,3), delta=8
+A_08: L= 168, 4Q=  648, certificate=full n! exhaustive enumeration
+A_09: L= 232, 4Q=  900, certificate=grid (5,7), delta=90
+A_10: L= 310, 4Q= 1210, certificate=grid (2,3), delta=24
+A_11: L= 403, 4Q= 1584, certificate=grid (5,7), delta=108
+A_12: L= 513, 4Q= 2028, certificate=grid (12,17), delta=728
+A_13: L= 642, 4Q= 2548, certificate=grid (5,7), delta=110
+A_14: L= 791, 4Q= 3150, certificate=grid (5,7), delta=120
+A_15: L= 960, 4Q= 3840, certificate=grid (5,7), delta=160
+A_16: L=1152, 4Q= 4624, certificate=grid (12,17), delta=864
+A_17: L=1369, 4Q= 5508, certificate=grid (5,7), delta=162
+PASS: A_{n-1} n=3..18, sharp quantum crossover n=17; n>=17 from Cauchy.

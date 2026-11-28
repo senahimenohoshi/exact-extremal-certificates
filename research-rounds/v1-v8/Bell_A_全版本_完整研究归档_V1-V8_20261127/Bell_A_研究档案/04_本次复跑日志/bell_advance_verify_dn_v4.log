@@ -1,0 +1,12 @@
+D_19: exact one-bit classical value 5964; delta_12,17=237; quantum=6156; PASS
+D_20: exact one-bit classical value 6985; delta_12,17=238; quantum=7220; PASS
+D_21: exact one-bit classical value 8116; delta_12,17=254; quantum=8400; PASS
+D_22: exact one-bit classical value 9363; delta_12,17=263; quantum=9702; PASS
+D_23: exact one-bit classical value 10732; delta_12,17=267; quantum=11132; PASS
+D_24: exact one-bit classical value 12228; delta_12,17=292; quantum=12696; PASS
+D_25: exact one-bit classical value 13857; delta_12,17=292; quantum=14400; PASS
+D_26: exact one-bit classical value 15625; delta_12,17=317; quantum=16250; PASS
+D_27: exact one-bit classical value 17537; delta_12,17=321; quantum=18252; PASS
+D_31: exact one-bit classical value 26740; delta_12,17=383; quantum=27900; PASS
+D_32: exact one-bit classical value 29459; delta_12,17=384; quantum=30752; PASS
+All 11 V4 exact certificates passed using integer-only Python.

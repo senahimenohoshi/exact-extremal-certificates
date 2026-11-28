@@ -1,0 +1,3 @@
+V70 low-dimensional N_min(1)=2, N_min(2)=4 PASSED
+N<=3 upper 383/300 < e2 lower 314/245
+N=4 tetra lower 517/400 > e2 upper 550/427

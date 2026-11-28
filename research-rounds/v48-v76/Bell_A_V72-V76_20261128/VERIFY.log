@@ -1,0 +1,10 @@
+V72: weighted-support R3 to R4 requires >=7 settings, verified 1/6 2533/3072 3584/2533
+V73: d,N 5 12 Welch Jensen gap 0.000069659388535382972973309 necessary Var < 0.0013756032281137639359931
+V73: d,N 6 19 Welch Jensen gap 0.000015297710297533901161539 necessary Var < 0.00029230247690276477496971
+V73: real ETF ruled out by Seidel parity; N,d 12 5 theta^2 44/35
+V73: real ETF ruled out by Seidel parity; N,d 19 6 theta^2 147/13
+V74: weighted MUB threshold alpha = 1575641/334273 - 868512*sqrt(2)/334273 ~ 1.039209121036453656068985
+V74: d,m,blocks = 64 68 [33, 33, 2] expected gap = 3.74417275730374e-6 third weight 0.0227429221
+V74: d,m,blocks = 256 269 [129, 129, 11] expected gap = 6.987376331022e-8 third weight 0.0321992639
+V74: d,m,blocks = 1024 1076 [513, 513, 50] expected gap = 2.21411369974438e-9 third weight 0.0368239725
+ALL V72-V74 CHECKS PASSED

@@ -1,0 +1,3 @@
+PASS D_13: g_n(v)>3/5 over [0,12/13] using 14 rational intervals, max depth 10; L=1837
+PASS D_14: g_n(v)>3/4 over [0,13/14] using 60 rational intervals, max depth 14; L=2315
+WROTE /mnt/data/bell_v15/V15_RATIONAL_CERTIFICATES.json

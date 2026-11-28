@@ -1,0 +1,18 @@
+PASS A2  : m=  3 K=3/2 L0=4 orth_pairs=0 nonorth_pairs=3 beta_0=2/3; all 3 rank-two groups verified
+PASS A3  : m=  6 K=6 L0=10 orth_pairs=3 nonorth_pairs=12 beta_0=2/3; all 15 rank-two groups verified
+PASS A4  : m= 10 K=15 L0=20 orth_pairs=15 nonorth_pairs=30 beta_0=2/3; all 45 rank-two groups verified
+PASS A5  : m= 15 K=30 L0=35 orth_pairs=45 nonorth_pairs=60 beta_0=2/3; all 105 rank-two groups verified
+PASS A6  : m= 21 K=105/2 L0=56 orth_pairs=105 nonorth_pairs=105 beta_0=2/3; all 210 rank-two groups verified
+PASS A7  : m= 28 K=84 L0=84 orth_pairs=210 nonorth_pairs=168 beta_0=2/3; all 378 rank-two groups verified
+PASS A8  : m= 36 K=126 L0=120 orth_pairs=378 nonorth_pairs=252 beta_0=2/3; all 630 rank-two groups verified
+PASS D4  : m= 12 K=24 L0=28 orth_pairs=18 nonorth_pairs=48 beta_0=2/3; all 66 rank-two groups verified
+PASS D5  : m= 20 K=60 L0=60 orth_pairs=70 nonorth_pairs=120 beta_0=2/3; all 190 rank-two groups verified
+PASS D6  : m= 30 K=120 L0=110 orth_pairs=195 nonorth_pairs=240 beta_0=2/3; all 435 rank-two groups verified
+PASS D7  : m= 42 K=210 L0=182 orth_pairs=441 nonorth_pairs=420 beta_0=2/3; all 861 rank-two groups verified
+PASS D8  : m= 56 K=336 L0=280 orth_pairs=868 nonorth_pairs=672 beta_0=2/3; all 1540 rank-two groups verified
+PASS D9  : m= 72 K=504 L0=408 orth_pairs=1548 nonorth_pairs=1008 beta_0=2/3; all 2556 rank-two groups verified
+PASS D10 : m= 90 K=720 L0=570 orth_pairs=2565 nonorth_pairs=1440 beta_0=2/3; all 4005 rank-two groups verified
+PASS E6  : m= 36 K=180 L0=156 orth_pairs=270 nonorth_pairs=360 beta_0=2/3; all 630 rank-two groups verified
+PASS E7  : m= 63 K=504 L0=399 orth_pairs=945 nonorth_pairs=1008 beta_0=2/3; all 1953 rank-two groups verified
+PASS E8  : m=120 K=1680 L0=1240 orth_pairs=3780 nonorth_pairs=3360 beta_0=2/3; all 7140 rank-two groups verified
+SUCCESS: ADE universal local diagonal-perfect threshold 2/3, with Weyl-transitive upper proof.

@@ -1,0 +1,28 @@
+PASS exact Gold three-level law q=8, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Gold three-level law q=32, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Gold three-level law q=128, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Taylor coefficients: f, e_k and B_(k+1)-e_k up through k^-3
+PASS V84 exact stability budget against independent 65-digit weighted frame
+k=40    lower_threshold/k^2=0.957033397451 finite_linear_correction=-2.9444941223
+k=100   lower_threshold/k^2=0.998422900021 finite_linear_correction=-3.2222850486
+k=500   lower_threshold/k^2=1.023860282005 finite_linear_correction=-3.3927342514
+k=2000  lower_threshold/k^2=1.028932401293 finite_linear_correction=-3.4266984295
+PREDICTED finite linear correction = -3.438169808334012942552466
+ALL V84-V86 INDEPENDENT CHECKS PASSED
+PASS q= 8 first_success_m= 6 N= 48 certified_success_margin> 0.00022432846366345305 previous_m_failure_margin> 0.0006984254030801696
+PASS q= 32 first_success_m= 31 N= 992 certified_success_margin> 6.790483358000576e-06 previous_m_failure_margin> 1.0679231006621933e-06
+PASS q=128 even keeping every row fails: margin> 3.797915693515674e-08
+ALL PURE RATIONAL FINITE WITNESS CERTIFICATES PASSED
+PASS exact Gold three-level law q=8, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Gold three-level law q=32, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Gold three-level law q=128, all a slices, m=1,2,3,q/2,q, moments 1..5
+PASS exact Taylor coefficients: f, e_k and B_(k+1)-e_k up through k^-3
+PASS V84 exact stability budget against independent 65-digit weighted frame
+k=40    lower_threshold/k^2=0.957033397451 finite_linear_correction=-2.9444941223
+k=100   lower_threshold/k^2=0.998422900021 finite_linear_correction=-3.2222850486
+k=500   lower_threshold/k^2=1.023860282005 finite_linear_correction=-3.3927342514
+k=2000  lower_threshold/k^2=1.028932401293 finite_linear_correction=-3.4266984295
+PREDICTED finite linear correction = -3.438169808334012942552466
+ALL V84-V86 INDEPENDENT CHECKS PASSED
+V88 exact universal kernel loss budget checked with rational 3D vectors and nonuniform weights
+exact loss = 7352441/37500000 = 7352441/37500000

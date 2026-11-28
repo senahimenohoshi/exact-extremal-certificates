@@ -1,0 +1,17 @@
+PASS protocol settings= 120 messages= 2 score= 960 Q= 960 beta= 1
+PASS EXACT twirl of 120×120 protocol into full Gram, signed classes= [(120, False, Fraction(1, 1), Fraction(1, 1)), (3360, False, Fraction(1, 2), Fraction(1, 2)), (10920, True, Fraction(0, 1), Fraction(0, 1))]
+PASS A_n: N=16 full Gram one-bit protocol; subsystems N<=16; no one-bit for N>=17
+PASS protocol settings= 72 messages= 2 score= 576 Q= 576 beta= 1
+PASS D_n: n=9 one-bit protocol and sub-root restrictions n<=9; n>=10 excluded by Cauchy
+PASS protocol settings= 120 messages= 2 score= 1753 Q= 1800 beta= 1633/1680
+PASS E8: rigorous Cauchy upper + constructive integer lower = 1753; beta*=1633/1680
+PASS protocol settings= 63 messages= 3 score= 567 Q= 567 beta= 1
+PASS EXACT twirl of 63×63 protocol into full Gram, signed classes= [(63, False, Fraction(1, 1), Fraction(1, 1)), (2016, False, Fraction(1, 2), Fraction(1, 2)), (1890, True, Fraction(0, 1), Fraction(0, 1))]
+PASS E7 exact trit simulation with Weyl twirl ONLY and no identity admixture
+PASS protocol settings= 120 messages= 3 score= 1800 Q= 1800 beta= 1
+PASS EXACT twirl of 120×120 protocol into full Gram, signed classes= [(120, False, Fraction(1, 1), Fraction(1, 1)), (7560, True, Fraction(0, 1), Fraction(0, 1)), (6720, False, Fraction(1, 2), Fraction(1, 2))]
+PASS E8 exact trit simulation with Weyl twirl ONLY and no identity admixture
+PASS A_n random three-chamber formula; positive symbolic rational factorization verified N3-104
+PASS D_n finite random-3 message inequalities n=4..23; first and final gaps (4, '359/864') (23, '538097/256036')
+PASS D_n n>=24 via continuous coupling bound Emax>=38n/35-3>n-1
+SUCCESS: ADE complete minimum-message classification and E8 exact threshold, all certificates PASS

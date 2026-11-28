@@ -1,0 +1,4 @@
+60 independent 4x4 QMC scalar+bivector checks: gap >= 1/35 (within sampling precision).
+Sharp equality X=0 and sharp first-variation slope -2/35 verified.
+Sharp m=4 equality spectrum: a=1.616948611852, b=0.679577610635; C4=5.047039275372.
+PASS independent numeric check

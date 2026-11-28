@@ -1,0 +1,15 @@
+V57: grading-resolved analytic Hessian inertia; exhaustive Clifford matrix calculations:
+  k=3 d=2 basis=4 inertia=(positive 0, zero 3, negative 1)
+  k=4 d=4 basis=16 inertia=(positive 1, zero 3, negative 12)
+  k=5 d=4 basis=16 inertia=(positive 0, zero 4, negative 12)
+  k=6 d=8 basis=64 inertia=(positive 1, zero 5, negative 58)
+  k=7 d=8 basis=64 inertia=(positive 0, zero 6, negative 58)
+  k=8 d=16 basis=256 inertia=(positive 1, zero 7, negative 248)
+  k=9 d=16 basis=256 inertia=(positive 0, zero 8, negative 248)
+V57: k=5 full 16D Hessian exactly matches V42 (scalar -24/35, radial+bivector axial -8/35, transverse bivector -16/35, tangent 0)
+V58: exact rational global witness bound >= 9/(3136*k^3) checked for every even k=4,...,100; symbolic proof independent of finite checks
+V59: exact finite-mixture normalized-energy lower bound >= 537/(392000000*k^6) checked symbolically for even k range
+Appendix: exact seven-square identity and all flat-spectrum normal-form orbit families checked in SymPy 4x4 matrices
+V60: exact moment identity (two beta laws mixture) verified through order 58; symbolic binomial proof included in manuscript
+V60: strict convex-order stop-loss gap 3(1-a^2)^2/16 established as exact symbolic polynomial identity
+ALL V57-V60 CHECKS PASSED

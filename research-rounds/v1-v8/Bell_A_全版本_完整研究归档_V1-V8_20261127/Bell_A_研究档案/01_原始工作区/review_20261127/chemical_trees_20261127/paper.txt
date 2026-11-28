@@ -1,0 +1,210 @@
+    A ten-carbon recurrence for the degree multiplicities of extremal
+                           alkane skeletons
+
+
+                                   Research draft, 27 November 2026
+
+
+                                                     Abstract
+         For a hydrogen-suppressed alkane skeleton on n ≥ 2 vertices we maximize the sum of |d(v) −
+      d(w)|1/n over all unordered pairs of carbon atoms. The maximizing degree multiplicity vector is
+      unique and increasing the carbon count by ten adds exactly (4, 3, 2, 1) to it. In particular every
+      maximizer has exactly ⌊n/10⌋ quaternary carbons. The proof diagonalizes the objective on the
+      plane prescribed by the handshaking identity and locates the nearest point of a parity lattice. A
+      short rational interval certificate treats every order, including the infinite tail. For unrestricted
+      chemical graphs we prove the reciprocal-exponent conjecture of Knor et al. for all orders. At
+      orders divisible by four we also identify the sharp uniform constant in the reciprocal-exponent
+      result of Dimitrov et al.
+
+
+1    The carbon skeleton
+Write xi for the number of carbon atoms with exactly i carbon neighbours. A saturated acyclic
+hydrocarbon with hydrogens suppressed gives a tree of maximum degree at most four; conversely
+each such tree is a carbon skeleton. We study an extremal property of its unlabelled connectivity.
+Several constitutional isomers can have the same four counts and hence the same score. No energetic
+or abundance model enters the definition.
+    Knor et al. [1] introduced the modified total sigma-irregularity
+                                        ∑
+                            Fp (G) =           |d(v) − d(w)|p ,    p > 0.
+                                         {v,w}⊂V (G)
+
+Their conjecture 10 concerns chemical graphs at p = 1/n; their extremal sequences in that class
+are approximately balanced among four degrees. Imposing acyclicity changes the answer, because
+the sum of the degrees is fixed at 2n − 2. The edge-based sigma index studied for chemical trees in
+[3] uses a different set of pairs.
+Theorem 1. Let n = 10q + r ≥ 2, 0 ≤ r < 10, and set
+
+                                  (k0 , . . . , k9 ) = (1, 1, 2, 2, 2, 3, 3, 3, 4, 4).
+
+Among chemical trees of order n, precisely the trees with the following multiplicities maximize F1/n :
+
+                     (x1 , x2 , x3 , x4 ) = (4q + kr , 3q + r + 2 − 2kr , 2q + kr − 2, q).
+
+    For example n = 10, 20, 30 give (5, 3, 1, 1), (9, 6, 3, 2), and (13, 9, 5, 3). For n = 10 one realization
+is 2,2,4-trimethylheptane: carbons 2 and 4 on the heptane chain are quaternary and tertiary,
+respectively. The limiting fractions are 0.4, 0.3, 0.2, 0.1. These limits alone would not determine
+the residue corrections or the first appearance of a quaternary carbon at n = 10 among maximizing
+trees.
+
+                                                           1
+2    A two-dimensional lattice
+Write (a, b, c, d) = (x1 , x2 , x3 , x4 ), u = 2p − 1, v = 3p − 1. Counting degree differences gives
+
+                           Fp = ab + bc + cd + (1 + u)(ac + bd) + (1 + v)ad.
+
+Reverse the four degree classes and separate the symmetric and antisymmetric coordinates s = a+d,
+z = a − d. The two linear constraints imply b + c = n − s and b − c = M − 3z with M = n + 4.
+Therefore an integer pair (s, z) yields integer counts exactly when s ≡ z (mod 2). Nonnegativity
+imposes s ≥ |z| and n − s ≥ |M − 3z|. Set A = 2 + 2u − v, B = 10 − 6u + v. Direct expansion gives
+
+                      4Fp = n2 − M 2 + 2n(1 + u)s − As2 + (6 − 2u)M z − Bz 2 .
+
+At p = 1/n both quadratic coeﬀicients are positive, as is also certified below. The continuous centre
+is S = n(1 + u)/A, H = M (3 − u)/B. Maximization amounts to minimizing A(s − S)2 + B(z − H)2 .
+
+Lemma 1. For a proposed lattice point (s0 , z0 ) put X = A(S − s0 ), Y = B(H − z0 ). It is the
+unique closest lattice point if
+
+                          |X| < A,       |Y | < B,       2(|X| + |Y |) < A + B.
+
+Proof. A displacement (i, j) changes the squared distance by Ai2 − 2Xi + Bj 2 − 2Y j. If one
+component vanishes, the other’s magnitude is at least two, and the change is positive. If both are
+nonzero, Ai2 − 2Xi ≥ A − 2|X|, since (|i| − 1)(A(|i| + 1) − 2|X|) ≥ 0. Apply the same bound to
+the other component.
+
+
+3    A uniform certificate
+Choose (s0 , z0 ) = (5q + kr , 3q + kr ). Put t = 1/n, U = (2t − 1)/t, V = (3t − 1)/t, continuously
+extended at zero. The exact tests of Lemma 1 use only
+
+                            X = V /2 + (r/2 − kr )A,
+                            Y = 12 − 4u + 4U/5 − 3V /10 + (3r/10 − kr )B.
+
+These expressions avoid subtracting quantities of order n. The accompanying check.py bounds all
+three strict slacks below by 1/50. For each residue it checks a single interval 0 ≤ t ≤ 1/mr . Only
+n = 2, 4, 11 need individual checks. The table records lower bounds rounded down to thousandths
+for the minimum of the three slacks.
+                   r           0 1    2   3    4    5    6   7    8   9
+                  mr          10 21 12    3   14    5    6   7    8   9
+          1000 × lower bound 289 26 334 846 1346 1154 1196 131 1263 205
+
+The constants in the certificate can be reproduced using the following instructions
+                                                                             ∑         alone.
+     For b = 2, 3, take w = (b − 1)/(b + 1), sum the first twelve terms of 2 j≥0 w2j+1 /(2j + 1) and
+bound the omitted positive tail by 2w25 /(25(1 − w2 )). This certifies the enclosing decimal intervals
+[l, h] = [0.6931, 0.6932] for b = 2 and [1.0986, 1.0987] for b = 3. To bound (bt − 1)/t on [t0 , t1 ], use
+the lower endpoint l + l2 t0 /2 and the upper endpoint h + h2 t1 /[2(1 − t1 h/3)]. Indeed the positive
+series starts with L + tL2 /2, L = log b, and the ratios after its second term are at most tL/3.
+Substitute these closed rational intervals into A, B, X, Y ; upper-bound each absolute value by the
+larger absolute endpoint. All operations in the checker are exact. Lean 4.19.0 with Mathlib v4.19.0
+
+
+                                                     2
+verifies the polynomial diagonalization, Lemma 1, and the thirteen rational box comparisons by
+kernel reduction. The real-series enclosures and the use of Prüfer words are given in the text.
+    The proposed lattice point gives exactly the four counts in Theorem 1. They are nonnegative
+by the displayed ten-entry table (for r = 0, 1, one has q ≥ 1). Their sum and degree sum have the
+required values. Prescribe xi labels of degree i and place each label of degree i exactly i − 1 times
+in a Prüfer word. Its length is n − 2, so a tree realizes the counts, including the empty word for
+ethane. The strict lattice comparison proves the theorem.
+
+
+4   Growth and constitutional isomers
+The recurrence also gives a graph construction. Choose any leaf of an extremal skeleton and attach
+to it one end A of a five-carbon path A–B–C–D–E. Give C and D one extra leaf each and E three
+extra leaves. The ten new vertices contribute (5, 2, 2, 1), while the original leaf becomes secondary.
+The net increment is (4, 3, 2, 1), so the resulting skeleton is extremal at the new order. This is a
+graph operation; a chemical synthesis is outside the model.
+     For decane the number of distinct maximizing constitutional isomers can be obtained without
+listing them. Suppress the three vertices of degree two. The remaining tree has adjacent vertices of
+degrees three and four, bearing two and three indistinguishable leaf branches respectively. Subdivide
+the central edge and the five leaf branches a total of three times. The numbers of subdivisions on a
+set of indistinguishable branches form a partition with at most as many parts as there are branches.
+The required orbit count is therefore
+                                                     1
+                                  [z 3 ]                                = 17.
+                                         (1 − z) (1 − z 2 )2 (1 − z 3 )
+                                                3
+
+As an independent check, leaf addition with canonical unrooted tree codes enumerates all consti-
+tutional skeletons through order 13. At orders 9, 10, 11, 12, 13 the maximizing counts are respec-
+tively 9/35, 17/75, 33/159, 73/355, 174/802 (number maximizing / number of skeletons). The script
+isomers.py checks scores directly from unordered vertex pairs, using integer nth powers to enclose
+both radical weights. Enumeration is independent of the proof of Theorem 1.
+
+
+5   Releasing the tree constraint
+We record a proof of Conjecture 10 in the preprint numbering of [1], including the three orders
+modulo four outside the scope of [2]. For n ≥ 7 the complete list of maximizing multiplicity vectors
+is
+                             n       (a, b, c, d)
+                           4k − 1 (k, k − 1, k, k)
+                             4k      (k, k, k, k)
+                           4k + 1 (k, k, k, k + 1)
+                           4k + 2 (k, k + 1, k, k + 1) and its reversal.
+Existence of connected chemical graphs with the displayed sequences already follows from Theorem
+9 of [1], which attains the same list at smaller positive exponents. Here we compare all integral
+count vectors directly at p =∑1/n.
+    Put yi = xi − n/4, Y =     yi2 , L = y1 + y4 , and Q = u(y1 y3 + y2 y4 ) + vy1 y4 . Up to a constant
+depending only on n, the score is −Y /2 + nvL/4 + Q. Since (39/35)7 > 2, (41/35)7 > 3, concavity
+of the√power 7/n gives nu < 4/5 and nv < 6/5. Thus u + v < 3/10. The zero sum of the yi gives
+|L| ≤ Y by taking their inner product with (1, −1, −1, 1)/2, while |Q| ≤ (u + v)Y /2. The centred
+score is consequently at most
+                                             √
+                                −7Y /20 + 3 Y /10 ≤ −Y /4 + 9/40.
+
+                                                   3
+At a listed point write D = Y = r(4 − r)/4 ≤ 1, r = n mod 4. The terms nvL/4 + Q evaluate for
+r = 0, 1, 2, 3 to 0, nv/8 − u/8 − 3v/16, (2u − v)/4, and nv/8 − u/8 + v/16. All are nonnegative by
+u < v, n ≥ 7 and concavity of x1/n . The centred score∑ there is at least −D/2.
+    For ti = xi − ⌊n/4⌋, the exact identity Y − D =     ti (ti − 1) shows that any unbalanced integer
+vector has Y ≥ D + 2. Its score falls short by at least 1/40. Among balanced vectors x1 + x3 must
+be even. For 4k + 1 the extra entry is at degree two or four; choosing four gains kv. For 4k − 1 the
+deficient entry is at two or four; choosing two gains kv. For 4k + 2 only the two reversals survive
+and they have identical score. This proves the list.
+
+
+6    A sharp finite-size correction for unrestricted chemical graphs
+Dimitrov et al. [2] consider connected chemical graphs of order n = 4k ≥ 8. Their Theorem 2.1
+rounds the stationary point of a concave quadratic for 0 < p ≤ 1. Theorem 2.2 uses its large-n limit
+to propose a uniform threshold 4/ log 3 on c = np. We determine both the finite-size threshold and
+its infimum. Throughout this section 0 < p ≤ 1.
+
+Theorem 2. Define h(t) = (3/2)t −(1/2)t . There is a unique tn ∈ (0, 1) satisfying h(tn ) = 4/(n+2).
+Balanced multiplicities uniquely maximize the score in multiplicity space for c < cn = ntn ; at c = cn
+they tie with (k + 1, k − 1, k − 1, k + 1), and for c > cn they lose. The sequence cn is strictly
+increasing towards 4/ log 3. Consequently the sharp upper endpoint of the uniform open interval
+starting at zero is
+                              c8 = 8t8 ≃ 3.05477642,     h(t8 ) = 2/5.
+
+Proof. The stationary displacement from the balanced vector in Theorem 2.1 of [2] is k(3p −1)/(1+
+2 · 2p − 3p ). The denominator is positive for 0 < p ≤ 1 by concavity of xp . The first rounding
+transition at displacement 1/2 is exactly (n+2)h(p) = 4. The function h increases strictly from zero
+to one on [0, 1]. This proves the finite-size assertions, with a tie between the first two candidates
+at the boundary.                                  ∫a
+      Put a = log(3/2), b = log 2 and I(t) = −b etx dx. Then h(t) = tI(t) and cn = C(tn ) with
+C(t) = 4/I(t) − 2t. For 0 ≤ t ≤ 1, I(t) ≥ a + b/2 > b, as e−b = 1/2 and a > b/2. Further
+I ′ (t) ≥ I ′ (0) = (a2 − b2 )/2 > −b2 /2 by convexity of I. Hence C ′ (t) = −4I ′ (t)/I(t)2 − 2 < 0. As n
+grows, tn decreases strictly to zero. Thus cn increases to C(0) = 4/(a + b).
+
+   The tree recurrence and the uniform threshold are two effects of integer multiplicities. The
+thresholds retain the rounding boundary at finite size. On trees the handshaking constraint changes
+both the ambient lattice and the limiting proportions.
+
+
+References
+[1] M. Knor, R. Škrekovski, S. Filipovski, D. Dimitrov, Extremizing antiregular graphs by
+    modifying total σ-irregularity, Applied Mathematics and Computation 490 (2025), 129199.
+    arXiv:2411.01530.
+
+[2] D. Dimitrov, S. Filipovski, M. Knor, R. Škrekovski, Modified total sigma-irregularity in chemical
+    graphs, Discrete Mathematics Letters 18 (2026), 1–7. doi:10.47443/dml.2026.041.
+
+[3] Ž. Kovijanić Vukićević, G. Popivoda, S. Vujošević, R. Škrekovski, D. Dimitrov, The σ-
+    Irregularity of Chemical Trees, MATCH Communications in Mathematical and in Computer
+    Chemistry 91 (2024), 267–282. doi:10.46793/match.91-1.267K.
+
+
+
+                                                    4
+

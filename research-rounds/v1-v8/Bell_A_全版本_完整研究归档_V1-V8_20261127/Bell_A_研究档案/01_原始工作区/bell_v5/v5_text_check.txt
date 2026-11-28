@@ -1,0 +1,901 @@
+     Root-System Bell Inequalities beyond Finite Certificates
+    Exact One-Bit Bounds, Signed-Permutation Hypermatchings and Spherical Rank
+                                    Couplings
+
+                     Research draft — author information to be added
+
+               27 November 2026 — version 5, research draft, not submitted
+
+
+                                              Abstract
+         We study the one-bit-assisted classical correlation bounds of Gram-type Bell matrices
+     associated with classical root systems. A rational lattice-defect method yields exact one-bit
+     optima for 26 type-Dn dimensions: every 4 ≤ n ≤ 27, together with n = 31 and n = 32. A
+     signed-permutation hypermatching equivalence turns the search for matching finite certificates
+     into a structured four-index assignment problem. This extends the previously heuristic D10
+     value 805. Beyond finite certificates, we give spherical-rank constructions for three infinite
+     families: type Dn , type An−1 , and a unit-normalized type-Bn arrangement. Their one-
+     bit optima approach the universal orbit Cauchy bound with explicit O(n2 ) error, proved
+     through an exact spherical sign-correlation
+                                             √ identity. All three families have the same limiting
+     quantum-to-one-bit-classical ratio 3/(2 2). We determine the sharp quantum-versus-one-bit
+     crossover dimensions: n = 10 for Dn , n = 17 for An−1 , and n = 10 for  √ the unit-normalized
+     Bn arrangement; the last case admits a short exact certificate in Z[ 2]. We also establish
+     rigidity of their optimal real quantum correlation matrices and a spectral sum-of-squares
+     identity. A further resource audit derives an exact-saturation Clifford dimension requirement,
+     an explicit robust correlation inequality, a 96-percent visibility crossover, and finite-shot
+     concentration bounds. The finite certificates are reproducible in integer arithmetic; the new
+     infinite-family theorems have self-contained analytic proofs. Priority and independent expert
+     review are still needed before journal submission.
+
+
+1    Motivation and provenance
+Márton, Bene, Diviánszky and Vértesi identified a one-bit classical strategy of score 805 for the
+90 × 90 Fishburn–Reeds Gram inequality (type D10 ), and a rigorous bound of 806, leaving exact
+optimality unproved [4]. They likewise reported 563 as a heuristic value for an E7 example. The
+arithmetic proof of those two isolated bounds in the accompanying research notes motivates the
+present family-wide extension. Type-Dn zonotopes and Weyl orbits are established mathematical
+objects; in particular, the relation between reflection root systems and vertex-transitive zonotopes
+is not claimed as new [5]. Our mathematical contribution is the explicit one-bit lattice-defect
+upper bound and its matching finite-dimensional certificates, not the identification of Coxeter
+permutahedra themselves.
+
+
+2    Definition of the Bell family and exact one-bit reduction
+Fix n ≥ 4. Let
+
+         Rn = {ei + ej , ej − ei : 0 ≤ i < j ≤ n − 1} ⊂ Rn , m = |Rn | = n(n − 1).                    (1)
+                   √
+Each root has norm 2. The m × m real correlation Bell matrix is
+                                             r · r′
+                                    Mrr′ =                (r, r′ ∈ Rn ).                              (2)
+                                               2
+
+                                                      1
+                                                                     ′
+                                        P
+We write Ln for the maximum of             r,r′ Mrr′ a(r)b(m(r), r ) over deterministic Alice-to-Bob
+protocols: Alice has a binary output a(r) and transmits a single bit m(r); Bob chooses one binary
+response function for each bit. Shared randomness cannot increase this maximum, since the
+objective is affine in randomized mixtures. Because M is symmetric, reversing the communication
+direction yields the same optimum.
+    Let Pn be the set of all signed permutations of (0, 1, . . . , n − 1), with zero’s sign immaterial,
+and set
+                                         n−1
+                                         X          n(n − 1)(2n − 1)
+                                   Nn =       j2 =                       .                            (3)
+                                                              6
+                                         j=0
+                                       P
+The type-Dn root zonotope Zn = r∈Rn [−r, r] has vertex set 2Pn : in the chamber 0 < x0 <
+x1 < · · · < xn−1 , the positive root sum equals 2(0, 1, . . . , n − 1), and the Weyl group acts by even
+signed permutations. A zero coordinate makes the parity restriction vacuous for this orbit. This
+also follows from the standard root-system zonotope theory [5].
+Lemma 1 (Four-orbit-vertex reduction). For the Bell matrix (2),
+                                                 X  max{|si + sj |, |ti + tj |} 
+    Ln = max p · (s + t) + q · (s − t) = max                                            .             (4)
+         p,q,s,t∈Pn                        s,t∈Pn         + max{|si − sj |, |ti − tj |}
+                                                                0≤i<j<n
+                                                                                      ′ ′
+                                                                           P
+Proof. For any of Bob’s two response strings, the signed root sum    Bc =    r′ b(c, r )r belongs
+to Zn . Optimizing Alice’s output and transmitted bit gives 12 r max{|r · B0 |, |r · B1 |}. This
+                                                                P
+function is convex in either Bc , so its
+                                      Pmaximum over the zonotope occurs at vertices B0 = 2s
+and B1 = 2t. Hence Ln = maxs,t∈Pn r max{|r · s|, |r · t|}, yielding the second
+                                                                         P      formula. For any
+real A, B, 2 max(|A|, |B|) = |A + B| + |A − B|. The support function r |r · x| of Zn equals
+2 maxp∈Pn p · x. Applying these identities independently for x = s + t and x = s − t yields the
+first formula.
+
+
+3    The rational lattice-defect theorem
+For positive integers a, b, define
+                            n−1
+                            X                       n−1
+                                                    X
+               δa,b (n) =         dist(bj, aZ)2 =         min{(bj mod a)2 , ((−bj) mod a)2 }.         (5)
+                            j=0                     j=0
+
+Here z mod a ∈ {0, . . . , a − 1}. Every term is a nonnegative integer.
+Theorem 1 (Lattice-defect bound). For every n ≥ 4 and positive integers a, b,
+
+                                    (2a2 + b2 )Nn − δa,b (n)
+                                                            
+                            Ln ≤                               .                                      (6)
+                                               ab
+
+Proof. Take arbitrary p, q, s, t ∈ Pn , and put F = p · (s + t) + q · (s − t). The equality ∥p∥2 =
+∥q∥2 = ∥s∥2 = ∥t∥2 = Nn gives the exact integer identity
+                                     ∥a(s + t) − bp∥2 + ∥a(s − t) − bq∥2
+                                                                                                      (7)
+                                        = (4a2 + 2b2 )Nn − 2abF.
+Since each coordinate of s ± t is an integer and the absolute coordinates of each of p, q run
+through 0, . . . , n − 1, each squared norm on the left is at least δa,b (n), regardless of the signs and
+permutations. Therefore 2δa,b (n) ≤ (4a2 + 2b2 )Nn − 2abF . Rearrangement yields the real upper
+bound inside (6); F is an integer by (4), so taking the floor is valid.
+                                               √
+    The familiar continuous estimate Ln ≤ 2 2 Nn follows from (4) by Cauchy–Schwarz and the
+parallelogram identity. The proof of Theorem 1 is stronger whenever the nonzero lattice-defect
+term excludes the final integer below that continuous estimate.
+
+                                                          2
+4    Fifteen matching exact bounds
+With s = (0, 1, . . . , n − 1) fixed, let t ∈ Pn be a signed permutation. Its objective value is
+                                  X
+                        Wn (t) =     [max{i + j, |ti + tj |} + max{j − i, |ti − tj |}] .              (8)
+                               i<j
+
+By Lemma 1 every such t is a feasible deterministic one-bit strategy. The table reports Ln and
+the rational pair (a, b) giving an equal upper bound using Theorem 1. All values in this original
+table are verified in integer arithmetic by verify_dn.py, and the full list of t vectors is provided
+in Appendix A.
+
+                      n   m = n(n − 1)        (a, b)   δa,b (n)    Ln     Qn    Qn − Ln
+                     4                12     (2,3)           2      39     36       −3
+                     5                20     (2,3)           2      84     80       −4
+                     6                30     (2,3)           3     155    150       −5
+                     7                42   (12,17)          91     256    252       −4
+                     8                56     (5,7)          15     395    392       −3
+                     9                72     (5,7)          16     576    576         0
+                    10                90     (5,7)          20     805    810         5
+                    11               110     (5,7)          20    1088   1100        12
+                    12               132     (5,7)          24    1430   1452        22
+                    13               156     (5,7)          25    1837   1872        35
+                    14               182     (5,7)          26    2315   2366        51
+                    15               210     (5,7)          30    2870   2940        70
+                    16               240     (5,7)          30    3506   3600        94
+                    17               272     (5,7)          34    4230   4352       122
+                    18               306   (12,17)         201    5047   5202       155
+
+Table 1: Exact Alice-to-Bob one-bit bounds for the standard Dn Gram correlation Bell matrices
+and exact quantum optima. A negative final column means that one-bit classical communication
+can reproduce a larger Bell score than the optimal unassisted quantum correlation.
+
+
+Corollary 1. The exact values of Ln for 4 ≤ n ≤ 18 are those in Table 1.
+
+Proof. For each row, the integer-only verification code checks that t is a signed permutation,
+computes Wn (t), and checks that the floor in (6) equals Wn (t). This is a finite collection of
+explicitly supplied arithmetic certificates; it does not rely on the optimality of simulated annealing
+or on an unchecked optimization routine.
+
+
+5    A signed-permutation hypermatching equivalence
+The orbit reduction admits a further, exact combinatorial transformation, useful for constructing
+arithmetic witnesses rather than merely searching over signed permutations.
+
+Theorem 2 (Four-partite assignment reduction). Let w0 , . . . , wn−1 be nonnegative real numbers
+and let P(w) be the set of all signed permutations of (w0 , . . . , wn−1 ). Suppose a root-direction
+zonotope has precisely the vertices cP(w), and define its Gram-type Bell matrix by Mij = ri · rj /γ
+with c, γ > 0. Let Mn be the set of perfect four-partite matchings between four labelled copies of
+{0, . . . , n − 1}. Then
+
+                      c2             X
+       L1bit (M ) =      max                  [max(wj , wk )(wu + wv ) + min(wj , wk )|wu − wv |] .   (9)
+                      2γ M∈Mn
+                                (j,k,u,v)∈M
+
+
+
+                                                       3
+In particular, for the Dn root family of Sec. 2, c = 2, γ = 2 and wj = j, so
+                      X
+ LD (n) = max               f (j, k, u, v), f (j, k, u, v) = max(j, k)(u + v) + min(j, k)|u − v|. (10)
+           M∈Mn
+                  (j,k,u,v)∈M
+
+The same√construction applies to the unit-normalized Bn arrangement with c = γ = 1 and
+wj = 1 + 2j, including the factor 1/2 in Eq. (9).
+
+Proof. As in Lemma 1, convex maximization and the zonotope support function yield 2γL1bit =
+maxP,Q,S,T ∈cP(w) [P · (S + T ) + Q · (S − T )]. At any fixed coordinate the four absolute values,
+divided by c, are wj , wk , wu , wv . Once the signs of S, T are chosen, the signs of P, Q may
+independently maximize their two summands, giving wj |S + T |/c + wk |S − T |/c. With |S|/c = wu
+and |T |/c = wv , the two absolute values |S + T |/c and |S − T |/c are wu + wv and |wu − wv |, in
+one order or the other. Choosing the relative sign of S, T places the larger coefficient max(wj , wk )
+against wu + wv . Hence the local maximum is the bracket in (9), multiplied by c2 . The absolute
+ranks of each of the four full vectors form an independent permutation of 0, . . . , n − 1; their
+simultaneous coordinate alignment is exactly a four-partite perfect matching. Conversely, any
+such matching permits the indicated signs independently at every coordinate and thus produces
+four feasible signed permutations. This proves equality.
+
+Proposition 1 (Lossless near-bound    edge pruning). For the Dn family, fix positive integers a, b,
+and let dj = dist(bj, aZ)2 , δ = n−1
+                                P
+                                     d
+                                  j=0 j , and
+
+                                         (2a2 + b2 )Nn − δ
+                                                          
+                                      U=                     .
+                                                ab
+
+For each four-partite edge e = (j, k, u, v) define its nonnegative integer excess
+
+                ε(e) = 2a2 (u2 + v 2 ) + b2 (j 2 + k 2 ) − 2abf (j, k, u, v) − dj − dk ≥ 0.      (11)
+
+Define the global allowance
+                                  E∗ = 2[(2a2 + b2 )Nn − abU − δ].                               (12)
+                                                                                        P
+Then LD (n) = U if and only if there is a four-partite perfect matching M with e∈M ε(e) ≤ E∗ .
+Any edge with ε(e) > E∗ can therefore be omitted without changing the answer to this equality
+test.
+
+Proof. For a coordinate with absolute ranks (j, k, u, v), choose its signs to attain f (j, k, u, v)
+in Theorem 2. Its contribution to the sum of two squared residual norms in Eq. (7) is then
+2a2 (u2 + v 2 ) + b2 (j 2 + k 2 ) − 2abf . Each of the two squares is at least the individual modular
+minimum dj or dk , establishing ε ≥ 0. Summing the exact residual identity over a complete
+matching yields
+                         X                                               X
+                              ε(e) = 2[(2a2 + b2 )Nn − abF − δ], F =         f (e).
+                     e∈M                                                  e∈M
+
+Thus F ≥ U if and only if the excess sum is at most E∗ . The existing lattice-defect theorem
+already proves F ≤ U for every matching, completing the equivalence. Nonnegative edge excess
+makes the pruning valid.
+
+    The reduction is exact but does not assert a polynomial-time algorithm for four-dimensional
+matching; the underlying assignment problem can still be difficult. Integer-programming solvers
+were used only to discover matchings. For every completed dimension, the published end certificate
+is the signed permutation and the integer upper-bound calculation, verified without the solver.
+The four-partite assignment formulation is a transfer from standard combinatorial optimization,
+not a claim that multidimensional assignment is newly invented here.
+
+                                                    4
+5.1   Eleven additional exact Dn dimensions
+Using the upper bound with (a, b) = (12, 17) and feasible signed-permutation witnesses, we obtain
+the following extension beyond Table 1.
+Theorem 3 (Additional finite exact optima). The values in Table 2 are exact one-bit classical
+optima for the standard type-Dn Gram Bell family. Consequently all 4 ≤ n ≤ 27 have certified
+exact optima, as do n = 31 and n = 32.
+
+
+                              n    δ12,17 (n)   LD (n)   QD (n)   QD − LD
+                              19        237      5964     6156        192
+                              20        238      6985     7220        235
+                              21        254      8116     8400        284
+                              22        263      9363     9702        339
+                              23        267     10732    11132        400
+                              24        292     12228    12696        468
+                              25        292     13857    14400        543
+                              26        317     15625    16250        625
+                              27        321     17537    18252        715
+                              31        383     26740    27900       1160
+                              32        384     29459    30752       1293
+
+Table 2: Eleven additional certified classical optima. The numerical search method is not used in
+the certificates.
+
+Proof. Apply Theorem 1 with (a, b) = (12, 17) to each dimension. The integer floor is the
+asserted LD (n). Appendix B lists a corresponding signed permutation t for each dimension.
+Direct evaluation of Eq. (8) is equal to that upper bound in every row. The equality of two
+independently computable integers proves the exact claim; verify_dn_v4.py rechecks all eleven
+examples using only the Python standard library.
+
+   For instance, at n = 19 the allowance E∗ from Eq. (12) is zero; the witness saturates the
+coordinatewise defect exactly. At n = 20, the allowance is 24; the constructed matching uses
+precisely this excess. Explicit matching witnesses also close n = 26 and n = 31. At n = 28, 29, 30
+the best independently checked lower and upper bounds remain [19598, 19599], [21815, 21816],
+and [24194, 24195], respectively, and are not claimed as exact optima.
+
+
+6     Exact quantum value and transition dimension
+Proposition 2. For the matrix (2), the maximal quantum correlation value is
+
+                                          Qn = n(n − 1)2 .                                   (13)
+                                                        √
+Proof. Let R be the m × n matrix whose rows are r/ 2. Each unordered pair of coordinates
+contributes two orthogonal roots, hence RT R = (n−1)In . Thus M = RRT is positive semidefinite,
+with largest eigenvalue n − 1. By the real-unit-vector representation of quantum correlation
+Bell expressions, an arbitrary quantum strategy
+                                            P        may be written as unit vectors ur , vr′ in a
+real inner-product space, and its score is r,r′ Mrr′ ur · vr′ . The operator-norm and Frobenius
+inequalities imply     X
+                           Mrr′ ur · vr′ ≤ ∥M ∥op ∥U ∥F ∥V ∥F = (n − 1)m.
+                       r,r′
+                                     √
+Equality is attained by ur = vr = r/ 2, giving tr(M 2 ) = m(n − 1). The vector representation
+admits a finite-dimensional binary-observable quantum realization, proving (13).
+
+                                                    5
+Theorem 4 (Sharp root-family threshold). For the matrices (2), Qn ≤ Ln for 4 ≤ n ≤ 9, with
+Q9 = L9 = 576. For every integer n ≥ 10, Qn > Ln . Thus n = 10 is the first dimension in
+this particular Dn Gram family with a quantum correlation value strictly beyond one-bit classical
+communication.
+
+Proof. For 4 ≤ n ≤ 9, the inequality follows√from the explicitly verified strategy scores in Table 1.
+For n ≥ 10, Cauchy–Schwarz gives Ln ≤ 2 2Nn , whereas
+                                                                  √
+                   Qn         3(n − 1)                        3− 2
+                  √       =√              > 1 ⇐⇒ n >               √ ≈ 9.2426.
+                 2 2Nn        2(2n − 1)                      3−2 2
+
+The inequality is satisfied by all integers n ≥ 10.
+
+    The threshold is specific to this Gram-matrix family: it does not rule out quantum-over-one-bit
+separations in other Bell scenarios or lower-dimensional constructions. Also, the D10 case and
+its quantum excess are previously reported [4]; the threshold is presented here as a family-wide
+characterization, not independently advertised as an unprecedented physical effect.
+
+
+7    An orbit-lattice transfer principle
+The preceding argument is not restricted to type D. The following formulation makes the transfer
+from reflection geometry to Diophantine approximation explicit.
+
+Proposition 3 (Orbit-lattice transfer). Let r1 , . . . , rm ∈ Rd , let Z = i [−ri , ri ], and suppose
+                                                                          P
+that the vertices V = vert(Z) form a single orbit under a finite orthogonal group W . Write
+∥v∥2 = H for their common squared norm, and let Mij = ri · rj /γ for a positive normalization γ.
+For positive integers a, b, set
+                                  ∆a,b = min ∥aU − bv0 ∥2 ,                                      (14)
+                                            U ∈V+V
+
+where v0 ∈ V is any fixed representative. Then the one-bit classical value satisfies
+
+                                                (2a2 + b2 )H − ∆a,b
+                                 L1bit (M ) ≤                       .                           (15)
+                                                       2γab
+
+Any computable lower bound on ∆a,b remains valid in place of ∆a,b on the right-hand side. When
+the Bell value is known to take values in a discrete subgroup, this real bound can also be rounded
+down to the appropriate discrete level.
+
+Proof. The same optimization and support-function argument as in Lemma 1 gives
+                                                                   
+                    2γL1bit (M ) = max P · (S + T ) + Q · (S − T ) .
+                                      P,Q,S,T ∈V
+
+Central symmetry implies V − V = V + V. Given P ∈ V, choose w ∈ W sending P to v0 . Because
+w is orthogonal and preserves V + V, it follows that ∥a(S + T ) − bP ∥2 ≥ ∆a,b , and likewise for
+∥a(S − T ) − bQ∥2 . Their sum equals (4a2 + 2b2 )H − 2ab[P · (S + T ) + Q · (S − T )]. Applying the
+two lower bounds and rearranging proves (15).
+
+    For Dn , use γ = 2, v0 = 2(0, . . . , n − 1), and H = 4Nn . Since V + V ⊆ 2Zn , one has
+∆a,b ≥ 4δa,b (n), and (15) becomes Theorem 1 before taking the integer floor. For E7 , the more
+informative lattice coset consists of vectors whose eight coordinates are all congruent to 0 or all
+congruent to 2 modulo 4. This is precisely what makes the exceptional-case lattice defect strong
+enough to close a one-unit gap. The general proposition does not claim that the Coxeter orbit
+classification is new; its Bell optimization consequence and explicit arithmetic certificates are the
+proposed additions.
+
+                                                   6
+8    Three infinite root families: a spherical-rank transfer
+This section converts finite-dimensional signed-permutation optimization into an asymptotic
+theorem using the rotational invariance of the uniform probability measure on S 2 . Unlike a
+numerical extrapolation, the resulting estimates are valid for every admissible dimension.
+Lemma 2 (Single-orbit Cauchy estimate). Let r1 , . . . , rm have a centrally symmetric root zonotope
+Z whose vertices all have squared norm H, and let Mij = ri · rj /γ with γ > 0. If L denotes its
+one-bit classical optimum, then
+                                                                            √
+                         1                                                    2H
+                    L=          max         [P · (S + T ) + Q · (S − T )] ≤      .
+                        2γ P,Q,S,T ∈vert(Z)                                   γ
+Proof. The exact vertex reduction is the support-function argument of Lemma 1. For four vertices
+of squared norm H,
+                                             √                           √
+               P · (S + T ) + Q · (S − T ) ≤ H(∥S + T ∥ + ∥S − T ∥) ≤ 2 2H,
+where the last step is Cauchy–Schwarz followed by the parallelogram identity.
+    Choose n independent points X1 , . . . , Xn uniformly on S 2 ⊂ R3 . Let
+                                                        √                   √
+                dx = e1 , dy = e2 , dp = (e1 + e2 )/ 2, dq = (e1 − e2 )/ 2.
+For any unit direction d, write ui = d · Xi . Marginally the ui are independent and uniformly
+distributed on [−1, 1], and ties have probability zero. Define two rank constructions:
+                                Cd (i) = 2#{j ̸= i : uj < ui } − (n − 1),                             (16)
+                                Rd (i) = sgn(ui )#{j ̸= i : |uj | < |ui |}.                           (17)
+The vector Cd is a permutation of −(n − 1), −(n − 3), . . . , n − 1; the vector Rd is a signed
+permutation of 0, 1, . . . , n − 1.
+Lemma 3 (Exact rank cross-moments). For two unit directions d, e with angle θ ∈ [0, π], put
+c(θ) = 1 − 2θ/π. For each coordinate i,
+                                            (n − 1)(n − 2)
+                          E[Cd (i)Ce (i)] =                     cos θ + (n − 1)c(θ),                   (18)
+                                                    3
+                                            (n − 1)(n − 2)               n−1
+                         E[Rd (i)Re (i)] =                      cos θ +        c(θ),                   (19)
+                                                    3                       2
+                                            n−1
+                       E[sgn(ui )Re (i)] =         cos θ.                                              (20)
+                                              2
+Proof. For j ̸= i write hd (i, j) = sgn(ui )1{|uj |<|ui |} . Since |uj | is uniform on [0, 1], conditioning
+on Xi gives E[hd (i, j) | Xi ] = ui . Similarly, the individual summands of Cd (i) are gd (i, j) =
+sgn(d · (Xi − Xj )), which have the same conditional expectation ui .
+   For distinct j, k ̸= i, independence conditional on Xi yields
+                                                                               cos θ
+                E[hd (i, j)he (i, k)] = E[gd (i, j)ge (i, k)] = E[(d · Xi )(e · Xi )] =
+                                                                                     .
+                                                                                 3
+For the same j, rotational symmetry of Xi − Xj gives E[gd (i, j)ge (i, j)] = c(θ): the signs disagree
+on an angular fraction θ/π of directions. The identity
+                             gd+ (i, j) + gd− (i, j)
+                  hd (i, j) =                        ,   gd± (i, j) = sgn(d · (Xi ± Xj ))
+                                        2
+has mixed + and − sign correlations equal to zero, by interchanging Xi , Xj . Each unmixed
+correlation equals c(θ) by isotropy. Therefore E[hd (i, j)he (i, j)] = c(θ)/2. Summing identi-
+cal and distinct index pairs proves the first two identities. Finally, conditioning on Xi gives
+E[sgn(ui )Re (i)] = (n − 1)E[sgn(d · Xi )(e · Xi )]; rotational symmetry and E|d · Xi | = 1/2 yield the
+last identity.
+
+                                                      7
+Theorem 5 (Asymptotically sharp one-bit bounds for D, A and normalized B). Consider the
+following three root-direction families, with their stated Gram normalizations.
+  1. Type Dn , n ≥ 4: RD = {ei +ej , ej −ei : i < j}, MD = (r·r′ )/2, and Nn = n(n−1)(2n−1)/6.
+     Its optimum obeys
+                          √           √                               √
+                         2 2Nn − ( 2 − 1)n(n − 1) ≤ LD (n) ≤ 2 2Nn .                      (21)
+
+  2. Type An−1 , n ≥ 3: RA = {ej − ei : i < j}, MA = (r · r′ )/2. Its optimum obeys
+                      n(n2 − 1)                                          n(n2 − 1)
+                                            
+                                      1    1
+                          √      − √ −         n(n − 1) ≤ LA (n) ≤          √      .            (22)
+                         3 2           2 2                                 3 2
+                                                            √              √
+  3. Unit-normalized type Bn , n ≥ 2: RB = {ei , (ei + ej )/ 2, (ej − ei )/ 2 : i < j}, MB = (r · r′ ),
+     and
+                                         √                 n(n − 1)(2n − 1)
+                           HB (n) = n + 2n(n − 1) +                          .
+                                                                   3
+     Its optimum obeys
+                           √            √                         √
+                             2HB (n) − ( 2 − 1)n2 ≤ LB (n) ≤ 2HB (n).                           (23)
+
+In each family, the upper bound is asymptotically attained with a relative error of order 1/n.
+Proof. The three root zonotopes have vertex sets, respectively,
+
+                   vert(ZD ) = {2s : s signed permutation of (0, . . . , n − 1)},
+
+              vert(ZA ) = {s : s permutation of (−(n − 1), −(n − 3), . . . , n − 1)},
+                                                           √              √
+           vert(ZB ) = {s : s signed permutation of (1, 1 + 2, . . . , 1 + 2(n − 1))}.
+These follow by summing root directions in a fundamental Weyl chamber. Their common squared
+vertex norms are 4Nn , n(n2 − 1)/3, and HB (n), respectively. Lemma 2 supplies all three upper
+bounds.
+    For the D construction, use S = 2Rdx , T = 2Rdy , P = 2Rdp , Q = 2Rdq in the vertex objective.
+                                                   √
+The four directional pairs have cosine-angle sum 2 2 and signed-angle correlation sum 2, where
+the dq , dy pair is subtracted. Lemma 3 and γ = 2 therefore give
+                                       √              !
+                                      2 2                  √         √
+            E[LD,witness ] = n(n − 1)     (n − 2) + 1 = 2 2Nn − ( 2 − 1)n(n − 1).
+                                       3
+
+For A, take the four vectors Cd in place of 2Rd ; Lemma 3 yields
+                                       √               !
+                                                            n(n2 − 1)
+                                                                               
+                                         2           1                    1   1
+         E[LA,witness ] = n(n − 1)         (n − 2) +     =     √      − √ −       n(n − 1).
+                                        6            2        3 2          2 2
+                                              √
+Finally, for B use Bd (i) = sgn(d · Xi ) + 2Rd (i), a signed permutation of the required B-vertex
+coordinates. The three moment identities give
+                                                           √
+                                                                        
+                                                                 2
+                       E[Bd (i)Be (i)] = n c(θ) + (n − 1)    2 + (n − 2) cos θ.
+                                                                 3
+Consequently,
+                                         √
+                         2              2 2                  √           √
+       E[LB,witness ] = n + 2n(n − 1) +     n(n − 1)(n − 2) = 2HB (n) − ( 2 − 1)n2 .
+                                         3
+Since every sampled quadruple comprises feasible vertices, the maximum is at least its mean.
+Dividing by the cubic-order upper bounds proves relative sharpness.
+
+                                                  8
+Corollary 2 (Universal asymptotic quantum-to-one-bit ratio). For the three families of Theorem 5,
+the exact quantum maxima are
+
+                                                               n2 (n − 1)
+                 QD (n) = n(n − 1)2 ,            QA (n) =                 ,     QB (n) = n3 .
+                                                                    4
+Consequently,
+                                QD (n)                QA (n)           QB (n)     3
+                         lim             = lim                 = lim            = √ .
+                        n→∞ LD (n)         n→∞ LA (n)           n→∞ LB (n)       2 2
+In particular, the Cauchy estimates alone prove QD (n) > LD (n) for n ≥ 10, QA (n) > LA (n) for
+n ≥ 17, and QB (n) > LB (n) for n ≥ 11. The exact minimality of the two latter thresholds is
+established below. If an experiment attenuates every ideal correlator by a common visibility η,
+its root-vector strategy crosses the one-bit classical
+                                                 √     barrier when η > LF (n)/QF (n). The three
+families share the limiting critical visibility 2 2/3 ≈ 0.942809.
+
+Proof. The normalized-root matrices RF obey
+                                                                   
+                 T                          T      n            1 T               T
+                RD RD = (n − 1)In ,        RA RA =          In − 11   ,          RB RB = nIn .
+                                                         2      n
+
+Their rows are unit vectors. The exact quantum values follow from the spectral upper bound
+and matching root-vector strategies, as in Proposition 2. The ratios follow by combining the
+cubic-order leading terms in Theorem 5. The sufficient separation thresholds result from direct
+comparison with the Cauchy bounds.
+
+
+9    Two additional exact threshold theorems
+The probabilistic bounds above prove asymptotic separation. A complementary arithmetic
+analysis resolves the two finite transition dimensions left open by the Cauchy estimates.
+
+Lemma 4 (Type-A permutation reduction and lattice defect). For n ≥ 3,
+                                  X
+                    LA (n) = max      max{j − i, |π(i) − π(j)|}.                                 (24)
+                                         π∈Sn
+                                                 i<j
+
+Writing HA = n(n2 − 1)/3 and
+                                                n−1
+                                                X                            2
+                               δA (n; a, b) =         dist b(2j − n + 1), 2aZ ,
+                                                j=0
+
+we also have for every positive integer pair a, b,
+
+                                         (2a2 + b2 )HA − δA (n; a, b)
+                                                                     
+                             LA (n) ≤                                   .                        (25)
+                                                     4ab
+
+Proof. By symmetry, fix one zonotope vertex to the sorted centered-rank vector si = 2i − (n − 1),
+                               P − (n − 1). Optimizing Alice’s choice between the two Bob
+with the other vertex ti = 2π(i)
+response vectors gives LA = 12 i<j max{|si − sj |, |ti − tj |}, which is exactly (24). For the defect
+estimate, expand the two squares ∥a(S ± T ) − bP ∥2 as in Theorem 1, but now S, T, P, Q have
+integer coordinates of parity n − 1. Every coordinate of S ± T belongs to 2Z, while P and Q
+are permutations of 2j − n + 1. Each norm is therefore at least δA (n; a, b). The vertex identity
+gives (25); LA is integral by (24).
+
+
+
+
+                                                          9
+Theorem 6 (Exact type-A threshold). The type-An−1 Gram family has exact one-bit classical
+values
+                        n     3 4 5 6 7            8   9 10
+                      LA (n) 5 14 28 49 78 118 168 232
+                        n     11 12 13 14 15 16        17    18
+                      LA (n) 310 403 513 642 791 960 1152 1369.
+In particular, QA (16) = LA (16) = 960 and QA (n) > LA (n) for every n ≥ 17, while QA (n) ≤
+LA (n) for 3 ≤ n ≤ 16. Thus n = 17 is the sharp crossover within this family.
+Proof. For all table dimensions except n = 9, the signed integer permutation witnesses and
+the rational pairs (a, b) are checked by the self-contained file verify_typeA.py. The pairs in
+ascending dimension, omitting n = 9, are
+                                 (2, 3), (1, 1), (2, 3), (2, 3), (2, 3), (2, 3),
+                   (5, 7), (2, 3), (5, 7), (12, 17), (5, 7), (5, 7), (5, 7), (12, 17), (5, 7).
+For each such row the feasible permutation score equals the integer upper bound in (25). At
+n = 9, exhaustive enumeration of the 9! = 362880 permutations in (24) gives 168; a representative
+maximizer is (2, 3, 6, 8, 0, 4, 1, 7, 5). The verifier performs that enumeration exactly rather than
+relying on a stochastic search. Compare the table with QA (n) = n2 (n − 1)/4 for n ≤ 16. For all
+n ≥ 17, Corollary 2’s Cauchy bound gives strict quantum excess.
+                                                                                √
+Lemma 5 (Exact quadratic-ring defect for normalized type B10 ). Let aj = 1+ 2j for j = 0, . . . , 9,
+and define
+                                          9
+                                         X                        √ 2
+                              δB,10 =         min       ϵak + ηaℓ − 2aj .
+                                             0≤k,ℓ≤9
+                                       j=0 ϵ,η∈{−1,1}
+                        √
+Then δB,10 = 1698 − 1200 2 and
+                                                  311 √
+                             LB (10) ≤ 780 +            2 < 1000 = QB (10).                        (26)
+                                                   2
+Proof. The ten coordinate minima for j = 0, . . . , 9 are, in order,
+                                       √               √             √
+                          0, 0, 34 − 24 2, 34 − 24 2, 68 − 48 2,
+                                   √                  √              √
+                         198 − 140 2, 198 − 140 2, 272 − 192 2,
+                                          √                   √
+                                 396 − 280 2, 498 − 352 2.
+
+Each is the minimum of at most 4 · 10√  2 algebraic squares. The accompanying exact-arithmetic
+
+verifier enumerates the candidates in Z[ 2] and checks the stated defect. Every B-zonotope vertex
+has coordinates√±aj , each magnitude√used once. Therefore for arbitrary B-vertices P, √  Q, S, T ,
+both ∥S + T − 2P ∥2 and ∥S − T − 2Q∥2 are at least δB,10 . With HB (10) = 580 + 90 2, the
+square identity gives
+                                        √           δB,10            311 √
+                           LB (10) ≤    2HB (10) − √ = 780 +                2.
+                                                    2 2               2
+                                                  √
+The strict inequality in (26) is equivalent to 311 2 < 440, verified by 2 · 3112 = 193442 < 4402 =
+193600. There is also a smaller three-coordinate certificate√requiring no exhaustive ten-coordinate
+arithmetic. A coordinate of S + T is of the form A + 2K, where (A, K) belongs to one of
+the three classes A = 2, 0 ≤ K ≤ 18; A = 0, −9 ≤ K ≤ 9; or A = −2, −18 ≤ K ≤ 0. Direct
+nearest-integer
+       √        comparison
+                       √ in these three √  classes at j = 2, 7, 9 gives, respectively,
+                                                                           √           the lower squares
+34 − 24 2, 272 − 192 2, and 498 − 352 2. Thus δB,10 ≥ 804 − 568 2, already sufficient for
+                                                        √
+                                   LB (10) ≤ 464 + 379 2 < 1000,
+
+                                                        10
+because 2 · 3792 = 287282 < 5362 = 287296. The full ten-coordinate certificate yields the stronger
+numerical upper bound above.
+
+Theorem 7 (Sharp normalized type-B threshold). The normalized type-Bn Gram family obeys
+QB (n) ≤ LB (n) for 1 ≤ n ≤ 9, with equality at n = 1, and QB (n) > LB (n) for every n ≥ 10.
+Thus n = 10 is its first strict quantum-over-one-bit dimension.
+
+Proof. At n = 1 both values are one. For 2 ≤ n ≤ 9, the accompanying exact verifier
+                                                                           √        lists signed-
+                                                                   1
+permutation witnesses, evaluates their scores as algebraic numbers 2 (A + B 2), and confirms
+strict inequality against QB (n) = n3 using integer comparisons only. The largest dimension
+requires no exhaustive optimization: Lemma√5 proves LB (10) < QB (10). For all n ≥ 11, the
+same strict inequality follows from QB (n) > 2HB (n) ≥ LB (n).
+
+
+10     Rigidity of optimal quantum correlations
+The spherical rank construction optimizes the classical side asymptotically; the quantum maximiz-
+ing correlation has a complementary exact rigidity property. This statement concerns correlation
+vectors and does not by itself assert device-level self-testing.
+
+Proposition 4 (Spectral sum-of-squares and correlation rigidity). In any of the three families,
+write M = RRT = λP , where P is an orthogonal projector on Rm and the rows of R have norm
+one. For any quantum correlation-vector representatives U, V ∈ Rm×d with unit rows,
+                            λ
+       Q − tr(U T M V ) =     ∥(I − P )U ∥2F + ∥(I − P )V ∥2F + ∥P (U − V )∥2F ,
+                                                                              
+                                                                                   Q = λm.      (27)
+                            2
+For the An−1 , Dn and normalized Bn root families, equality implies U U T = V V T = U V T = M .
+Their optimal real-vector correlation representation has minimal dimension n − 1, n, and n,
+respectively.
+
+Proof. Since ∥U ∥2F = ∥V ∥2F = m and P = P T = P 2 , expansion of the three squares on the right
+of (27) gives 2m − 2 tr(U T P V ). At equality, each square vanishes, so U = V = RC for some
+linear map C from the root-span into a real Euclidean space. Set G = CC T . Every normalized
+root vector r must satisfy rT Gr = 1. In type B, the coordinate roots give Gii = 1, and the
+diagonal-root pairs give Gij = 0. In type D, the two signs of every pair ei ± ej force Gij = 0 and
+Gii + Gjj = 2, hence G = I for n ≥ 3. In type A, the equations 12 (ei − ej )T G(ei − ej ) = 1 require
+the n embedded points to form a regular simplex, determining G as the identity on the zero-sum
+hyperplane. Therefore the Gram correlation is uniquely M , and rank(M ) equals the minimal
+real vector dimension.
+
+Priority boundary. The uniform projection law of S 2 , the formula E[sgn(d · X) sgn(e · X)] =
+1 − 2θ/π, standard root zonotopes, and spectral tight-frame optimality are not new mathematical
+ingredients. The proposed new contribution is their particular synthesis into explicit one-bit-
+assisted Bell bounds, their exact finite-n mean formulas and asymptotic statements for three
+families. Full literature comparison (including non-indexed preprints) remains necessary [3, 4].
+
+
+11     Physical-resource consequences and finite-noise certification
+The preceding exact integer certificates and rigid quantum optimizers allow a quantitative
+assessment of the experimental resources required to see the separation. None of the results in
+this section changes the communication model or asserts a device-independent security protocol.
+
+
+
+
+                                                 11
+Theorem 8 (Exponential local Hilbert dimension at exact Tsirelson saturation). For the An−1 ,
+Dn , and normalized Bn correlation matrices defined above, any finite-dimensional tensor-product
+quantum realization attaining their exact maximum quantum Bell value has local Hilbert dimension
+at least, respectively,
+                                2⌊(n−1)/2⌋ ,   2⌊n/2⌋ ,   2⌊n/2⌋ .
+For the Dn and normalized Bn families the corresponding standard Clifford constructions realize
+the optimal correlations in local dimension 2⌊n/2⌋ . These claims concern exact saturation; they
+are not lower bounds on the local dimension required for a strictly positive but suboptimal quantum-
+over-one-bit violation.
+Proof. By Proposition 4, each Bell functional has a unique maximizing quantum correlation
+matrix M of rank n − 1 for A, and rank n for D and B. A uniquely exposed point of a convex
+set is extreme. Tsirelson’s lower bound for extreme bipartite quantum correlation matrices,
+equivalently its formulation via Clifford-algebra factorizations [1], gives local complex Hilbert
+dimension at least 2⌊rank(M )/2⌋ . The usual Clifford generators with a maximally entangled state
+achieve the Gram correlation, giving equality for the stated D and B families. We apply the
+existing general theorem; the new consequence is the dimension-resource interpretation for this
+particular Bell construction.
+
+Proposition 5 (Exact isotropic-visibility bounds for type D). Suppose the root-direction quantum
+                                   √ common visibility η, so that the Bell score is ηQD (n). Writing
+correlators are all attenuated by one
+ηn∗ = LD (n)/QD (n) and η∞ = 2 2/3, the following non-asymptotic bounds hold for every n ≥ 4:
+
+                                       1 − η∞                η∞
+                                η∞ +          ≤ ηn∗ ≤ η∞ +          .                              (28)
+                                        n−1                2(n − 1)
+
+At common visibility η = 24/25 = 96%, the least integer n ≥ 4 for which the specified root-direction
+quantum strategy strictly exceeds all one-bit classical models is n = 29. The statement is restricted
+to the standard Dn Gram family and this isotropic attenuation model.
+Proof. Divide the two sides of Eq. (21) by QD = n(n − 1)2 and rearrange to obtain (28). For the
+finite crossover, the integer witnesses prove 25LD (n) ≥ 24QD (n) for all 4 ≤ n ≤ 27. In the two
+open dimensions use the rigorous intervals: LD (28) ≥ 19598 and LD (29) ≤ 21816. The exact
+integer inequalities are
+            25(19598) − 24(20412) = 62 > 0,          25(21816) − 24(22736) = −264 < 0.
+Thus the first violation occurs at n = 29 even without determining either classical value exactly.
+All finite comparisons are independently checked in verify_science_v5.py. For example Eq. (28)
+gives ηn∗ < 0.95 for every n ≥ 67; this is a sufficient dimension guarantee, not the exact first
+dimension at 95% visibility.
+
+Theorem 9 (Quantitative rigidity of near-optimal type-D correlators). Let n ≥ 4, m = n(n − 1)
+and λ = n − 1. Let R ∈ Rm×n have the normalized type-D root vectors as rows, M = RRT = λP
+for an orthogonal projector P . Let U, V ∈ Rm×d be any unit-row Tsirelson vector representatives
+of a quantum correlation matrix C = U V T . Put
+                                                             p
+                           ε = λm − tr(U T M V ) ≥ 0,    r = 2ε/λ.
+Then the Frobenius distance to the unique optimal correlation satisfies
+                                          √     √              √
+                     ∥C − M ∥F ≤ (2λ + λ + 2 m)r + (λ + λ + 1)r2 .                                 (29)
+
+Thus a sufficiently small Bell-score deficit forces the full bipartite correlation matrix to be close to
+the ideal Gram correlation, with an explicit dimension-dependent constant. This does not by itself
+provide robust device-level self-testing or a noise-stable Clifford dimension lower bound.
+
+                                                  12
+Proof. By Eq. (27), the three Frobenius norms ∥(I − P )U ∥F , ∥(I − P )V ∥F , and ∥P (U − V )∥F
+are each at most r. Write E = (I − √ P )U , F = (I − P )V , P U√= RA, and P V = RB. Since
+  T
+R R = λI, we have ∥A − B∥F ≤ r/ λ, and ∥RA∥F , ∥RB∥F ≤ m.                         √
+    Let H = AAT − In . Every normalized type-D root direction x±  ij = (ei ± ej )/ 2 satisfies
+
+             X                     2       1X                   X
+                     (x±   T  ±
+                       ij ) Hxij        =      (Hii + Hjj )2 + 2   Hij2 ≥ ∥H∥2F   (n ≥ 4).
+                                            2
+             i<j,±                           i<j                 i<j
+
+
+On the other hand, since the rows of U have norm one, the diagonal deviations diag(RAAT RT −M )
+have Euclidean norm at most 2∥E∥F + ∥E∥2F ≤ 2r + r2 . Thus ∥AAT − I∥F ≤ 2r + r2 and
+∥A∥op ≤ 1 + r. It follows that
+                                                                 √
+                            ∥AB T − I∥F ≤ (2r + r2 ) + (1 + r)r/ λ.
+
+Finally expand U V T − M = R(AB T − I)RT + RAF T + E(RB)T + EF T , use ∥R∥2op = λ, and
+                                       √
+bound the three remaining terms by 2 m r + r2 . This is precisely (29).
+                                                                                  P
+Proposition 6 (A finite-shot certification bound). For the Dn Gram matrix let Sn = r,r′ |Mrr′ |.
+Then
+                                     Sn = n(n − 1)(2n − 3).
+Choose each measurement-settings pair independently with probability prr′ = |Mrr′ |/Sn over
+nonzero coefficients, and record the binary product ab ∈ {±1}. Then the importance-weighted
+single-trial estimator X = Sn sgn(Mrr′ )ab is unbiased for the Bell score and obeys |X| = Sn . If
+the alternative has expected score β > Ln , the midpoint test between the null upper bound Ln and
+alternative β has both one-sided error probabilities at most δ/2 after
+
+                                                      8Sn2        2
+                                              K≥            2
+                                                              log
+                                                   (β − Ln )      δ
+
+independent trials. This is a conservative sufficient sample size under the stated iid model, not a
+minimax lower bound or an estimate of experimental feasibility.
+
+Proof. Among the m = n(n − 1) root rows, m diagonal entries have magnitude one, pairs on
+the same support but opposite root type are orthogonal, and each row has 4(n − 2) other
+root rows whose overlap gives an entry of magnitude 1/2. Hence Sn = m + 12 (4m(n P     − 2)) =
+m(2n − 3). With independent settings sampled from prr′ , the expectation of X is    Mrr′ ⟨ar br′ ⟩.
+Hoeffding’s bounded-variable inequality at half the separation β − Ln gives probability at most
+exp[−K(β − Ln )2 /(8Sn2 )] for either adverse tail. Applying the displayed sufficient condition
+completes the proof.
+
+Practical audit at 96% visibility. At n = 29 we have Q = 22736, L ≤ 21816, m = 812,
+S = 44660, and the guaranteed expected gap is at least 0.96Q − 21816 = 10.56. The preceding
+iid Hoeffding formula at δ = 0.05 returns K ≥ 527,829,978 trials, rounding upward. At perfect
+visibility n = 10 the exact gap is Q−L = 5, with 90 settings per party and a similarly conservative
+sufficient budget of about 2.76 million independent settings trials. These bounds are not optimized
+concentration bounds, and they ignore losses, measurement-setting switching costs, loopholes,
+and hardware-specific noise. The combination of high visibility, many settings and exponential
+exact-saturation local dimension illustrates why the present mathematical results do not, by
+themselves, constitute a new near-term Bell experiment. Smaller-setting quantum-over-one-bit
+constructions have already been studied [2].
+
+
+
+
+                                                       13
+12     Connection to the exceptional E7 bound
+The same general mechanism applies when vertices lie in a nontrivial lattice coset rather than the
+          √ lattice. The accompanying source notes represent the 63 positive E7 root directions
+whole integer
+by length- 8 integer vectors, with orbit representative
+
+                     B = (−19, −15, −11, −7, −3, 1, 5, 49),       ∥B∥2 = 3192.
+
+Each signed-root sum lies in the E7 Weyl orbit of B and its coordinates are uniformly congruent
+to 1 or 3 modulo 4. Hence, after a Weyl transformation fixing one orbit representative to B, the
+coordinate vector U obtained by adding or subtracting two vertices is uniformly congruent to 0
+or 2 modulo 4. For a = 5, b = 7, the minimum of ∥5U − 7B∥2 over each of these two congruence
+classes is 248. The analogous lower bound holds independently for both squared norms. Using
+the scaled E7 identity 16L = P · (S + T ) + Q · (S − T ) gives
+
+                            496 ≤ 198 · 3192 − 1120L      =⇒     L < 564.
+
+The integer property of L follows from divisibility by 8 of all vertex-root inner products. A signed-
+root witness attains 563, establishing the exact value L(E7 ) = 563. This argument is recorded in
+the source package’s Lean arithmetic certificate and Python witness checker; a complete formal
+proof of the Weyl-chamber and physical-strategy reduction is a separate formalization task.
+The present Dn theorem thus generalizes the lattice-defect mechanism, not the already known
+finite-root-system geometry.
+
+
+13     Scope, reproducibility, and outstanding tasks
+The integer-bound theorem, exact hypermatching reduction, explicit strategy vectors, and Dn
+threshold have closed human-readable proofs. The included Python verifier needs no third-party
+libraries. The computational search is a discovery tool only: none of the proof statements depends
+on its convergence. An end-to-end Lean kernel proof of the root-zonotope vertex reduction and
+the Dn family theorem has not been completed. The present literature check found the 2024 D10
+heuristic and 2026 studies of local Bell bounds, but does not rule out independent earlier results
+on individual small-n one-bit optima. Before submission, the main priorities are an exhaustive
+priority check for the enlarged finite-dimensional sequence and a genuinely transferable theorem
+beyond a finite table (for example, stronger orbit-lattice constraints or an infinite exact subfamily).
+The D10 and E7 exact bounds are part of the earlier source research notes and should not be
+misrepresented as first proposed numerical values.
+
+
+
+
+                                                  14
+A       Explicit signed-permutation certificates
+Set s = (0, 1, . . . , n − 1). For each n, let t be the vector below. In every case the absolute
+coordinates of t are exactly 0, . . . , n − 1, and direct evaluation of (8) equals the Ln in Table 1.
+                   4 : (1, −3, 2, 0),
+                   5 : (0, −3, 4, −2, 1),
+                   6 : (0, −3, −5, 4, 2, −1),
+                   7 : (−3, −6, 2, −1, 5, −4, 0),
+                   8 : (0, 7, −5, 2, 6, −4, 1, −3),
+                   9 : (4, −1, −8, 5, −7, −3, 6, 0, 2),
+                  10 : (9, 2, 8, −1, 7, −5, 6, 0, −3, −4),
+                  11 : (10, 8, 1, −9, 0, −3, 6, −7, 5, −2, 4),
+                  12 : (−1, −6, −10, −3, −11, −8, 9, 7, 4, −5, 0, 2),
+                  13 : (4, 2, −9, 11, −10, 12, 3, 6, −7, −8, 0, 5, −1),
+                  14 : (0, 5, −9, 13, 6, −8, −11, 12, −10, 2, 7, 3, −4, −1),
+                  15 : (11, −2, 1, 7, 14, 12, −10, 13, 8, −9, −4, 3, −5, 0, −6),
+                  16 : (0, 15, 5, 14, 8, −10, −7, 13, −12, −1, 11, 3, −9, 6, −4, −2),
+                  17 : (−11, −16, −5, 3, 14, −4, 8, 13, −15, 12, −10, −7, −2, 0, 9, −6, 1),
+                  18 : (0, −14, −13, 16, 1, −12, 17, −3, 9, 15, −11, 4, 8, −10, −5, 6, −2, −7).
+The rational pairs (a, b) and all coordinatewise lattice defects are recorded in Table 1. To
+reproduce the entire table, run python3 verify_dn.py.
+
+
+B       Additional exact signed-permutation witnesses
+For the additional dimensions in Theorem 3, take s = (0, 1, . . . , n − 1) and the following t. Each
+vector has exactly one coordinate of each absolute value 0, . . . , n − 1.
+19 : (0, 15, 18, −17, −3, −16, 12, −11, −2, 8, −13, 14, 1, −4, 10, 6, −9, −7, 5),
+20 : (17, 2, 16, 11, 0, 18, −4, 13, 19, −15, −10, 14, 12, −3, 7, −8, −5, −1, −9, −6),
+21 : (0, −12, 19, 17, −7, 2, 10, −20, 14, 16, −18, −15, −6, −11, 13, −5, 8, 1, −4, 9, −3),
+22 : (7, 19, 4, −13, −21, −8, 10, 17, −20, −5, 18, 14, −12, 2, −16, 15, 11, −6, −9, −1, 3, 0),
+23 : (21, 0, −2, 20, −16, −14, 22, 17, 8, −15, 1, 18, −19, 7, −11, 12, 3, −13, −4, −9, 6, 10, −5),
+24 : (11, −22, −19, −6, 21, 1, 8, −23, −12, −18, 0, 17, −13, −20, −14, 16, 4, 10, 15, 5, 2, −3, −9, 7),
+25 : (24, −17, −2, −23, 3, 18, 21, 8, 22, 19, −11, 0, −16, −4, −20, −5, 10, −14, 15, 12, −7, 13, −1, −9, −6),
+26 : (−21, −9, 4, −20, −24, −8, −19, 0, 22, −25, −10, 17, −23, 13, −18, −1, −15, −7, 14, 16, 12, 3, 5, 11, −6, −2),
+27 : (6, −19, 25, −16, −4, 9, −26, 21, −23, −7, 13, 24, −22, −17, 3, 15, −5, −20, −10, 18, 11, −14, 12, −2, 0, 8, −1),
+31 : (30, 6, −25, −28, 18, 26, 29, −17, 8, 3, −7, 22, 2, 14, −27, −21, −16, 24, −20, 1, 23, 13, −4, −19, −15, 12, −9, 11, 0, −5, 10),
+32 : (0, 29, −5, −31, −11, −19, −24, 28, −12, 15, 21, 14, 22, 27, −30, −2, −25, −18, 26, 23, 7, 20, −1, −17, −13, −8, −16, −4, 10, −9, 3, 6),
+
+
+
+Run python3 verify_dn_v4.py for the complete integer verification.
+
+
+References
+ [1] A. Prakash and A. Varvitsiotis, “Correlation matrices, Clifford algebras, and completely
+     positive semidefinite rank, arXiv:1702.06305 (2017).
+ [2] P. Sidajaya and V. Scarani, “Beating one bit of communication with quantum correla-
+     tions in smaller dimensions, Physical Review A 109, 062408 (2024), DOI: 10.1103/Phys-
+     RevA.109.062408.
+
+                                                                  15
+[3] P. C. Fishburn and J. A. Reeds, “Bell Inequalities, Grothendieck’s Constant, and Root Two,
+    SIAM Journal on Discrete Mathematics 7 (1994), 48–56, DOI: 10.1137/S0895480191219350.
+
+[4] I. Márton, E. Bene, P. Diviánszky, and T. Vértesi, “Beating one bit of communication
+    with and without quantum pseudo-telepathy,” npj Quantum Information (2024), DOI:
+    10.1038/s41534-024-00874-1.
+
+[5] M. Winter, “Classification of Vertex-Transitive Zonotopes,” Discrete & Computational Ge-
+    ometry (2021), DOI: 10.1007/s00454-021-00303-6.
+
+[6] I. Márton et al., “Exact classical bounds of bipartite correlation Bell inequalities using
+    improved branch-and-bound,” arXiv:2611.22893 (2026); note that this study concerns local
+    rather than one-bit classical bounds.
+
+
+
+
+                                             16
+

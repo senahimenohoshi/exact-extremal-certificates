@@ -1,0 +1,4 @@
+# research-rounds is an evidence archive: byte fidelity matters because
+# _manifests/files-sha256.json is the integrity anchor. Disable EOL
+# normalisation there so a fresh clone reproduces the recorded hashes.
+research-rounds/** -text

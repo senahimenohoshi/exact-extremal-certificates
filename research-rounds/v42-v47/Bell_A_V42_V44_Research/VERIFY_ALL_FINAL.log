@@ -1,0 +1,28 @@
+Exact hessians U: {'scalar': Fraction(0, 1), 'spin_radial': Fraction(16, 35), 'spin_tangent': Fraction(24, 35), 'bivector_tangent': Fraction(8, 35), 'bivector_radial': Fraction(16, 35)}
+Exact Hessians F=U−(36+12q)/35: {'scalar': Fraction(-24, 35), 'spin_radial': Fraction(-8, 35), 'spin_tangent': Fraction(0, 1), 'bivector_tangent': Fraction(-16, 35), 'bivector_radial': Fraction(-8, 35)}
+Orthonormal Clifford basis: I + 5 vectors + 10 bivectors = 16 dimensions verified
+Angular quadrature cross-check tang, radial: 0.11428571428571425 0.34285714285714286
+Global supporting inequality is automatic for q <= 0.215138433729 or q >= 2.291806010716
+scalar QMC Hess U 0.0 analytic 0 difference 0.0
+spin_radial QMC Hess U 0.456946 analytic 0.457143 difference -0.000197
+spin_tangent QMC Hess U 0.685525 analytic 0.685714 difference -0.00019
+bivector_tangent QMC Hess U 0.228921 analytic 0.228571 difference 0.00035
+bivector_radial QMC Hess U 0.457379 analytic 0.457143 difference 0.000236
+Casimir mass: 55.31226405872549 prediction: 55.31226405872548 total spectral variance: 61.69992990955571
+100 random Hermitian X: exact degree-2 spherical-design mass identity passed
+25 QMC cross-checks: global variance upper bound consistent with direct matrix norm integration
+interval 1 <= z <= 7/5: Bernstein coefficients: [129/50, 3499/1250, 14739/6250, 41601/31250, 5509/31250, 651/6250]
+interval 7/5 <= z <= 29/20: Bernstein coefficients: [651/6250, 11893/125000, 103047/1000000, 104187/800000, 717011/4000000, 101139/400000]
+interval z>=29/20: positive polynomial coefficients [degree 5 ... degree 0]: [36, 156, 5487/25, 98303/1000, 294379/40000, 101139/400000]
+PROVEN: for all q >=0, (36+12q)/35 - sqrt(1+q) + 2q/(15*(1+q)^(3/2)) >= 1/250
+COROLLARY: for Hermitian X=bI+Gamma(v)+bivector B with |v|<=1/250, tangent bound is globally valid.
+R(z): 48*z**5 - 140*z**4 + 473*z**3/5 + 21*z**2 - 21
+Bernstein coeffs z∈[1,7/5]: [13/5, 383/125, 1653/625, 4487/3125, 133/3125, 231/3125]
+Taylor coeffs z∈[7/5,∞): [48, 196, 1257/5, 2226/25, 49/125, 231/3125]
+Exact uniform gap: >=1/100, for v=0; and >=0 for |v|<=1/100
+Universal 4-point moment gap is certified algebraically in accompanying proof.
+strict h(41/25)>0 by rational square 2818498221484/152587890625
+both derivative lower bounds positive, V47 spectral 1/14 proven
+bernstein coefficients on z∈[1,7/5]: [5, 179/25, 167/25, 2389/625, 241/625, 3683/3125]
+positive polynomial coefficients on z∈[7/5,inf): [144, 588, 3757/5, 6609/25, 1239/125, 3683/3125]
+V47 uniform gap ≥ 1/60; tube ||v||≤1/60 verified

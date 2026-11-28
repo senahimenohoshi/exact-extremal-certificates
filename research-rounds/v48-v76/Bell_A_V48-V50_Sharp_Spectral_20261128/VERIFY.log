@@ -1,0 +1,19 @@
+Exact general-dimension stationary cubic verified: -m + t**3*(m - 1) + t**2*(9*m - 1) + t*(-8*m**2 + 7*m + 1) + 1
+4x4 isolated root: P4(23/10) < 0 and P4 monotonically increasing on [2,inf)
+C4 < Cstat(23/10) < 51/10 certified by rational squared difference.
+V49: Q(z)>0 all z>=1; Bernstein 1..7/5: [93, 713/10, 1274/25, 1939/50, 29239/625]
+V49: shifted power coefficients 7/5..infty: [204, 3757/5, 18921/25, 10003/125, 29239/625]
+Sharp uniform sector gap 1/35 proven; equality at X=0.
+Numerical C_m and t_m (only cross-checks):
+m=2: C=4 (limiting near-flat spectrum)
+m=   3 t_m=1.73566321789 C_m=4.39698421710, C_m/m=1.465661406
+m=   4 t_m=2.37934356069 C_m=5.04703927537, C_m/m=1.261759819
+m=   5 t_m=2.96095320161 C_m=5.74871166023, C_m/m=1.149742332
+m=   8 t_m=4.46499383062 C_m=7.89899340239, C_m/m=0.987374175
+m=  16 t_m=7.55621661904 C_m=13.51841218970, C_m/m=0.844900762
+m=  64 t_m=18.54233816277 C_m=45.22100913379, C_m/m=0.706578268
+m= 256 t_m=40.97514607189 C_m=165.66492373171, C_m/m=0.647128608
+m=1024 t_m=86.12333096406 C_m=634.16744257924, C_m/m=0.619304143
+m=4096 t_m=176.57708497187 C_m=2481.42123199753, C_m/m=0.605815730
+500 random complex Hermitian 4x4 matrices satisfy sharp moment inequality.
+PASS V48-V50 exact symbolic and spot-check suite

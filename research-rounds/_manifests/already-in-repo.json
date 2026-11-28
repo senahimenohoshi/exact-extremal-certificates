@@ -1,0 +1,780 @@
+{
+ "note": "Files already present verbatim in the curated packages; not duplicated here.",
+ "already_in_repo": [
+  {
+   "sha256": "0f9f4a0b418d1ea7b8d506b7c152a92b9edc84c79846aa1e6f0d65fba1d302df",
+   "bytes": 2472,
+   "in_repo": "bell-rank-dichotomy/complete-dimension-theorem-v17/deps/verify_dn_dependency.py",
+   "archive_paths": [
+    "sources/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_dn_dependency.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v3.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v3.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学迁移_20261127/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_classical_v3.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_dn_dependency.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_dn_dependency.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v3.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v3.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v3.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学迁移_20261127/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v3.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学迁移_20261127/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_三根系数学推进_V3_20261127/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_classical_v3.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_classical_v3.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn.py"
+   ]
+  },
+  {
+   "sha256": "eacd1f974dd3ec022a17a822ca91dd1dc645bd84f2aadceac91424daa560abea",
+   "bytes": 2360,
+   "in_repo": "bell-rank-dichotomy/complete-dimension-theorem-v17/deps/verify_dn_v4.py",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_v4.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v4.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn_v4.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127/verify_dn_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/verify_dn_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_classical_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v5/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_classical_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V5_科学价值与鲁棒性_20261127/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_classical_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_classical_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn_v4.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/legacy/Bell_A_V6/verify_dn_v4.py"
+   ]
+  },
+  {
+   "sha256": "7515da8a1c9ca29cd98a8912d180be4b67faac87cdb121180f5d4abcfbf0b71b",
+   "bytes": 16552,
+   "in_repo": "bell-rank-dichotomy/rank6-d8-clifford-v11/precedents/V6/V6_fixed_dimension_note.tex",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/V6_fixed_dimension_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/V6_fixed_dimension_note.tex"
+   ]
+  },
+  {
+   "sha256": "fdbeac12aa233e49828f873291101244d0416387aaddea47f4008eebf6afc7c7",
+   "bytes": 3004,
+   "in_repo": "bell-rank-dichotomy/rank6-d8-clifford-v11/precedents/V6/verify_infinite_d8.py",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_infinite_d8.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_infinite_d8.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_infinite_d8.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_infinite_d8.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_infinite_d8.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_infinite_d8.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/verify_infinite_d8.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_infinite_d8.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/verify_infinite_d8.py"
+   ]
+  },
+  {
+   "sha256": "b9004e86e4fd4f082dd6ee064667ac8b0ee8a7ddd4231253b7cf15abe67d489b",
+   "bytes": 2286,
+   "in_repo": "bell-rank-dichotomy/rank6-d8-clifford-v11/precedents/V6/witness_D20_d8.json",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D20_d8.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D20_d8.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/witness_D20_d8.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D20_d8.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D20_d8.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D20_d8.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v6/witness_D20_d8.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/witness_D20_d8.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V6_固定八维量子优势_20261127/Bell_A_V6/witness_D20_d8.json"
+   ]
+  },
+  {
+   "sha256": "8932ba213429196fb0e7d4e9630866ae878750a70b58b5b2186b37cb7b8cd846",
+   "bytes": 14863,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/history/V7_rank_threshold_note.tex",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.tex",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/V7_rank_threshold_note.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/V7_rank_threshold_note.tex"
+   ]
+  },
+  {
+   "sha256": "02a5987891e777c1db4dcf03c5494911b97ffb1e89efb8db93785dba3cf52c9d",
+   "bytes": 2865,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/verify_rank6.py",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/verify_rank6.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_rank6.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_rank6.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_rank6.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/verify_rank6.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/verify_rank6.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/verify_rank6.py"
+   ]
+  },
+  {
+   "sha256": "98db11d293951a4ebb221143229a1426b7592c35bf5f2c6a4e4a4df6f5096baf",
+   "bytes": 1752,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D20_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D20_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D20_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D20_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D20_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D20_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D20_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D20_k6.json"
+   ]
+  },
+  {
+   "sha256": "6132c9d2004d64a838b62449ea8193f2c3285c2d2fa91a361355ff9ecd1392e4",
+   "bytes": 1824,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D21_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D21_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D21_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D21_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D21_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D21_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D21_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D21_k6.json"
+   ]
+  },
+  {
+   "sha256": "4595ee50595f87f18380c774d12531a30d9f0ca0ebd52ea5126b0c7a6712247c",
+   "bytes": 1910,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D22_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D22_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D22_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D22_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D22_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D22_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D22_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D22_k6.json"
+   ]
+  },
+  {
+   "sha256": "1b8b4cd2649163e77cf691c2e33f395db03e56c642adc5f4880c42eeeb218fe3",
+   "bytes": 1997,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D23_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D23_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D23_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D23_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D23_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D23_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D23_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D23_k6.json"
+   ]
+  },
+  {
+   "sha256": "824a16114844e617555bcd917ff2c8d403f026d3bb40414484c7e90e062bd137",
+   "bytes": 2069,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D24_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D24_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D24_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D24_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D24_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D24_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D24_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D24_k6.json"
+   ]
+  },
+  {
+   "sha256": "609753fe03dbb5e975e5954636e9a1846e46f8170583c7b35b3fac79fa5a7d1b",
+   "bytes": 2157,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D25_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D25_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D25_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D25_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D25_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D25_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D25_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D25_k6.json"
+   ]
+  },
+  {
+   "sha256": "31748e8de5c0e16eaef1fef4272c8edbe13b7141aa4e4ffb96dd1a9cad7b2efe",
+   "bytes": 2242,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D26_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D26_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D26_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D26_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D26_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D26_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D26_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D26_k6.json"
+   ]
+  },
+  {
+   "sha256": "5b2027719077df8dc5ca53a8b2d795ec241256dcfbd414cf8d9e79fc8afddfbb",
+   "bytes": 2308,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/finite_D27_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D27_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D27_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D27_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D27_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/finite_D27_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D27_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/finite_D27_k6.json"
+   ]
+  },
+  {
+   "sha256": "cc3962acbf76f1ba72abd29988cbb0a10dee24288dfe1ed9f25d38cb562d3c98",
+   "bytes": 2412,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/seed_D28_k6.json",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/seed_D28_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/seed_D28_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/seed_D28_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/seed_D28_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/seed_D28_k6.json",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v7/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V7_rank_threshold_20261127/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/seed_D28_k6.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/v7_support/seed_D28_k6.json"
+   ]
+  },
+  {
+   "sha256": "598710f82c0c77cec2ef26c3de963bd51f826e29a3c4efa9ce8c4d4d98e8c2b5",
+   "bytes": 11451,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/history/V8_stability_and_general_state.tex",
+   "archive_paths": [
+    "sources/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V30-V32_秩六临界完整证明_矩阵能量归约_20261128/Bell_A_V30_V32_20261128/DEPENDENCIES_V7_V8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/V8_stability_and_general_state.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/V8_stability_and_general_state.tex"
+   ]
+  },
+  {
+   "sha256": "21557c9d447bb41700cc2a16ecc19aa8a1ce7204c03f2c53a6632216d7afd294",
+   "bytes": 2497,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/certificates/verify_v8.py",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/verify_v8.py",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/verify_v8.py",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/verify_v8.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/verify_v8.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/verify_v8.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/verify_v8.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/verify_v8.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/verify_v8.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_V8_五维障碍与全态矩阵化_20261127/bell_v8/verify_v8.py"
+   ]
+  },
+  {
+   "sha256": "077249eda32bbfc59bde2f9d5945088e7231a2270b0a92493b7862c256b624ec",
+   "bytes": 43693,
+   "in_repo": "bell-rank-dichotomy/classical-window-witnesses-v9/history/Root_Bell_Three_Families_V4.tex",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_advance/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/Root_Bell_Three_Families_V4.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/02_旧版原始ZIP/Bell_A_数学推进_V4_严格证书_20261127/Root_Bell_Three_Families_V4.tex"
+   ]
+  },
+  {
+   "sha256": "df5096d75b76f9ae553637faa8e1a63801ec565a9af79246a524ff76f60bd3a3",
+   "bytes": 1418,
+   "in_repo": "bell-rank-dichotomy/one-seed-theorem-v10/history/v10_d19_rank6.npz",
+   "archive_paths": [
+    "sources/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_lbfgs_candidate.npz",
+    "sources/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_lbfgs_candidate.npz",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_lbfgs_candidate.npz",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_全版本_完整研究归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_lbfgs_candidate.npz",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_lbfgs_candidate.npz",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_论文源码代码证书_精简归档_V1-V8_20261127/Bell_A_研究档案/01_原始工作区/bell_v8/rank6_n19_lbfgs_candidate.npz"
+   ]
+  },
+  {
+   "sha256": "2081da3d65543ff4c235757fd45da78d803c769fca71829af4fff4bd9346676e",
+   "bytes": 5966,
+   "in_repo": "bell-rank-dichotomy/complete-dimension-theorem-v17/theory_dependencies/V15_D13_D14_Tangent_Deficit.tex",
+   "archive_paths": [
+    "sources/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D13_D14_Tangent_Deficit.tex",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D13_D14_Tangent_Deficit.tex",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/V15_D13_D14_Tangent_Deficit.tex"
+   ]
+  },
+  {
+   "sha256": "437a14377e770679cf77aee1e2b68791ccbdca135df66a17743547e1e30c982a",
+   "bytes": 3314,
+   "in_repo": "bell-rank-dichotomy/complete-dimension-theorem-v17/early/verify_v15.py",
+   "archive_paths": [
+    "sources/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_v15.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_v15.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V15_三例Schmidt维数认证_完整证书_20261128/Bell_A_V15/verify_v15.py"
+   ]
+  },
+  {
+   "sha256": "3c4b0bd6a1e6d76905af0892cba1cd5fc3e079b191caa7626c26983953d57cca",
+   "bytes": 6359,
+   "in_repo": "bell-rank-dichotomy/e7-deletion-criticality-v19/verify_v19.py",
+   "archive_paths": [
+    "sources/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/verify_v19.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/verify_v19.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/verify_v19.py"
+   ]
+  },
+  {
+   "sha256": "8d9a75610a626acbba5b3c93829e01f3060cc906c836aea8798ea6247d403854",
+   "bytes": 2252,
+   "in_repo": "bell-rank-dichotomy/e7-deletion-criticality-v19/HIGH_IMPACT_BRANCH.md",
+   "archive_paths": [
+    "sources/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/HIGH_IMPACT_BRANCH.md",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/HIGH_IMPACT_BRANCH.md",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/HIGH_IMPACT_BRANCH.md"
+   ]
+  },
+  {
+   "sha256": "d3922df15edcdb357803d6bbd78a99b212c733aba802d7ba348c12a172111e13",
+   "bytes": 9117,
+   "in_repo": "bell-rank-dichotomy/e7-deletion-criticality-v19/V19_PROOF.md",
+   "archive_paths": [
+    "sources/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/V19_PROOF.md",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/V19_PROOF.md",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V19_E7_删除测量设置的严格禁阻定理_源码证书/bell_v19_criticality/V19_PROOF.md"
+   ]
+  },
+  {
+   "sha256": "70d51cde33a684ec2307cdb926d0c75291ec7ea83361145efb5b5bea7eab32aa",
+   "bytes": 9801,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/V20_PROOF.md",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/V20_PROOF.md",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/V20_PROOF.md",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/V20_PROOF.md"
+   ]
+  },
+  {
+   "sha256": "af3ebf3018b3b932d5322e4bd7116087a82f96231ccd088392783a4f8f47e154",
+   "bytes": 4417,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/verify_v20_stdlib.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/verify_v20_stdlib.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/verify_v20_stdlib.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/verify_v20_stdlib.py"
+   ]
+  },
+  {
+   "sha256": "3ddc82c1c36d6262ac48025574cbf9522eb8a84c1a08582d7c9dc21e01c0c911",
+   "bytes": 2564,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/verify_group_twirl_independent.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/verify_group_twirl_independent.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/verify_group_twirl_independent.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/verify_group_twirl_independent.py"
+   ]
+  },
+  {
+   "sha256": "dd741525783e024daf92bd42932d6da6b551db9a1269aa2c3a8bcce53ce8a549",
+   "bytes": 3101,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/sample_protocol.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sample_protocol.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sample_protocol.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sample_protocol.py"
+   ]
+  },
+  {
+   "sha256": "b35e4ae7f214c479e6679acf817d71ecbbbaf3a8f9ac1f7b9934e6323fbaeb59",
+   "bytes": 23942,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/deps/model_exact.json",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/model_exact.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/model_exact.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/model_exact.json"
+   ]
+  },
+  {
+   "sha256": "bedc0cabc317cdc6e65850c74579596bb794af5385f65c5de81968c29c270794",
+   "bytes": 1858,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/orbits.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/orbits.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/orbits.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/orbits.py"
+   ]
+  },
+  {
+   "sha256": "f9c0f9ea8be49ee06748378c18b7201713ba5dc0ff890d564663146d41f5ef39",
+   "bytes": 3043,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/sym_lp.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sym_lp.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sym_lp.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sym_lp.py"
+   ]
+  },
+  {
+   "sha256": "f2a5d90cc0ba209b5186936292f6507bed13c7fec37d49a2f8ab0b8bd6910035",
+   "bytes": 2626,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/column_gen.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_gen.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_gen.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_gen.py"
+   ]
+  },
+  {
+   "sha256": "8fe1e2cf3264c904a415c7196fd2edf6b681c52afa3fb795d6813e22835399f9",
+   "bytes": 1764,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/orbits_rect.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/orbits_rect.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/orbits_rect.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/orbits_rect.py"
+   ]
+  },
+  {
+   "sha256": "270b867d58c8a27372481d39b26813275d6d589d7e5e1c8fd9db05a5adf4d873",
+   "bytes": 2640,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/column_gen_rect.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_gen_rect.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_gen_rect.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_gen_rect.py"
+   ]
+  },
+  {
+   "sha256": "1236a9e92631e0e533d4acb22ea4397bdb50ab0f6433547a4865717c8023e6b8",
+   "bytes": 6736,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/column_rect_log.txt",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_rect_log.txt",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_rect_log.txt",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_rect_log.txt"
+   ]
+  },
+  {
+   "sha256": "b8b75550f91d42fde1b5d2de1efbe61fc6d4fcf613d5c4386ed8e00017463d6d",
+   "bytes": 1012,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/partition_scan.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/partition_scan.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/partition_scan.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/partition_scan.py"
+   ]
+  },
+  {
+   "sha256": "0f240dd0d66da601de3a1868e4aee0a1a7b580cf536dbb0916dca5a6eee06fc9",
+   "bytes": 1236,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/sep_opt.py",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sep_opt.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sep_opt.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/sep_opt.py"
+   ]
+  },
+  {
+   "sha256": "b61703276bfd7da30b6e5092283c9d3cb934002f5828891ac1afae86fd3ba976",
+   "bytes": 294,
+   "in_repo": "bell-rank-dichotomy/e7-onebit-simulation-v20/column_log.txt",
+   "archive_paths": [
+    "sources/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_log.txt",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_log.txt",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V20_E7_支撑集临界性_经典精确模拟_代码证书/V20/column_log.txt"
+   ]
+  },
+  {
+   "sha256": "88bfa50d115668057dd11c4bcf222e1e3077735763bacaeb0dd307a3cdff831a",
+   "bytes": 8224,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/V21_PROOF.md",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/V21_PROOF.md",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/V21_PROOF.md",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/V21_PROOF.md"
+   ]
+  },
+  {
+   "sha256": "f14aac18ed4480024b72683b95d6625d473ff3af62376aadb6767faa79f85e10",
+   "bytes": 4423,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/verify_v21.py",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/verify_v21.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/verify_v21.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/verify_v21.py"
+   ]
+  },
+  {
+   "sha256": "2854e9f89610b7c7f14d963019a2f26ef1efd39504fe7a755d311188d17cb9a4",
+   "bytes": 6604,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/witness_v21.json",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/witness_v21.json",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/witness_v21.json",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/witness_v21.json"
+   ]
+  },
+  {
+   "sha256": "04517f5612a8607663df37caccb900b7f580ac369ba53d7627910cd21c2559e2",
+   "bytes": 1313,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/full_group_orbits.py",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/full_group_orbits.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/full_group_orbits.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/full_group_orbits.py"
+   ]
+  },
+  {
+   "sha256": "a71324c51fe03fae46e67af997ec5ed2f2f8dafd5bd2dc70bba96db125da9e9a",
+   "bytes": 2681,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/search_visibility.py",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/search_visibility.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/search_visibility.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/search_visibility.py"
+   ]
+  },
+  {
+   "sha256": "61335180ff13169b8277ada9ec589db50b7d0e9f18289fe41bdb546e1b9c049c",
+   "bytes": 1532,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/anneal_offdiag.py",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/anneal_offdiag.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/anneal_offdiag.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/anneal_offdiag.py"
+   ]
+  },
+  {
+   "sha256": "878ed1b35f6ad256a8ae2c9cfaa946aea1b29c28a73c946abc4ad5e5095dace4",
+   "bytes": 1946,
+   "in_repo": "bell-rank-dichotomy/e7-noise-threshold-v21/milp_offdiag_bound.py",
+   "archive_paths": [
+    "sources/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/milp_offdiag_bound.py",
+    "sources/Bell_A_全成果统一归档_截至V41_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/milp_offdiag_bound.py",
+    "sources/Bell_A_全部研究成果总归档_截至V47_20261128/original_archives/Bell_A_V21_E7_噪声精确模拟_源码与证书/V21/milp_offdiag_bound.py"
+   ]
+  }
+ ]
+}

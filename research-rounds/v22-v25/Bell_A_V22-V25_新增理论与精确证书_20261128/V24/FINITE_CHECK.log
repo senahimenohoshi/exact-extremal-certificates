@@ -1,0 +1,6 @@
+PASS 4 exact Bell objective = exact signed-permutation order-statistic objective = 38
+PASS 9 exact Bell objective = exact signed-permutation order-statistic objective = 569
+PASS 18 exact Bell objective = exact signed-permutation order-statistic objective = 4980
+PASS 30 exact Bell objective = exact signed-permutation order-statistic objective = 24003
+PASS 100 exact Bell objective = exact signed-permutation order-statistic objective = 925583
+All finite certificates PASS; asymptotic existence requires separate written analytic proof.

@@ -1,0 +1,19 @@
+a_j exact: sqrt(2)*(16*z + 47)/(128*z*(z + 2))
+1/a_j series: 705*sqrt(2)/(64*z) - 15*sqrt(2)/4 + 4*sqrt(2)*z + O(z**(-2), (z, oo))
+single-block critical constant: 107/16 - 4*sqrt(2) 1.0306457505076199
+two-block critical constant: 107 - 64*sqrt(2) 16.490332008121918
+two blocks fractions (1/2, 1/2) harmonic cost asymptotics: -15*sqrt(2)/(16*D**3) + 15*sqrt(2)/(64*D**2) + sqrt(2)/(8*D) + O(D**(-4), (D, oo))
+two blocks fractions (1/3, 2/3) harmonic cost asymptotics: -4545*sqrt(2)/(4096*D**3) + 15*sqrt(2)/(64*D**2) + sqrt(2)/(8*D) + O(D**(-4), (D, oo))
+d 100 blocks 2 sizes [50, 50] scaled upper-vs-reference 0.03001452456299085957 limit 0.01104854345603980507
+d 100 blocks 3 sizes [33, 33, 34] scaled upper-vs-reference -0.1203123270727992486 limit -0.154679608384557271
+d 100 two-block exact necessary N/d²: 6.07019942674394401
+d 300 blocks 2 sizes [150, 150] scaled upper-vs-reference 0.01746014361875036526 limit 0.01104854345603980507
+d 300 blocks 3 sizes [100, 100, 100] scaled upper-vs-reference -0.1428805605613938646 limit -0.154679608384557271
+d 300 two-block exact necessary N/d²: 10.43485974540333739
+d 1000 blocks 2 sizes [500, 500] scaled upper-vs-reference 0.01298188242667428262 limit 0.01104854345603980507
+d 1000 blocks 3 sizes [333, 333, 334] scaled upper-vs-reference -0.1511014890378712826 limit -0.154679608384557271
+d 1000 two-block exact necessary N/d²: 14.03449390528287989
+d 3000 blocks 2 sizes [1500, 1500] scaled upper-vs-reference 0.01169394352352300613 limit 0.01104854345603980507
+d 3000 blocks 3 sizes [1000, 1000, 1000] scaled upper-vs-reference -0.1534831774415346376 limit -0.154679608384557271
+d 3000 two-block exact necessary N/d²: 15.58021461534901878
+V89 exact identities and independent numeric asymptotics PASS

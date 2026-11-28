@@ -1,0 +1,25 @@
+[verify_rational_five_points.py]
+2x2 PAULI DISTANCE MATRIX:
+0 1 1 8/5 2
+1 0 2 1 1
+1 2 0 1 1
+8/5 1 1 0 6/5
+2 1 1 6/5 0
+INTEGER WEIGHTS: (-2, 2, 2, -1, -1) sum 0
+EXACT POSITIVE QUADRATIC: 4/5
+PASS: five 4x4 rational rank-two orthogonal projectors, same 4/5 witness
+DISTANCE ENERGIES: E++=1, E--=21/20, E+-=1; curvature=1/10
+V31 SYMMETRIZED KAPPA POSITIVE QUADRATIC: 12/5
+V31 MIXTURE ENERGIES: E++=1, E--=23/20, E+-=1; E(t)=1+3(1-t)^2/20
+PASS: strict nonconcavity persists for symmetric-sign V31 energy
+THREE-POINT SYMMETRIZED KAPPA POSITIVE QUADRATIC: 4/5
+E(t) for (1-t)delta_I + t(Z,-W)/2 = 1 + t^2/5 (strictly convex)
+[verify_symbolic_potentials.py]
+PASS exact radial integrals: V: mean Euclidean chord
+PASS exact radial integrals: R: mean inverse chord
+PASS exact radial integrals: W: mean bivector trace distance
+PASS positive tangent gap, plus non-Clifford flat penalty
+PASS exact formulas and strict saturation conditions
+[verify_universal_constants.py]
+PASS: analytic e_k formula, recursion, k=3..17, radial inverse-chord test
+k: e_k [(3, 1.333333333), (4, 1.358122181), (5, 1.371428571), (6, 1.379679676), (7, 1.385281385), (8, 1.389327786)]

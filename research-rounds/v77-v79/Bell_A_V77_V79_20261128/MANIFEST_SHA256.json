@@ -1,0 +1,47 @@
+{
+  "project": "Bell A",
+  "range": "V77–V79",
+  "baseline": "prior V48–V76 incremental archive",
+  "files": [
+    {
+      "filename": "HIGH_IMPACT_NEXT.md",
+      "bytes": 1987,
+      "sha256": "ba102abb0e2898eb55a5ed64030bfee32639198090ad3fe5d5d5a2d80d4c6515"
+    },
+    {
+      "filename": "README_中文.md",
+      "bytes": 1635,
+      "sha256": "12042265ad1a57b8a01cf92d8867c40386edfa033e394e5b951d5b297a6aa2d6"
+    },
+    {
+      "filename": "V77_DETERMINISTIC_SHARP_LIMINF.md",
+      "bytes": 3730,
+      "sha256": "d0e06fd39bdc941e1d5c9537e53dd34c84dd510c87a6a69f3c76c94a994d2328"
+    },
+    {
+      "filename": "V78_FINITE_EXPLICIT_CERTIFICATES.md",
+      "bytes": 2339,
+      "sha256": "54c57dba66c542e85d5ff5d8af5e23a5508db68b88dbdf5a75140c498a6316c9"
+    },
+    {
+      "filename": "V79_FOUR_WISE_INDEPENDENCE_AND_KERNELS.md",
+      "bytes": 2272,
+      "sha256": "5b7f361c69420664a679eaffaac9bd0a1a559e03d53eda98395a63f9bc58b5da"
+    },
+    {
+      "filename": "VERIFY.log",
+      "bytes": 870,
+      "sha256": "e2dc42cfdfc9871184e3f119bcd6f205f41ce65e4189e896a3eb2536f3fb06bb"
+    },
+    {
+      "filename": "verify_v77.py",
+      "bytes": 2075,
+      "sha256": "95639105d5295ca6bc23599debe8e14368fa122575666a51133b755f2dfd18fd"
+    },
+    {
+      "filename": "verify_v77_v79.py",
+      "bytes": 3785,
+      "sha256": "bef2e1a81fc56ffe559fff6fbfc61d50183ca0d58294c8b27c95623f87aa27bf"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\title{The logarithmic endpoint of an alternating particle chain}
+\author{}\date{Companion calculation, 27 November 2026}
+\begin{document}\maketitle
+Consider positive periodic gaps $d_i$, an even number $N$ of sites per period, mean spacing $\ell$, and $D_{ik}=\sum_{j=0}^{k-1}d_{i+j}$. Write $\langle\cdot\rangle$ for the mean over the starting site. For the potential $-\log r$ define the energy \emph{relative to the uniformly spaced chain of the same density} by averaging within a period before summing:
+\[
+ \Delta_{\log}=-2\sum_{k\ge1}(-1)^{k+1}\left\langle\log\frac{D_{ik}}{k\ell}\right\rangle.
+\]
+Then
+\[
+ \Delta_{\log}\ \ge\ \log\ell-\langle\log d_i\rangle\ \ge\ 0,
+\]
+strictly for nonuniform gaps. This formulation specifies the normalization needed in the logarithmic clause of Remark 2.6 of \href{https://doi.org/10.1007/s10955-020-02603-2}{Bétermin, Knüpfer and Nolte}.
+
+Indeed $D_{ik}=k\ell+e_{ik}$, where the errors are uniformly bounded by periodicity and have zero site average for each $k$. Taylor expansion therefore bounds the absolute value of the averaged logarithm by $C/k^2$. Likewise, for $0<p\le1$ the second derivative of $r^{-p}/p$ is $(p+1)r^{-p-2}$. At large $k$ the relevant radii are at least $k\ell/2\ge1$, so the averaged difference $(\langle D_{ik}^{-p}\rangle-(k\ell)^{-p})/p$ is bounded by $C'/k^2$, uniformly in $p$. Finitely many small radii pose no problem. Dominated convergence identifies $\Delta_{\log}$ with the right-hand limit of $(E_p(X)-E_p(\mathrm{uniform}))/p$.
+
+The Riesz block bound gives the latter ratio a lower bound
+$2\eta(p)(\langle d_i^{-p}\rangle-\ell^{-p})/p$.
+Here $2\eta(p)\to1$: by the Mellin representation,
+$\Gamma(p)\eta(p)=\int_0^\infty t^{p-1}/(e^t+1)\,dt=1/(2p)+O(1)$ as $p\downarrow0$. The error follows by splitting at one and using $(e^t+1)^{-1}=1/2+O(t)$ near zero; $p\Gamma(p)\to1$. Taking the limit and applying strict concavity of $\log$ proves the claim. The uniform chain attains zero directly.
+
+\paragraph{Priority.} The all-positive-exponent Riesz result and a Gaussian disproof of Conjecture 2.7 are explicitly given in the public \href{https://github.com/xiujiang4/alternating-particle-chains}{Jiang research draft and repository}. Our earlier bibliography missed this direct precedent. Its Riesz conclusion and Gaussian counterexample should be credited as prior public work. The stronger block estimate used above also follows from the earlier spin-interface chessboard inequality, e.g.\ \href{https://www.cmap.polytechnique.fr/~michael.goldman/papiers/GolRunfinal_revised_integrals.pdf}{Goldman--Runa, Lemma 6.7}. This endpoint calculation is a consequence under the normalization displayed above; priority for that consequence is unestablished.
+\end{document}

@@ -9,3 +9,6 @@ __pycache__/
 *.synctex.gz
 .DS_Store
 Thumbs.db
+
+# research-rounds archives its verification logs: they are evidence, not build noise
+!research-rounds/**/*.log

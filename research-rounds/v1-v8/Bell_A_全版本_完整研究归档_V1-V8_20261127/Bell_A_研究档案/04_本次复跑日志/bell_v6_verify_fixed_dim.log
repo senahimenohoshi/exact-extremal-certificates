@@ -1,0 +1,8 @@
+PASS: D_13, rank 7, d=8, classical exact L=1837, Bell score >= 1837.6864476450 > L; margin >= 0.6864476450; 156 settings per party; max sqrt-length < 197748560
+PASS: D_14, rank 7, d=8, classical exact L=2315, Bell score >= 2319.2462457909 > L; margin >= 4.2462457909; 182 settings per party; max sqrt-length < 214616661
+PASS: D_15, rank 7, d=8, classical exact L=2870, Bell score >= 2878.1833940217 > L; margin >= 8.1833940217; 210 settings per party; max sqrt-length < 232347949
+PASS: D_16, rank 7, d=8, classical exact L=3506, Bell score >= 3520.4354661640 > L; margin >= 14.4354661640; 240 settings per party; max sqrt-length < 250176953
+PASS: D_17, rank 7, d=8, classical exact L=4230, Bell score >= 4251.6117879796 > L; margin >= 21.6117879796; 272 settings per party; max sqrt-length < 267989184
+PASS: D_18, rank 7, d=8, classical exact L=5047, Bell score >= 5077.7090781083 > L; margin >= 30.7090781083; 306 settings per party; max sqrt-length < 284798557
+PASS: D_19, rank 7, d=8, classical exact L=5964, Bell score >= 6004.2220861559 > L; margin >= 40.2220861559; 342 settings per party; max sqrt-length < 304606809
+PASS: D_20, rank 7, d=8, classical exact L=6985, Bell score >= 7037.1673302891 > L; margin >= 52.1673302891; 380 settings per party; max sqrt-length < 320473899

@@ -1,0 +1,19 @@
+D_28: only VERIFIED INTERVAL [19598, 19599] (NOT an exact value)
+D_29: only VERIFIED INTERVAL [21815, 21816] (NOT an exact value)
+D_30: only VERIFIED INTERVAL [24194, 24195] (NOT an exact value)
+PASS: coefficient L1 formula checked against Gram matrices n=2..8
+PASS: for uniform visibility 24/25, first n with a certified root-strategy one-bit separation is n=29
+   D28: 25*19598-24*20412 = 62
+   D29: 25*21816-24*22736 = -264
+D10: classical [805,805], Q=810, eta*=[0.99382716,0.99382716], local_exact_dim >= 2^5
+D17: classical [4230,4230], Q=4352, eta*=[0.97196691,0.97196691], local_exact_dim >= 2^8
+D20: classical [6985,6985], Q=7220, eta*=[0.96745152,0.96745152], local_exact_dim >= 2^10
+D27: classical [17537,17537], Q=18252, eta*=[0.96082621,0.96082621], local_exact_dim >= 2^13
+D28: classical [19598,19599], Q=20412, eta*=[0.96012150,0.96017049], local_exact_dim >= 2^14
+D29: classical [21815,21816], Q=22736, eta*=[0.95949156,0.95953554], local_exact_dim >= 2^14
+D31: classical [26740,26740], Q=27900, eta*=[0.95842294,0.95842294], local_exact_dim >= 2^15
+D32: classical [29459,29459], Q=30752, eta*=[0.95795395,0.95795395], local_exact_dim >= 2^16
+D29 96%: gap=10.56, sum|M|=44660, iid Hoeffding sufficient shots (5% total error)=527,829,978
+D67: exact eta* is bounded in [0.9436756,0.9499515]
+D100: exact eta* is bounded in [0.9433867,0.9475707]
+PASS: n >= 67 sufficient for eta=95% under D_n spherical upper bound

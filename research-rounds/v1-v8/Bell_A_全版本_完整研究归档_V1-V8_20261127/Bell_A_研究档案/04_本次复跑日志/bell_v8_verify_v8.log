@@ -1,0 +1,7 @@
+PASS strict n=190 comparison; n=189 insufficient with the same inequalities
+PASS derivative positive and quadratic coefficient positive for all n >= 190
+CERTIFIED: for all integer n>=190, rank-5 quantum value < one-bit classical bound
+CHECKED ALGEBRAIC FORM: radial support uses (1-r)^2*r*(2+r) for 0<=r<=1,
+and 11*r^2*(r-1)+2*r+1 >= 0 for r>=1; see the full LaTeX proof.
+PASS: independently reconstructed Bell score from a non-maximally entangled d=2 toy Schmidt state
+       state-weighted trace-norm quotient=8112/925, explicit score=10

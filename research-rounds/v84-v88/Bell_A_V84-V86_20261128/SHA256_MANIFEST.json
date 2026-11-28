@@ -1,0 +1,57 @@
+[
+  {
+    "file": "HIGH_IMPACT_AND_OPEN.md",
+    "size": 2085,
+    "sha256": "9dfa1c3a85fff6d51d04690323cb7561bec7cfc84fe6414771a5130609b921bc"
+  },
+  {
+    "file": "README_中文.md",
+    "size": 2292,
+    "sha256": "3017ef624e5b538d82ca72139de8d33c66f38a3f8176822082104e4c7804cb18"
+  },
+  {
+    "file": "V84_RIGIDITY_AT_SHARP_SUPPORT_CONSTANT.md",
+    "size": 3788,
+    "sha256": "fe2b5837216846a1443dbabf234733ac92c25a7675b89fb35bb898b54aac63d0"
+  },
+  {
+    "file": "V85_EXACT_GOLD_COSET_ENERGY_LAW.md",
+    "size": 3943,
+    "sha256": "6254088070aa15062c68dee82c68034d3ba27565332fbb63ae13f7fa0e248535"
+  },
+  {
+    "file": "V86_FINITE_SUPPORT_SECOND_ORDER_BOUND.md",
+    "size": 1638,
+    "sha256": "399b5df4fbb197a4b1ea6a9d8af5c594d63e3921dc95f03b11fc85555accfacd"
+  },
+  {
+    "file": "V87_EXACT_48_992_GOLD_FINITE_WITNESSES.md",
+    "size": 2562,
+    "sha256": "eaafc9bf80ca7f79f7901f5b1538a88a81fa2600074c4e9f37a42e0945f77a9c"
+  },
+  {
+    "file": "V88_UNIVERSAL_KERNEL_SHARP_RIGIDITY.md",
+    "size": 3035,
+    "sha256": "2575ac653d6b02cc49885246873da6617e09895a1c99bbedc5ae1fa95b835c7e"
+  },
+  {
+    "file": "VERIFY.log",
+    "size": 2173,
+    "sha256": "d6c388982ff9c4d3925dfcdd950132a0bfd9125184f3ff37cc93f02be30a6e88"
+  },
+  {
+    "file": "verify_v84_v86.py",
+    "size": 4914,
+    "sha256": "a85d2b308a082d8678c3df0dc1ae1a8b68abfcc96a1003454acbf204144048c2"
+  },
+  {
+    "file": "verify_v87_finite.py",
+    "size": 1322,
+    "sha256": "8bbe46de9524446608a9c8f86452fa62a660390b2442b8616d70f10496f3cef3"
+  },
+  {
+    "file": "verify_v88_general_kernel.py",
+    "size": 1150,
+    "sha256": "e14aab20acd419076dac5b102c5902a9a0ec00d7257c33e4526f0768c1afdf6f"
+  }
+]

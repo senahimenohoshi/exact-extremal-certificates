@@ -1,0 +1,4 @@
+PASS D15: high-variance tail + 1707 exact rational rectangles
+PASS 3412 deterministic interval tests; all positive lower deficits
+PASS Q_15(SN<=3) <= 0.5*(14 sqrt(30)-919/1000)^2 < 2870 = L_15
+WROTE: /mnt/data/bell_v15/V15_D15_RECTANGLE_CERTIFICATE.json

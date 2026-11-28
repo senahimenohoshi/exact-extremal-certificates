@@ -1,0 +1,11 @@
+bell_advance,verify_dn.py,0
+bell_advance,verify_dn_v4.py,0
+bell_advance,verify_dn_open.py,0
+bell_advance,verify_typeA.py,0
+bell_advance,verify_typeB10.py,0
+bell_v5,verify_science_v5.py,0
+bell_v6,verify_fixed_dim.py,0
+bell_v6,verify_infinite_d8.py,0
+bell_v7,verify_analytic_bounds.py,0
+bell_v7,verify_rank6.py,0
+bell_v8,verify_v8.py,0

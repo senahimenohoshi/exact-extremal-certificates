@@ -1,0 +1,5 @@
+i=0,j=0: sample=1.0000, exact target=1.000000, marginals=-0.036,-0.036
+i=0,j=1: sample=0.3580, exact target=0.333333, marginals=-0.094,-0.076
+i=1,j=7: sample=0.3280, exact target=0.333333, marginals=-0.002,-0.030
+i=12,j=22: sample=0.0200, exact target=0.000000, marginals=-0.040,-0.004
+communication bits: 0 (0-bit branch only at/below 2/3)

@@ -1,0 +1,23 @@
+PASS: exact continuous 4+4 orthogonal block maximum strictly exceeds e_7
+Certified E*_8 - e_7 > 0.0008864864305823423
+PASS: exact continuous 6+7+7 orthogonal block maximum strictly below e_19
+Certified e_19 - E*_20 > 0.0004171547752821216
+All tests based only on Fraction + isqrt and Machin alternating rational bounds
+PASS: three 4D real mutually unbiased bases
+PASS: 4 explicit rational orthogonal rotations from 12 integer Householder vectors
+PASS: 60 rational unit directions / block; two orthogonal blocks => N=120 in R^8
+PASS: all 3600 ordered within-block pairs and exact rational norm constraints
+Distinct squared overlaps: 1432
+E_block strict lower = 1.3565265498916916
+E_120 strict lower = 1.3853700561323459
+e_7 exact = 320/231 = 1.3852813852813852
+STRICT rational margin > 8.867085096055195e-05
+Certification grid = 10^-12, all inequalities integer-isqrt based
+PASS expected random-orientation energy at m=1024, t=66 > e_2047
+Total ambient dimension d=2048, direction count N= 69341184
+Certified positive expectation margin: 3.258427404000196e-11
+Thus there EXISTS a finite 66-MUB-copy orientation with strict separation
+PASS: t=66 separates for ALL m>=2^20 with full real MUBs (m=4^r), analytic bound
+PASS: for m>=2^16 and t<=65, universal V89 block bound lies strictly below e_{2m-1}
+EXACT sign of t=66 asymptotic coefficient follows 256^2-2*181^2=14>0
+PASS all rational certificates
